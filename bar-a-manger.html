@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le bar à manger : La Cave Sablaise</title>
+<meta name="description" content="Fruits de mer livrés chaque matin, tartinades La Sablaise, camembert rôti, mogettes, desserts Beillevaire : service continu dès 11 h 30 sur le remblai.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lacavesablaise-maquette.vercel.app/bar-a-manger">
+<style>:root{--fond:#F3F5F2;--texte:#0E2A36;--voile-fond:#0E3B4F;--ouverture-fond:#F3F5F2;--menu-fond:#0E3B4F}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F3F5F2">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Cave Sablaise">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Le bar à manger : La Cave Sablaise">
+<meta property="og:description" content="Fruits de mer livrés chaque matin, tartinades La Sablaise, camembert rôti, mogettes, desserts Beillevaire : service continu dès 11 h 30 sur le remblai.">
+<meta property="og:url" content="https://lacavesablaise-maquette.vercel.app/bar-a-manger">
+<meta property="og:image" content="https://lacavesablaise-maquette.vercel.app/assets/partage/bar-a-manger-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le bar à manger de La Cave Sablaise">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["WineBar","LiquorStore"],"name":"La Cave Sablaise","url":"https://lacavesablaise-maquette.vercel.app/","telephone":"+33251326160","email":"juliette_steeve@lacavesablaise.fr","slogan":"Du vin, des copains !","address":{"@type":"PostalAddress","streetAddress":"32 promenade de l'Amiral Lafargue","postalCode":"85100","addressLocality":"Les Sables-d'Olonne","addressCountry":"FR"},"description":"Cave à vin et bar à manger sur le remblai des Sables-d'Olonne : vins, bières et spiritueux sur place ou à emporter, petite restauration toute la journée dès 11 h 30."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-blanc-240.webp" alt="" width="240" height="81"><span data-voile-libelle>Bar à manger</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-480.webp" alt="" width="240" height="235" data-ouverture-objet>
+  <p class="ouverture-nom">La Cave Sablaise</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Cave à vin · Bar à manger</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="La Cave Sablaise" data-libelle="Accueil">
+      <img src="/assets/images/logo-240.webp" alt="" width="48" height="47"><span>La Cave Sablaise</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/bar-a-manger" data-libelle="Bar à manger" aria-current="page">Bar à manger</a></li><li><a href="/cave" data-libelle="La cave">La cave</a></li><li><a href="/extras" data-libelle="Les extras">Les extras</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#reserver" data-libelle="Contact">Réserver une table</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/bar-a-manger" class="menu-lien" data-libelle="Bar à manger" aria-current="page">Bar à manger</a></li><li style="--i:2"><a href="/cave" class="menu-lien" data-libelle="La cave">La cave</a></li><li style="--i:3"><a href="/extras" class="menu-lien" data-libelle="Les extras">Les extras</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33251326160">Appeler 02 51 32 61 60</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="pi-ouv pi-ouv--bar" id="debut">
+  <div class="pi-ouv-texte">
+    <p class="surtitre" data-anime>Le bar à manger</p>
+    <h1 data-anime="lignes">À table dès <span class="insecable">11 h 30</span>, sur le remblai</h1>
+    <p class="pi-ouv-intro masque-ecran-bas" data-anime>Service continu toute la journée. Des assiettes simples et des produits d&#39;ici, avec un verre de blanc, une bière ou un café. Sur place ou à emporter.</p>
+    <p class="pi-actions" data-anime><a href="/contact#reserver" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Réserver une table</a> <a class="bouton bouton--clair" href="tel:+33251326160">02 51 32 61 60</a></p>
+    <p class="statut" data-info-cle data-anime data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Ouvert dès 11 h, du mercredi au dimanche</span></p>
+  </div>
+  <div class="arche" data-iris-centre>
+    <figure class="media arche-media" data-fx="parallaxe" style="--cadrage:50% 60%">
+  <picture>
+    <img src="/assets/images/planche-terrasse-1200.webp" srcset="/assets/images/planche-terrasse-640.webp 640w, /assets/images/planche-terrasse-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 34vw" alt="Une assiette à partager et deux verres de rouge en terrasse, devant la façade" width="1200" height="1500" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="carte-bar" id="carte">
+  <div class="conteneur">
+    <p class="surtitre" data-anime>La carte</p>
+    <h2 data-anime="lignes">Huit assiettes, autant de producteurs</h2>
+    <p class="carte-bar-texte" data-anime>Toute la journée dès 11 h 30, sur place ou à emporter.</p>
+    <ol class="carte-liste" data-anime="cascade">
+      <li class="plat">
+        <figure class="media plat-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-fruits-de-mer-900.webp" srcset="/assets/images/plat-fruits-de-mer-480.webp 480w, /assets/images/plat-fruits-de-mer-900.webp 900w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="900" height="1126" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="plat-texte">
+          <p class="plat-num">01</p>
+          <h3>Les fruits de mer</h3>
+          <p>Huîtres de la Guittière, crevettes sauvages et bulots, livrés frais chaque matin.</p>
+          <p class="plat-prod">Vendée Crustacés</p>
+        </div>
+      </li><li class="plat">
+        <figure class="media plat-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-tartinades-900.webp" srcset="/assets/images/plat-tartinades-480.webp 480w, /assets/images/plat-tartinades-900.webp 900w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="plat-texte">
+          <p class="plat-num">02</p>
+          <h3>Les tartinades</h3>
+          <p>Les tartinades de la conserverie La Sablaise, pour l&#39;apéritif.</p>
+          <p class="plat-prod">La Sablaise</p>
+        </div>
+      </li><li class="plat">
+        <figure class="media plat-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-soupe-900.webp" srcset="/assets/images/plat-soupe-480.webp 480w, /assets/images/plat-soupe-900.webp 900w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="plat-texte">
+          <p class="plat-num">03</p>
+          <h3>La soupe de poissons</h3>
+          <p>40 % de poissons, servie avec emmental et croûtons à l&#39;ail.</p>
+          <p class="jauge" data-effet="jauge-soupe"><span class="jauge-barre" style="--j:0.4"><span></span></span><span class="jauge-texte">40 % de poissons</span></p>
+        </div>
+      </li><li class="plat">
+        <figure class="media plat-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-camembert-900.webp" srcset="/assets/images/plat-camembert-480.webp 480w, /assets/images/plat-camembert-900.webp 900w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="plat-texte">
+          <p class="plat-num">04</p>
+          <h3>Le camembert rôti</h3>
+          <p>En solo ou à partager, avec un filet de miel, des herbes de Provence et une confiture de cerise noire corse.</p>
+          <p class="plat-prod">En solo ou à partager</p>
+        </div>
+      </li><li class="plat">
+        <figure class="media plat-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-assiette-900.webp" srcset="/assets/images/plat-assiette-480.webp 480w, /assets/images/plat-assiette-900.webp 900w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="plat-texte">
+          <p class="plat-num">05</p>
+          <h3>Fromages et charcuterie</h3>
+          <p>Les assiettes de fromage et de charcuterie, individuelles ou à partager.</p>
+          <p class="plat-prod">Individuelle ou à partager</p>
+        </div>
+      </li><li class="plat">
+        <figure class="media plat-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-mogettes-900.webp" srcset="/assets/images/plat-mogettes-480.webp 480w, /assets/images/plat-mogettes-900.webp 900w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="plat-texte">
+          <p class="plat-num">06</p>
+          <h3>Les mogettes de Vendée</h3>
+          <p>Mogettes à l&#39;ancienne, mijotées avec des lardons et des petits légumes.</p>
+          <p class="plat-prod">Recette à l&#39;ancienne</p>
+        </div>
+      </li><li class="plat">
+        <figure class="media plat-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-desserts-900.webp" srcset="/assets/images/plat-desserts-480.webp 480w, /assets/images/plat-desserts-900.webp 900w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="plat-texte">
+          <p class="plat-num">07</p>
+          <h3>Les desserts</h3>
+          <p>Mousse au chocolat, panna cotta, riz au lait, petit pot de crème : les recettes du fromager-crémier Beillevaire.</p>
+          <p class="plat-prod">Beillevaire</p>
+        </div>
+      </li><li class="plat">
+        <figure class="media plat-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-cafe-gourmand-900.webp" srcset="/assets/images/plat-cafe-gourmand-480.webp 480w, /assets/images/plat-cafe-gourmand-900.webp 900w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="plat-texte">
+          <p class="plat-num">08</p>
+          <h3>Café ou thé gourmand</h3>
+          <p>Avec les mignardises du chocolatier voisin, Carré Gourmand.</p>
+          <p class="plat-prod">Carré Gourmand</p>
+        </div>
+      </li>
+    </ol>
+    <p class="carte-allergenes" data-anime>Informations sur les allergènes disponibles sur demande.</p>
+  </div>
+</section>
+<section class="producteurs" id="producteurs">
+  <div class="conteneur producteurs-grille">
+    <div>
+      <p class="surtitre" data-anime>D&#39;où ça vient</p>
+      <h2 data-anime="lignes">Les producteurs de la carte</h2>
+      <ul class="prod-liste" data-anime="cascade">
+        <li><div class="prod-tete"><h3>Vendée Crustacés</h3><span class="matin" data-effet="lever-du-jour" aria-hidden="true"><span class="matin-soleil"></span><span class="matin-mer"></span></span></div><p>Spécialiste depuis quatre générations : huîtres de la Guittière, crevettes sauvages et bulots, livrés chaque matin.</p></li>
+        <li><h3>La Sablaise</h3><p>La conserverie qui signe les tartinades de l&#39;apéritif.</p></li>
+        <li><h3>Beillevaire</h3><p>Le fromager-crémier des desserts : mousse au chocolat, panna cotta, riz au lait, petit pot de crème.</p></li>
+        <li><h3>Carré Gourmand</h3><p>Le chocolatier voisin, pour les mignardises du café gourmand.</p></li>
+      </ul>
+    </div>
+    <figure class="media producteurs-media" data-anime="rideau" style="--cadrage:40% 55%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/terrasse-1280.webp" srcset="/assets/images/terrasse-640.webp 640w, /assets/images/terrasse-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 45vw" alt="La terrasse sur le remblai, parasol rouge et tables en fer" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="verre" id="verre">
+  <div class="conteneur verre-grille">
+    <figure class="media verre-media" data-fx="zoom" style="--cadrage:50% 50%;aspect-ratio:16 / 10">
+  <picture>
+    <img src="/assets/images/salle-1280.webp" srcset="/assets/images/salle-640.webp 640w, /assets/images/salle-1280.webp 1280w, /assets/images/salle-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="La salle de la cave, nappes vichy rouges et mur de photos" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Un verre, une bière, un café</h2>
+      <p data-anime>Café le matin, vin blanc au verre, vins, bières et spiritueux de la cave : à boire sur place ou à emporter.</p>
+      <p data-anime><a href="/cave" class="lien-fleche" data-libelle="La cave">Voir la cave</a></p>
+    </div>
+  </div>
+</section>
+<section class="bande" id="fin">
+  <div class="conteneur bande-grille">
+    <svg class="parasol" viewBox="0 0 120 110" aria-hidden="true" data-effet="parasol"><path d="M60 30 V104 M44 104 h32" stroke="#0E3B4F" stroke-width="4" stroke-linecap="round"/><path class="parasol-toile" d="M8 44 C 20 18 40 8 60 8 S 100 18 112 44 C 100 38 92 40 86 46 C 78 38 68 38 60 46 C 52 38 42 38 34 46 C 28 40 20 38 8 44 Z" fill="#9E1B32"/></svg>
+    <h2 data-anime="lignes">Une table en terrasse ?</h2>
+    <p data-anime>Réservez, ou passez : service continu dès 11 h 30.</p>
+    <p data-anime><a href="/contact#reserver" class="bouton" data-libelle="Contact">Réserver une table</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-240.webp" alt="" width="96" height="94" loading="lazy">
+      <p class="pied-devise">Du vin, des copains !</p>
+    </div>
+    <div>
+      <p><strong>La Cave Sablaise</strong></p>
+      <p>32 promenade de l&#39;Amiral Lafargue, sur le remblai<br>85100 Les Sables-d&#39;Olonne<br><a href="tel:+33251326160">02 51 32 61 60</a><br><a href="mailto:juliette_steeve@lacavesablaise.fr">juliette_steeve@lacavesablaise.fr</a></p>
+      <p class="pied-jours">Ouvert dès 11 h. Fermé le lundi ; le lundi et le mardi hors saison et hors vacances scolaires.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/bar-a-manger" data-libelle="Bar à manger" aria-current="page">Bar à manger</a></li><li><a href="/cave" data-libelle="La cave">La cave</a></li><li><a href="/extras" data-libelle="Les extras">Les extras</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p class="pied-evin">L&#39;abus d&#39;alcool est dangereux pour la santé, à consommer avec modération. Vente d&#39;alcool interdite aux mineurs.</p>
+    <p>Mentions légales · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : réservations, panier et envois sont simulés.</p>
+    <p>© La Cave Sablaise</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33251326160">Appeler</a>
+  <a class="bouton" href="/contact#reserver" data-libelle="Contact">Réserver une table</a>
+</div>
+</body>
+</html>

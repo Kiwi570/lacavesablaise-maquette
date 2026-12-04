@@ -1,0 +1,8 @@
+{
+  "bouteilles": [
+    { "id": "muscadet", "court": "Muscadet", "nom": "Muscadet sur lie", "domaine": "Château de la Noë", "prix": "6,90 €", "sorte": "blanc" },
+    { "id": "rose", "court": "Rosé", "nom": "Saint-Mont Rosé d'Enfer", "domaine": "Vignerons de Plaimont", "prix": "9,90 €", "sorte": "rose" },
+    { "id": "champagne", "court": "Champagne", "nom": "Champagne Brut", "domaine": "Maison EPC", "prix": "45,90 €", "sorte": "bulles" }
+  ],
+  "elements": ["Ice-bag", "Verres adaptés", "Tire-bouchon", "Plaid"]
+}

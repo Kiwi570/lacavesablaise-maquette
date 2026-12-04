@@ -1,0 +1,1015 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La cave en ligne : La Cave Sablaise</title>
+<meta name="description" content="Vins, champagnes, spiritueux et le Coin des Vendéens : la cave des Sables-d&#39;Olonne, de 5,90 € à 59,90 €, à emporter ou livrée.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lacavesablaise-maquette.vercel.app/cave">
+<style>:root{--fond:#F3F5F2;--texte:#0E2A36;--voile-fond:#0E3B4F;--ouverture-fond:#F3F5F2;--menu-fond:#0E3B4F}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F3F5F2">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Cave Sablaise">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="La cave en ligne : La Cave Sablaise">
+<meta property="og:description" content="Vins, champagnes, spiritueux et le Coin des Vendéens : la cave des Sables-d&#39;Olonne, de 5,90 € à 59,90 €, à emporter ou livrée.">
+<meta property="og:url" content="https://lacavesablaise-maquette.vercel.app/cave">
+<meta property="og:image" content="https://lacavesablaise-maquette.vercel.app/assets/partage/cave-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La cave en ligne de La Cave Sablaise">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["WineBar","LiquorStore"],"name":"La Cave Sablaise","url":"https://lacavesablaise-maquette.vercel.app/","telephone":"+33251326160","email":"juliette_steeve@lacavesablaise.fr","slogan":"Du vin, des copains !","address":{"@type":"PostalAddress","streetAddress":"32 promenade de l'Amiral Lafargue","postalCode":"85100","addressLocality":"Les Sables-d'Olonne","addressCountry":"FR"},"description":"Cave à vin et bar à manger sur le remblai des Sables-d'Olonne : vins, bières et spiritueux sur place ou à emporter, petite restauration toute la journée dès 11 h 30."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-blanc-240.webp" alt="" width="240" height="81"><span data-voile-libelle>La cave</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-480.webp" alt="" width="240" height="235" data-ouverture-objet>
+  <p class="ouverture-nom">La Cave Sablaise</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Cave à vin · Bar à manger</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="La Cave Sablaise" data-libelle="Accueil">
+      <img src="/assets/images/logo-240.webp" alt="" width="48" height="47"><span>La Cave Sablaise</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/bar-a-manger" data-libelle="Bar à manger">Bar à manger</a></li><li><a href="/cave" data-libelle="La cave" aria-current="page">La cave</a></li><li><a href="/extras" data-libelle="Les extras">Les extras</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <button type="button" class="panier-bouton" data-panier-ouvrir aria-controls="panier" aria-expanded="false"><span>Panier</span> <span class="panier-nb" data-panier-nb>0</span></button>
+      <a class="bouton" href="/contact#reserver" data-libelle="Contact">Réserver une table</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/bar-a-manger" class="menu-lien" data-libelle="Bar à manger">Bar à manger</a></li><li style="--i:2"><a href="/cave" class="menu-lien" data-libelle="La cave" aria-current="page">La cave</a></li><li style="--i:3"><a href="/extras" class="menu-lien" data-libelle="Les extras">Les extras</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33251326160">Appeler 02 51 32 61 60</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="pi-ouv pi-ouv--cave" id="debut">
+  <div class="conteneur">
+    <p class="surtitre" data-anime>La cave en ligne</p>
+    <h1 class="cave-titre" data-anime="lignes" data-iris-centre>110 références, de 5,90 € à 59,90 €</h1>
+    <div class="cave-ouv-bas">
+      <p class="pi-ouv-intro masque-ecran-bas" data-anime>Des Fiefs vendéens au champagne, du Muscadet au cognac : à emporter, à boire sur place ou livrées sur le secteur sablais et à La Roche-sur-Yon.</p>
+      <div data-anime>
+        <p class="pi-actions"><a class="bouton" href="#catalogue" data-action-principale data-survol="magnetique">Parcourir la cave</a></p>
+        <p class="cave-info" data-info-cle>Sac cadeau : 1 € · Livraison secteur sablais et La Roche-sur-Yon</p>
+      </div>
+    </div>
+  </div>
+  <figure class="media cave-bandeau" data-grok data-fx="parallaxe" style="--cadrage:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cave-bandeau-mobile-640.webp 640w, /assets/images/grok/cave-bandeau-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/cave-bandeau-1280.webp" srcset="/assets/images/grok/cave-bandeau-640.webp 640w, /assets/images/grok/cave-bandeau-1280.webp 1280w, /assets/images/grok/cave-bandeau-1920.webp 1920w" sizes="100vw" alt="Casiers de bois clair remplis de bouteilles, lumière du jour" width="1280" height="549" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="catalogue" id="catalogue" data-catalogue>
+  <div class="conteneur">
+    <div class="cat-tete">
+      <h2 data-anime="lignes">Les bouteilles</h2>
+      <p class="cat-compte" aria-live="polite"><strong data-compte>94</strong> bouteilles</p>
+    </div>
+    <div class="filtres" data-anime>
+      <label class="recherche"><span class="visuellement-cache">Chercher une bouteille, un domaine, une appellation</span><input type="search" data-recherche placeholder="Chercher une bouteille, un domaine, une appellation" autocomplete="off"></label>
+      <div class="filtre-groupe" role="group" aria-label="Type">
+        <button type="button" class="puce" data-filtre="type" data-valeur="" aria-pressed="true">Tout</button>
+        <button type="button" class="puce" data-filtre="type" data-valeur="vin" aria-pressed="false">Vins</button><button type="button" class="puce" data-filtre="type" data-valeur="bulles" aria-pressed="false">Champagnes et bulles</button><button type="button" class="puce" data-filtre="type" data-valeur="aperitif" aria-pressed="false">Apéritifs</button><button type="button" class="puce" data-filtre="type" data-valeur="spiritueux" aria-pressed="false">Spiritueux et liqueurs</button><button type="button" class="puce" data-filtre="type" data-valeur="biere" aria-pressed="false">Bières</button>
+      </div>
+      <div class="filtre-groupe" role="group" aria-label="Prix">
+        <button type="button" class="puce" data-filtre="prix" data-valeur="-10" aria-pressed="false">Moins de 10 €</button><button type="button" class="puce" data-filtre="prix" data-valeur="10-20" aria-pressed="false">De 10 à 20 €</button><button type="button" class="puce" data-filtre="prix" data-valeur="20-" aria-pressed="false">Plus de 20 €</button>
+        <button type="button" class="puce puce--vendee" data-filtre="region" data-valeur="vendee" aria-pressed="false">Coin des Vendéens</button>
+        <label class="bascule"><input type="checkbox" data-stock> Disponibles seulement</label>
+      </div>
+      <label class="region-choix"><span>Région</span>
+        <select data-region><option value="">Tout</option><option value="vendee">Vendée</option><option value="loire">Loire</option><option value="bordeaux">Bordeaux</option><option value="bourgogne">Bourgogne et Beaujolais</option><option value="rhone">Rhône</option><option value="provence">Provence</option><option value="languedoc">Languedoc</option><option value="sud-ouest">Sud-Ouest</option><option value="france">Vin de France</option><option value="monde">Ailleurs</option></select>
+      </label>
+    </div>
+    <ul class="produits" data-produits>
+      <li class="produit" data-type="vin" data-region="loire" data-prix="13.9" data-statut="disponible" data-id="anjou-blanc-domaine-des-brumes" data-texte="anjou blanc domaine des brumes ">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/anjou-blanc-domaine-brumes-800.webp" srcset="/assets/images/cave/anjou-blanc-domaine-brumes-400.webp 400w, /assets/images/cave/anjou-blanc-domaine-brumes-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Anjou blanc · Loire</p>
+        <h3 class="produit-nom">Domaine des Brumes</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>13,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Anjou blanc Domaine des Brumes">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bordeaux" data-prix="7.9" data-statut="precommande" data-id="bordeaux-chateau-portillon" data-texte="bordeaux château portillon ">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/bordeaux-domaine-chateau-portillon-800.webp" srcset="/assets/images/cave/bordeaux-domaine-chateau-portillon-400.webp 400w, /assets/images/cave/bordeaux-domaine-chateau-portillon-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Bordeaux</p>
+        <h3 class="produit-nom">Château Portillon</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>7,90 €</span><span class="produit-statut produit-statut--precommande">Précommande</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Bordeaux Château Portillon">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="10.9" data-statut="disponible" data-id="bourgueil-domaine-des-ouches-20-rouge" data-texte="bourgueil domaine des ouches 20 rouge">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/bourgueil-domaine-ouches-20-800.webp" srcset="/assets/images/cave/bourgueil-domaine-ouches-20-400.webp 400w, /assets/images/cave/bourgueil-domaine-ouches-20-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Bourgueil · Loire</p>
+        <h3 class="produit-nom">20 Rouge<small>Domaine des Ouches</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>10,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Bourgueil 20 Rouge">Ajouter</button>
+      </li><li class="produit" data-type="biere" data-region="" data-prix="18.9" data-statut="disponible" data-id="biere-brasserie-melusine-coffret-6-bouteilles" data-texte="bière brasserie mélusine coffret 6 bouteilles">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/brasserie-melusine-coffret-6-623.webp" srcset="/assets/images/cave/brasserie-melusine-coffret-6-400.webp 400w, /assets/images/cave/brasserie-melusine-coffret-6-623.webp 623w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="623" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Bière</p>
+        <h3 class="produit-nom">Coffret 6 bouteilles<small>Brasserie Mélusine</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>18,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Bière Coffret 6 bouteilles">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="sud-ouest" data-prix="12.9" data-statut="precommande" data-id="cahors-domaine-du-clos-d-audhuy-les-polissons" data-texte="cahors domaine du clos d&#39;audhuy les polissons">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/cahors-domaine-clos-audhuy-800.webp" srcset="/assets/images/cave/cahors-domaine-clos-audhuy-400.webp 400w, /assets/images/cave/cahors-domaine-clos-audhuy-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Cahors · Sud-Ouest</p>
+        <h3 class="produit-nom">Les Polissons<small>Domaine du Clos d&#39;Audhuy</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>12,90 €</span><span class="produit-statut produit-statut--precommande">Précommande</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Cahors Les Polissons">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="rhone" data-prix="12.9" data-statut="rupture" data-id="cairanne-domaine-de-dionysos-la-cigalette" data-texte="cairanne domaine de dionysos la cigalette">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/cairanne-domaine-dionysos-cigalette-800.webp" srcset="/assets/images/cave/cairanne-domaine-dionysos-cigalette-400.webp 400w, /assets/images/cave/cairanne-domaine-dionysos-cigalette-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Cairanne · Rhône</p>
+        <h3 class="produit-nom">La Cigalette<small>Domaine de Dionysos</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>12,90 €</span><span class="produit-statut produit-statut--rupture">Rupture de stock</span></p>
+      </li><li class="produit" data-type="bulles" data-region="" data-prix="29.9" data-statut="rupture" data-id="champagne-domaine-david-barnier-cuvee-100-pinot" data-texte="champagne domaine david barnier cuvée 100 % pinot">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/champagne-domaine-david-barnier-800.webp" srcset="/assets/images/cave/champagne-domaine-david-barnier-400.webp 400w, /assets/images/cave/champagne-domaine-david-barnier-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Champagne</p>
+        <h3 class="produit-nom">Cuvée 100 % Pinot<small>Domaine David Barnier</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>29,90 €</span><span class="produit-statut produit-statut--rupture">Rupture de stock</span></p>
+      </li><li class="produit" data-type="bulles" data-region="" data-prix="56.9" data-statut="disponible" data-id="champagne-maison-epc-blanc-de-blancs" data-texte="champagne maison epc blanc de blancs">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/champagne-maison-epc-blanc-800.webp" srcset="/assets/images/cave/champagne-maison-epc-blanc-400.webp 400w, /assets/images/cave/champagne-maison-epc-blanc-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Champagne</p>
+        <h3 class="produit-nom">Blanc de Blancs<small>Maison EPC</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>56,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Champagne Blanc de Blancs">Ajouter</button>
+      </li><li class="produit" data-type="bulles" data-region="" data-prix="45.9" data-statut="disponible" data-id="champagne-maison-epc-brut" data-texte="champagne maison epc brut">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/mer-epc-brut-900.webp" srcset="/assets/images/mer-epc-brut-480.webp 480w, /assets/images/mer-epc-brut-900.webp 900w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Champagne</p>
+        <h3 class="produit-nom">Brut<small>Maison EPC</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>45,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Champagne Brut">Ajouter</button>
+      </li><li class="produit" data-type="bulles" data-region="" data-prix="59.9" data-statut="precommande" data-id="champagne-maison-ruinart-r-de-ruinart" data-texte="champagne maison ruinart r de ruinart">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/champagne-maison-ruinart-r-800.webp" srcset="/assets/images/cave/champagne-maison-ruinart-r-400.webp 400w, /assets/images/cave/champagne-maison-ruinart-r-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Champagne</p>
+        <h3 class="produit-nom">R de Ruinart<small>Maison Ruinart</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>59,90 €</span><span class="produit-statut produit-statut--precommande">Précommande</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Champagne R de Ruinart">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="17.9" data-statut="disponible" data-id="chateaumeillant-domaine-roux-heritage" data-texte="châteaumeillant domaine roux héritage">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/chateaumeillant-domaine-roux-heritage-800.webp" srcset="/assets/images/cave/chateaumeillant-domaine-roux-heritage-400.webp 400w, /assets/images/cave/chateaumeillant-domaine-roux-heritage-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Châteaumeillant · Loire</p>
+        <h3 class="produit-nom">Héritage<small>Domaine Roux</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>17,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Châteaumeillant Héritage">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="13.9" data-statut="disponible" data-id="cheverny-domaine-le-portail-passionnement" data-texte="cheverny domaine le portail passionnément">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/cheverny-domaine-portail-passionnement-800.webp" srcset="/assets/images/cave/cheverny-domaine-portail-passionnement-400.webp 400w, /assets/images/cave/cheverny-domaine-portail-passionnement-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Cheverny · Loire</p>
+        <h3 class="produit-nom">Passionnément<small>Domaine Le Portail</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>13,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Cheverny Passionnément">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="18.9" data-statut="disponible" data-id="chinon-domaine-angelliaume-vieilles-vignes" data-texte="chinon domaine angelliaume vieilles vignes">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/chinon-domaine-angelliaume-vieilles-800.webp" srcset="/assets/images/cave/chinon-domaine-angelliaume-vieilles-400.webp 400w, /assets/images/cave/chinon-domaine-angelliaume-vieilles-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Chinon · Loire</p>
+        <h3 class="produit-nom">Vieilles Vignes<small>Domaine Angelliaume</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>18,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Chinon Vieilles Vignes">Ajouter</button>
+      </li><li class="produit" data-type="spiritueux" data-region="" data-prix="46.9" data-statut="disponible" data-id="cognac-domaine-elie-raby-l-affranchi-vs" data-texte="cognac domaine elie raby l&#39;affranchi vs">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/cognac-domaine-elie-raby-800.webp" srcset="/assets/images/cave/cognac-domaine-elie-raby-400.webp 400w, /assets/images/cave/cognac-domaine-elie-raby-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Cognac</p>
+        <h3 class="produit-nom">L&#39;Affranchi VS<small>Domaine Elie Raby</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>46,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Cognac L&#39;Affranchi VS">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="10.9" data-statut="disponible" data-id="coteaux-du-layon-domaine-de-terrebrune" data-texte="coteaux du layon domaine de terrebrune ">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/coteaux-layon-domaine-terrebrune-800.webp" srcset="/assets/images/cave/coteaux-layon-domaine-terrebrune-400.webp 400w, /assets/images/cave/coteaux-layon-domaine-terrebrune-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Coteaux du Layon · Loire</p>
+        <h3 class="produit-nom">Domaine de Terrebrune</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>10,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Coteaux du Layon Domaine de Terrebrune">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bourgogne" data-prix="9.9" data-statut="disponible" data-id="coteaux-du-lyonnais-domaine-les-monts-d-or" data-texte="coteaux du lyonnais domaine les monts d&#39;or ">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/coteaux-lyonnais-domaine-monts-800.webp" srcset="/assets/images/cave/coteaux-lyonnais-domaine-monts-400.webp 400w, /assets/images/cave/coteaux-lyonnais-domaine-monts-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Coteaux du Lyonnais · Bourgogne et Beaujolais</p>
+        <h3 class="produit-nom">Domaine Les Monts d&#39;Or</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>9,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Coteaux du Lyonnais Domaine Les Monts d&#39;Or">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="provence" data-prix="12.9" data-statut="disponible" data-id="coteaux-varois-en-provence-chateau-l-escarelle" data-texte="coteaux varois en provence château l&#39;escarelle ">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/coteaux-varois-provence-chateau-800.webp" srcset="/assets/images/cave/coteaux-varois-provence-chateau-400.webp 400w, /assets/images/cave/coteaux-varois-provence-chateau-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Coteaux Varois en Provence</p>
+        <h3 class="produit-nom">Château L&#39;Escarelle</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>12,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Coteaux Varois en Provence Château L&#39;Escarelle">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bordeaux" data-prix="9.9" data-statut="rupture" data-id="cotes-de-bourg-chateau-nodoz-blanc" data-texte="côtes de bourg château nodoz blanc">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/cotes-bourg-chateau-nodoz-800.webp" srcset="/assets/images/cave/cotes-bourg-chateau-nodoz-400.webp 400w, /assets/images/cave/cotes-bourg-chateau-nodoz-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Côtes de Bourg · Bordeaux</p>
+        <h3 class="produit-nom">Blanc<small>Château Nodoz</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>9,90 €</span><span class="produit-statut produit-statut--rupture">Rupture de stock</span></p>
+      </li><li class="produit" data-type="vin" data-region="sud-ouest" data-prix="8.9" data-statut="disponible" data-id="cotes-de-gascogne-vignerons-de-plaimont-xviii-saint-luc" data-texte="côtes de gascogne vignerons de plaimont xviii saint luc">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/cotes-gascogne-vignerons-plaimont-800.webp" srcset="/assets/images/cave/cotes-gascogne-vignerons-plaimont-400.webp 400w, /assets/images/cave/cotes-gascogne-vignerons-plaimont-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Côtes de Gascogne · Sud-Ouest</p>
+        <h3 class="produit-nom">XVIII Saint Luc<small>Vignerons de Plaimont</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Côtes de Gascogne XVIII Saint Luc">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="provence" data-prix="13.9" data-statut="disponible" data-id="cotes-de-provence-chateau-des-launes-cuvee-papillon" data-texte="côtes de provence château des launes cuvée papillon">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/cotes-provence-chateau-launes-800.webp" srcset="/assets/images/cave/cotes-provence-chateau-launes-400.webp 400w, /assets/images/cave/cotes-provence-chateau-launes-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Côtes de Provence</p>
+        <h3 class="produit-nom">Cuvée Papillon<small>Château des Launes</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>13,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Côtes de Provence Cuvée Papillon">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="rhone" data-prix="9.9" data-statut="disponible" data-id="cotes-du-rhone-collectif-rhonea-legende-des-toques" data-texte="côtes du rhône collectif rhonea légende des toques">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/cotes-rhone-collectif-rhonea-800.webp" srcset="/assets/images/cave/cotes-rhone-collectif-rhonea-400.webp 400w, /assets/images/cave/cotes-rhone-collectif-rhonea-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Côtes du Rhône</p>
+        <h3 class="produit-nom">Légende des Toques<small>Collectif Rhonea</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>9,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Côtes du Rhône Légende des Toques">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="rhone" data-prix="5.9" data-statut="disponible" data-id="cotes-du-rhone-domaine-les-magerans" data-texte="côtes du rhône domaine les magerans ">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/cotes-rhone-domaine-magerans-623.webp" srcset="/assets/images/cave/cotes-rhone-domaine-magerans-400.webp 400w, /assets/images/cave/cotes-rhone-domaine-magerans-623.webp 623w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="623" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Côtes du Rhône</p>
+        <h3 class="produit-nom">Domaine Les Magerans</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>5,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Côtes du Rhône Domaine Les Magerans">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="rhone" data-prix="6.9" data-statut="disponible" data-id="cotes-du-rhone-domaine-aubert" data-texte="côtes du rhône domaine aubert ">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/cotes-rhone-domaine-aubert-800.webp" srcset="/assets/images/cave/cotes-rhone-domaine-aubert-400.webp 400w, /assets/images/cave/cotes-rhone-domaine-aubert-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Côtes du Rhône</p>
+        <h3 class="produit-nom">Domaine Aubert</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>6,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Côtes du Rhône Domaine Aubert">Ajouter</button>
+      </li><li class="produit" data-type="aperitif" data-region="vendee" data-prix="8.9" data-statut="disponible" data-id="kiki-vendeen-domaine-mercier-epines-noires" data-texte="kiki vendéen domaine mercier épines noires">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/mer-kiki-900.webp" srcset="/assets/images/mer-kiki-480.webp 480w, /assets/images/mer-kiki-900.webp 900w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-vendee">Coin des Vendéens</span></div>
+        <p class="produit-app">Kiki Vendéen</p>
+        <h3 class="produit-nom">Épines Noires<small>Domaine Mercier</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Kiki Vendéen Épines Noires">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="9.9" data-statut="disponible" data-id="languedoc-domaine-calmel-joseph-ams-tram-gram" data-texte="languedoc domaine calmel &amp; joseph ams tram gram">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/languedoc-domaine-calmel-joseph-800.webp" srcset="/assets/images/cave/languedoc-domaine-calmel-joseph-400.webp 400w, /assets/images/cave/languedoc-domaine-calmel-joseph-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Languedoc</p>
+        <h3 class="produit-nom">AMS Tram Gram<small>Domaine Calmel &amp; Joseph</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>9,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Languedoc AMS Tram Gram">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="rhone" data-prix="7.9" data-statut="disponible" data-id="luberon-vignoble-de-marrenon-classique" data-texte="luberon vignoble de marrenon classique">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/luberon-vignoble-marrenon-classique-800.webp" srcset="/assets/images/cave/luberon-vignoble-marrenon-classique-400.webp 400w, /assets/images/cave/luberon-vignoble-marrenon-classique-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Luberon · Rhône</p>
+        <h3 class="produit-nom">Classique<small>Vignoble de Marrenon</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>7,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Luberon Classique">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="9.9" data-statut="disponible" data-id="minervois-domaine-la-borie-blanche" data-texte="minervois domaine la borie blanche ">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/minervois-domaine-borie-blanche-623.webp" srcset="/assets/images/cave/minervois-domaine-borie-blanche-400.webp 400w, /assets/images/cave/minervois-domaine-borie-blanche-623.webp 623w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="623" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Minervois · Languedoc</p>
+        <h3 class="produit-nom">Domaine La Borie Blanche</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>9,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Minervois Domaine La Borie Blanche">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="7.9" data-statut="disponible" data-id="pays-d-oc-domaine-j-moreau-fils-les-coches" data-texte="pays d&#39;oc domaine j. moreau &amp; fils les coches">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/pays-oc-domaine-j-800.webp" srcset="/assets/images/cave/pays-oc-domaine-j-400.webp 400w, /assets/images/cave/pays-oc-domaine-j-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Pays d&#39;Oc · Languedoc</p>
+        <h3 class="produit-nom">Les Coches<small>Domaine J. Moreau &amp; Fils</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>7,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Pays d&#39;Oc Les Coches">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="8.9" data-statut="disponible" data-id="pays-d-oc-domaine-les-jamelles-mourvedre" data-texte="pays d&#39;oc domaine les jamelles mourvèdre">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/pays-oc-domaine-jamelles-800.webp" srcset="/assets/images/cave/pays-oc-domaine-jamelles-400.webp 400w, /assets/images/cave/pays-oc-domaine-jamelles-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Pays d&#39;Oc · Languedoc</p>
+        <h3 class="produit-nom">Mourvèdre<small>Domaine Les Jamelles</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Pays d&#39;Oc Mourvèdre">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bourgogne" data-prix="19.9" data-statut="precommande" data-id="petit-chablis-domaine-guillaume-vrignaud-tradition" data-texte="petit chablis domaine guillaume vrignaud tradition">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/petit-chablis-domaine-guillaume-800.webp" srcset="/assets/images/cave/petit-chablis-domaine-guillaume-400.webp 400w, /assets/images/cave/petit-chablis-domaine-guillaume-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Petit Chablis · Bourgogne et Beaujolais</p>
+        <h3 class="produit-nom">Tradition<small>Domaine Guillaume Vrignaud</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>19,90 €</span><span class="produit-statut produit-statut--precommande">Précommande</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Petit Chablis Tradition">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="8.9" data-statut="disponible" data-id="saint-chinian-chateau-fontanche-les-uyeres-rouge" data-texte="saint-chinian château fontanche les uyères rouge">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/saint-chinian-chateau-fontanche-800.webp" srcset="/assets/images/cave/saint-chinian-chateau-fontanche-400.webp 400w, /assets/images/cave/saint-chinian-chateau-fontanche-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Saint-Chinian · Languedoc</p>
+        <h3 class="produit-nom">Les Uyères rouge<small>Château Fontanche</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Saint-Chinian Les Uyères rouge">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="sud-ouest" data-prix="24.9" data-statut="precommande" data-id="saint-mont-vignerons-de-plaimont-le-faite-rouge" data-texte="saint-mont vignerons de plaimont le faîte rouge">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/mer-faite-900.webp" srcset="/assets/images/mer-faite-480.webp 480w, /assets/images/mer-faite-900.webp 900w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Saint-Mont · Sud-Ouest</p>
+        <h3 class="produit-nom">Le Faîte rouge<small>Vignerons de Plaimont</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>24,90 €</span><span class="produit-statut produit-statut--precommande">Précommande</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Saint-Mont Le Faîte rouge">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="12.9" data-statut="disponible" data-id="saint-nicolas-de-bourgueil-domaine-de-la-cotelleraie-les-per" data-texte="saint-nicolas-de-bourgueil domaine de la cotelleraie les perruches">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/saint-nicolas-bourgueil-domaine-800.webp" srcset="/assets/images/cave/saint-nicolas-bourgueil-domaine-400.webp 400w, /assets/images/cave/saint-nicolas-bourgueil-domaine-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Saint-Nicolas-de-Bourgueil · Loire</p>
+        <h3 class="produit-nom">Les Perruches<small>Domaine de la Cotelleraie</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>12,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Saint-Nicolas-de-Bourgueil Les Perruches">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="12.9" data-statut="disponible" data-id="saumur-champigny-domaine-les-7-lieux-dits-les-poyeux" data-texte="saumur-champigny domaine les 7 lieux dits les poyeux">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/saumur-champigny-domaine-7-800.webp" srcset="/assets/images/cave/saumur-champigny-domaine-7-400.webp 400w, /assets/images/cave/saumur-champigny-domaine-7-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Saumur-Champigny · Loire</p>
+        <h3 class="produit-nom">Les Poyeux<small>Domaine Les 7 Lieux Dits</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>12,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Saumur-Champigny Les Poyeux">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="7.9" data-statut="disponible" data-id="val-de-loire-domaine-mercier-cuvee-m-addict-gris-gourmand" data-texte="val de loire domaine mercier cuvée m addict gris gourmand">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/mer-addict-900.webp" srcset="/assets/images/mer-addict-480.webp 480w, /assets/images/mer-addict-900.webp 900w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Val de Loire</p>
+        <h3 class="produit-nom">Cuvée M Addict Gris Gourmand<small>Domaine Mercier</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>7,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Val de Loire Cuvée M Addict Gris Gourmand">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="france" data-prix="8.9" data-statut="disponible" data-id="vin-de-france-domaine-antonin-rodet-grande-selection-chardon" data-texte="vin de france domaine antonin rodet grande sélection chardonnay">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/vin-france-domaine-antonin-800.webp" srcset="/assets/images/cave/vin-france-domaine-antonin-400.webp 400w, /assets/images/cave/vin-france-domaine-antonin-800.webp 800w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Vin de France</p>
+        <h3 class="produit-nom">Grande Sélection Chardonnay<small>Domaine Antonin Rodet</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Vin de France Grande Sélection Chardonnay">Ajouter</button>
+      </li><li class="produit" data-type="spiritueux" data-region="" data-prix="35.9" data-statut="disponible" data-id="pastis-la-distillerie-du-tigre-le-tigre-jaune" data-texte="pastis la distillerie du tigre le tigre jaune">
+        <div class="produit-visuel"><figure class="media produit-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/mer-pastis-900.webp" srcset="/assets/images/mer-pastis-480.webp 480w, /assets/images/mer-pastis-900.webp 900w" sizes="(max-width: 760px) 46vw, 18vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          </div>
+        <p class="produit-app">Pastis</p>
+        <h3 class="produit-nom">Le Tigre Jaune<small>La Distillerie du Tigre</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>35,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Pastis Le Tigre Jaune">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="rhone" data-prix="17.9" data-statut="disponible" data-id="beaumes-de-venise-domaine-la-brune" data-texte="beaumes-de-venise domaine la brune ">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Beaumes-de-Venise · Rhône</p>
+        <h3 class="produit-nom">Domaine La Brune</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>17,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Beaumes-de-Venise Domaine La Brune">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bordeaux" data-prix="9.9" data-statut="disponible" data-id="bordeaux-superieur-chateau-landereau-cuvee-classique" data-texte="bordeaux supérieur château landereau cuvée classique">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Bordeaux Supérieur</p>
+        <h3 class="produit-nom">Cuvée Classique<small>Château Landereau</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>9,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Bordeaux Supérieur Cuvée Classique">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="rhone" data-prix="9.9" data-statut="disponible" data-id="cotes-du-rhone-villages-domaine-du-vallon-plan-de-dieu" data-texte="côtes du rhône villages domaine du vallon plan de dieu">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Côtes du Rhône Villages</p>
+        <h3 class="produit-nom">Plan de Dieu<small>Domaine du Vallon</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>9,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Côtes du Rhône Villages Plan de Dieu">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="rhone" data-prix="9.9" data-statut="disponible" data-id="cotes-du-rhone-villages-domaine-piecaud-plan-de-dieu" data-texte="côtes du rhône villages domaine piecaud plan de dieu">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Côtes du Rhône Villages</p>
+        <h3 class="produit-nom">Plan de Dieu<small>Domaine Piecaud</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>9,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Côtes du Rhône Villages Plan de Dieu">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bordeaux" data-prix="9.9" data-statut="disponible" data-id="entre-deux-mers-chateau-landereau-cuvee-classique" data-texte="entre-deux-mers château landereau cuvée classique">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Entre-deux-Mers · Bordeaux</p>
+        <h3 class="produit-nom">Cuvée Classique<small>Château Landereau</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>9,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Entre-deux-Mers Cuvée Classique">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="17.9" data-statut="disponible" data-id="faugeres-abbaye-sylva-plana-les-novices" data-texte="faugères abbaye sylva plana les novices">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Faugères · Languedoc</p>
+        <h3 class="produit-nom">Les Novices<small>Abbaye Sylva Plana</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>17,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Faugères Les Novices">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="vendee" data-prix="8.9" data-statut="disponible" data-id="fiefs-vendeens-domaine-mercier-cuvee-m-l-arlequin" data-texte="fiefs vendéens domaine mercier cuvée m l&#39;arlequin">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          <span class="produit-vendee">Coin des Vendéens</span></div>
+        <p class="produit-app">Fiefs Vendéens</p>
+        <h3 class="produit-nom">Cuvée M L&#39;Arlequin<small>Domaine Mercier</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Fiefs Vendéens Cuvée M L&#39;Arlequin">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="vendee" data-prix="8.9" data-statut="disponible" data-id="fiefs-vendeens-domaine-mercier-cuvee-m-racine" data-texte="fiefs vendéens domaine mercier cuvée m racine">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          <span class="produit-vendee">Coin des Vendéens</span></div>
+        <p class="produit-app">Fiefs Vendéens</p>
+        <h3 class="produit-nom">Cuvée M Racine<small>Domaine Mercier</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Fiefs Vendéens Cuvée M Racine">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="vendee" data-prix="8.9" data-statut="disponible" data-id="fiefs-vendeens-domaine-mercier-cuvee-m-tete-de-crabe" data-texte="fiefs vendéens domaine mercier cuvée m tête de crabe">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          <span class="produit-vendee">Coin des Vendéens</span></div>
+        <p class="produit-app">Fiefs Vendéens</p>
+        <h3 class="produit-nom">Cuvée M Tête de Crabe<small>Domaine Mercier</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Fiefs Vendéens Cuvée M Tête de Crabe">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bourgogne" data-prix="19.9" data-statut="precommande" data-id="fleurie-maison-jean-loron-les-repentis" data-texte="fleurie maison jean loron les repentis">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Fleurie · Bourgogne et Beaujolais</p>
+        <h3 class="produit-nom">Les Repentis<small>Maison Jean Loron</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>19,90 €</span><span class="produit-statut produit-statut--precommande">Précommande</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Fleurie Les Repentis">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="8.9" data-statut="disponible" data-id="gros-plant-du-pays-nantais-famille-lieubeau-folle-blanche" data-texte="gros plant du pays nantais famille lieubeau folle blanche">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Gros Plant du Pays nantais · Loire</p>
+        <h3 class="produit-nom">Folle Blanche<small>Famille Lieubeau</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Gros Plant du Pays nantais Folle Blanche">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bourgogne" data-prix="23.9" data-statut="rupture" data-id="hautes-cotes-de-beaune-domaine-berger-rive" data-texte="hautes-côtes de beaune domaine berger-rive ">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Hautes-Côtes de Beaune · Bourgogne et Beaujolais</p>
+        <h3 class="produit-nom">Domaine Berger-Rive</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>23,90 €</span><span class="produit-statut produit-statut--rupture">Rupture de stock</span></p>
+      </li><li class="produit" data-type="vin" data-region="bourgogne" data-prix="24.9" data-statut="disponible" data-id="hautes-cotes-de-beaune-vignobles-picard" data-texte="hautes-côtes de beaune vignobles picard ">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Hautes-Côtes de Beaune · Bourgogne et Beaujolais</p>
+        <h3 class="produit-nom">Vignobles Picard</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>24,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Hautes-Côtes de Beaune Vignobles Picard">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bourgogne" data-prix="15.9" data-statut="disponible" data-id="julienas-domaine-du-maupas" data-texte="juliénas domaine du maupas ">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Juliénas · Bourgogne et Beaujolais</p>
+        <h3 class="produit-nom">Domaine du Maupas</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>15,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Juliénas Domaine du Maupas">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bordeaux" data-prix="19.9" data-statut="disponible" data-id="lalande-de-pomerol-maison-ginestet-croix-de-pomerus" data-texte="lalande-de-pomerol maison ginestet croix de pomerus">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Lalande-de-Pomerol · Bordeaux</p>
+        <h3 class="produit-nom">Croix de Pomerus<small>Maison Ginestet</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>19,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Lalande-de-Pomerol Croix de Pomerus">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="8.9" data-statut="disponible" data-id="languedoc-chateau-tapie" data-texte="languedoc château tapie ">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Languedoc</p>
+        <h3 class="produit-nom">Château Tapie</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Languedoc Château Tapie">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="rhone" data-prix="15.9" data-statut="precommande" data-id="lirac-domaine-maby-la-fermade-rouge" data-texte="lirac domaine maby la fermade rouge">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Lirac · Rhône</p>
+        <h3 class="produit-nom">La Fermade rouge<small>Domaine Maby</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>15,90 €</span><span class="produit-statut produit-statut--precommande">Précommande</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Lirac La Fermade rouge">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bordeaux" data-prix="11.9" data-statut="rupture" data-id="lussac-saint-emilion-chateau-les-couzins-2020" data-texte="lussac-saint-émilion château les couzins 2020">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Lussac-Saint-Émilion · Bordeaux</p>
+        <h3 class="produit-nom">2020<small>Château Les Couzins</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>11,90 €</span><span class="produit-statut produit-statut--rupture">Rupture de stock</span></p>
+      </li><li class="produit" data-type="vin" data-region="sud-ouest" data-prix="10.9" data-statut="disponible" data-id="madiran-vignerons-de-plaimont-maestria" data-texte="madiran vignerons de plaimont maestria">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Madiran · Sud-Ouest</p>
+        <h3 class="produit-nom">Maestria<small>Vignerons de Plaimont</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>10,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Madiran Maestria">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="6.9" data-statut="disponible" data-id="muscadet-sur-lie-vignobles-sourice-chateau-de-la-noe" data-texte="muscadet sur lie vignobles sourice château de la noë">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Muscadet sur lie · Loire</p>
+        <h3 class="produit-nom">Château de la Noë<small>Vignobles Sourice</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>6,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Muscadet sur lie Château de la Noë">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="8.9" data-statut="disponible" data-id="muscadet-sur-lie-le-clos-du-chaillou" data-texte="muscadet sur lie le clos du chaillou ">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Muscadet sur lie · Loire</p>
+        <h3 class="produit-nom">Le Clos du Chaillou</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Muscadet sur lie Le Clos du Chaillou">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="5.9" data-statut="disponible" data-id="pays-d-oc-domaine-les-cayolles" data-texte="pays d&#39;oc domaine les cayolles ">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Pays d&#39;Oc · Languedoc</p>
+        <h3 class="produit-nom">Domaine Les Cayolles</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>5,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Pays d&#39;Oc Domaine Les Cayolles">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="9.9" data-statut="disponible" data-id="pays-d-oc-les-producteurs-reunis-le-potele" data-texte="pays d&#39;oc les producteurs réunis le potelé">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Pays d&#39;Oc · Languedoc</p>
+        <h3 class="produit-nom">Le Potelé<small>Les Producteurs Réunis</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>9,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Pays d&#39;Oc Le Potelé">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="12.9" data-statut="rupture" data-id="pays-d-herault-moulin-de-gassac-albaran" data-texte="pays d&#39;hérault moulin de gassac albaran">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Pays d&#39;Hérault · Languedoc</p>
+        <h3 class="produit-nom">Albaran<small>Moulin de Gassac</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>12,90 €</span><span class="produit-statut produit-statut--rupture">Rupture de stock</span></p>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="12.9" data-statut="disponible" data-id="pays-d-herault-moulin-de-gassac-eraus" data-texte="pays d&#39;hérault moulin de gassac eraus">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Pays d&#39;Hérault · Languedoc</p>
+        <h3 class="produit-nom">Eraus<small>Moulin de Gassac</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>12,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Pays d&#39;Hérault Eraus">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="11.9" data-statut="rupture" data-id="pays-d-herault-moulin-de-gassac-guilhem" data-texte="pays d&#39;hérault moulin de gassac guilhem">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Pays d&#39;Hérault · Languedoc</p>
+        <h3 class="produit-nom">Guilhem<small>Moulin de Gassac</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>11,90 €</span><span class="produit-statut produit-statut--rupture">Rupture de stock</span></p>
+      </li><li class="produit" data-type="vin" data-region="sud-ouest" data-prix="11.9" data-statut="disponible" data-id="pecharmant-domaine-du-grand-jaure" data-texte="pécharmant domaine du grand jaure ">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Pécharmant · Sud-Ouest</p>
+        <h3 class="produit-nom">Domaine du Grand Jaure</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>11,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Pécharmant Domaine du Grand Jaure">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="13.9" data-statut="disponible" data-id="pic-saint-loup-vignobles-des-3-chateaux-les-deesses-muettes" data-texte="pic saint-loup vignobles des 3 châteaux les déesses muettes">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Pic Saint-Loup · Languedoc</p>
+        <h3 class="produit-nom">Les Déesses Muettes<small>Vignobles des 3 Châteaux</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>13,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Pic Saint-Loup Les Déesses Muettes">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bordeaux" data-prix="12.9" data-statut="disponible" data-id="puisseguin-saint-emilion-domaine-champs-d-elise" data-texte="puisseguin-saint-émilion domaine champs d&#39;élise ">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Puisseguin-Saint-Émilion · Bordeaux</p>
+        <h3 class="produit-nom">Domaine Champs d&#39;Élise</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>12,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Puisseguin-Saint-Émilion Domaine Champs d&#39;Élise">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="bordeaux" data-prix="15.9" data-statut="precommande" data-id="puisseguin-saint-emilion-vignobles-robin-lafugie-chateau-la-" data-texte="puisseguin-saint-émilion vignobles robin lafugie château la devise">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Puisseguin-Saint-Émilion · Bordeaux</p>
+        <h3 class="produit-nom">Château La Devise<small>Vignobles Robin Lafugie</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>15,90 €</span><span class="produit-statut produit-statut--precommande">Précommande</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Puisseguin-Saint-Émilion Château La Devise">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="rhone" data-prix="15.9" data-statut="precommande" data-id="rasteau-domaine-de-pisan" data-texte="rasteau domaine de pisan ">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Rasteau · Rhône</p>
+        <h3 class="produit-nom">Domaine de Pisan</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>15,90 €</span><span class="produit-statut produit-statut--precommande">Précommande</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Rasteau Domaine de Pisan">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="8.9" data-statut="disponible" data-id="saint-chinian-chateau-fontanche-les-uyeres-rose" data-texte="saint-chinian château fontanche les uyères rosé">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Saint-Chinian · Languedoc</p>
+        <h3 class="produit-nom">Les Uyères rosé<small>Château Fontanche</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Saint-Chinian Les Uyères rosé">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="8.9" data-statut="disponible" data-id="saint-guilhem-le-desert-vignobles-des-3-chateaux-l-addition" data-texte="saint-guilhem-le-désert vignobles des 3 châteaux l&#39;addition">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Saint-Guilhem-le-Désert · Languedoc</p>
+        <h3 class="produit-nom">L&#39;Addition<small>Vignobles des 3 Châteaux</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>8,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Saint-Guilhem-le-Désert L&#39;Addition">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="sud-ouest" data-prix="9.9" data-statut="disponible" data-id="saint-mont-vignerons-de-plaimont-rose-d-enfer" data-texte="saint-mont vignerons de plaimont rosé d&#39;enfer">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Saint-Mont · Sud-Ouest</p>
+        <h3 class="produit-nom">Rosé d&#39;Enfer<small>Vignerons de Plaimont</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>9,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Saint-Mont Rosé d&#39;Enfer">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="12.9" data-statut="precommande" data-id="saint-nicolas-de-bourgueil-chateau-le-moulin-neuf-amphore" data-texte="saint-nicolas-de-bourgueil château le moulin-neuf amphore">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Saint-Nicolas-de-Bourgueil · Loire</p>
+        <h3 class="produit-nom">Amphore<small>Château Le Moulin-Neuf</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>12,90 €</span><span class="produit-statut produit-statut--precommande">Précommande</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Saint-Nicolas-de-Bourgueil Amphore">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="14.9" data-statut="rupture" data-id="saumur-domaine-fouet-l-ardillon" data-texte="saumur domaine fouet l&#39;ardillon">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Saumur · Loire</p>
+        <h3 class="produit-nom">L&#39;Ardillon<small>Domaine Fouet</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>14,90 €</span><span class="produit-statut produit-statut--rupture">Rupture de stock</span></p>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="11.9" data-statut="disponible" data-id="saumur-champigny-domaine-saint-vincent-trezellieres" data-texte="saumur-champigny domaine saint vincent trézellières">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Saumur-Champigny · Loire</p>
+        <h3 class="produit-nom">Trézellières<small>Domaine Saint Vincent</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>11,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Saumur-Champigny Trézellières">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="languedoc" data-prix="6.9" data-statut="disponible" data-id="terres-du-midi-domaine-eric-gelly-petite-envie" data-texte="terres du midi domaine éric gelly petite envie">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Terres du Midi · Languedoc</p>
+        <h3 class="produit-nom">Petite Envie<small>Domaine Éric Gelly</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>6,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Terres du Midi Petite Envie">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="14.9" data-statut="disponible" data-id="val-de-loire-chai-berteaud-manceau-source" data-texte="val de loire chai berteaud manceau source">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Val de Loire</p>
+        <h3 class="produit-nom">Source<small>Chai Berteaud Manceau</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>14,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Val de Loire Source">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="13.9" data-statut="disponible" data-id="val-de-loire-domaine-des-brumes-maison-rose" data-texte="val de loire domaine des brumes maison rose">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Val de Loire</p>
+        <h3 class="produit-nom">Maison Rose<small>Domaine des Brumes</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>13,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Val de Loire Maison Rose">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="12.9" data-statut="disponible" data-id="val-de-loire-domaine-fournier-pere-et-fils-cuvee-mmm-sauvign" data-texte="val de loire domaine fournier père et fils cuvée mmm sauvignon blanc">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Val de Loire</p>
+        <h3 class="produit-nom">Cuvée MMM Sauvignon blanc<small>Domaine Fournier Père et Fils</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>12,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Val de Loire Cuvée MMM Sauvignon blanc">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="13.9" data-statut="disponible" data-id="val-de-loire-domaine-mercier-cuvee-m-unik" data-texte="val de loire domaine mercier cuvée m unik">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Val de Loire</p>
+        <h3 class="produit-nom">Cuvée M Unik<small>Domaine Mercier</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>13,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Val de Loire Cuvée M Unik">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="7.9" data-statut="disponible" data-id="val-de-loire-domaines-baudry-dutour-petit-lieu-dit" data-texte="val de loire domaines baudry &amp; dutour petit lieu-dit">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Val de Loire</p>
+        <h3 class="produit-nom">Petit Lieu-Dit<small>Domaines Baudry &amp; Dutour</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>7,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Val de Loire Petit Lieu-Dit">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="loire" data-prix="12.9" data-statut="disponible" data-id="valencay-domaine-sebastien-vaillant" data-texte="valençay domaine sébastien vaillant ">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Valençay · Loire</p>
+        <h3 class="produit-nom">Domaine Sébastien Vaillant</h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>12,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Valençay Domaine Sébastien Vaillant">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="monde" data-prix="14.9" data-statut="disponible" data-id="vin-australien-see-no-evil-chardonnay" data-texte="vin australien see no evil chardonnay">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Vin australien · Ailleurs</p>
+        <h3 class="produit-nom">Chardonnay<small>See No Evil</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>14,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Vin australien Chardonnay">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="france" data-prix="10.9" data-statut="precommande" data-id="vin-de-france-chai-berteaud-manceau-chardonnay-sauvignon" data-texte="vin de france chai berteaud manceau chardonnay sauvignon">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Vin de France</p>
+        <h3 class="produit-nom">Chardonnay Sauvignon<small>Chai Berteaud Manceau</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>10,90 €</span><span class="produit-statut produit-statut--precommande">Précommande</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Vin de France Chardonnay Sauvignon">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="france" data-prix="11.9" data-statut="disponible" data-id="vin-de-france-chai-berteaud-manceau-clairet" data-texte="vin de france chai berteaud manceau clairet">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Vin de France</p>
+        <h3 class="produit-nom">Clairet<small>Chai Berteaud Manceau</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>11,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Vin de France Clairet">Ajouter</button>
+      </li><li class="produit" data-type="vin" data-region="france" data-prix="15.9" data-statut="rupture" data-id="vin-de-france-chateau-chasserat-generation-x" data-texte="vin de france château chasserat génération x">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Vin de France</p>
+        <h3 class="produit-nom">Génération X<small>Château Chasserat</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>15,90 €</span><span class="produit-statut produit-statut--rupture">Rupture de stock</span></p>
+      </li><li class="produit" data-type="vin" data-region="france" data-prix="19.9" data-statut="disponible" data-id="vin-de-france-chateau-chasserat-generation-y-blanc" data-texte="vin de france château chasserat génération y blanc">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--vin" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Vin de France</p>
+        <h3 class="produit-nom">Génération Y blanc<small>Château Chasserat</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>19,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Vin de France Génération Y blanc">Ajouter</button>
+      </li><li class="produit" data-type="spiritueux" data-region="" data-prix="43.9" data-statut="disponible" data-id="gin-domaine-elie-raby-marie" data-texte="gin domaine elie raby marie">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--spiritueux" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Gin</p>
+        <h3 class="produit-nom">Marie<small>Domaine Elie Raby</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>43,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Gin Marie">Ajouter</button>
+      </li><li class="produit" data-type="spiritueux" data-region="" data-prix="29.9" data-statut="disponible" data-id="limoncello-la-distillerie-du-tigre-leon" data-texte="limoncello la distillerie du tigre léon">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--spiritueux" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Limoncello</p>
+        <h3 class="produit-nom">Léon<small>La Distillerie du Tigre</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>29,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Limoncello Léon">Ajouter</button>
+      </li><li class="produit" data-type="spiritueux" data-region="" data-prix="24.9" data-statut="disponible" data-id="liqueur-de-cafe-distillerie-vrignaud-kamok" data-texte="liqueur de café distillerie vrignaud kamok">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--spiritueux" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Liqueur de café</p>
+        <h3 class="produit-nom">Kamok<small>Distillerie Vrignaud</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>24,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Liqueur de café Kamok">Ajouter</button>
+      </li><li class="produit" data-type="spiritueux" data-region="" data-prix="19.9" data-statut="disponible" data-id="liqueur-de-caramel-distillerie-vrignaud-delice-de-caramel" data-texte="liqueur de caramel distillerie vrignaud délice de caramel">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--spiritueux" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Liqueur de caramel</p>
+        <h3 class="produit-nom">Délice de Caramel<small>Distillerie Vrignaud</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>19,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Liqueur de caramel Délice de Caramel">Ajouter</button>
+      </li><li class="produit" data-type="spiritueux" data-region="" data-prix="16.9" data-statut="disponible" data-id="liqueur-de-menthe-distillerie-vrignaud-mentilla" data-texte="liqueur de menthe distillerie vrignaud mentilla">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--spiritueux" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Liqueur de menthe</p>
+        <h3 class="produit-nom">Mentilla<small>Distillerie Vrignaud</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>16,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Liqueur de menthe Mentilla">Ajouter</button>
+      </li><li class="produit" data-type="spiritueux" data-region="" data-prix="27.9" data-statut="disponible" data-id="liqueur-de-poire-distillerie-vrignaud-la-richelieu" data-texte="liqueur de poire distillerie vrignaud la richelieu">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--spiritueux" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Liqueur de poire</p>
+        <h3 class="produit-nom">La Richelieu<small>Distillerie Vrignaud</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>27,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Liqueur de poire La Richelieu">Ajouter</button>
+      </li><li class="produit" data-type="spiritueux" data-region="" data-prix="49.9" data-statut="disponible" data-id="rhum-domaine-elie-raby-fut-de-bourbon" data-texte="rhum domaine elie raby fût de bourbon">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--spiritueux" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Rhum</p>
+        <h3 class="produit-nom">Fût de Bourbon<small>Domaine Elie Raby</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>49,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Rhum Fût de Bourbon">Ajouter</button>
+      </li><li class="produit" data-type="spiritueux" data-region="" data-prix="59.9" data-statut="disponible" data-id="rhum-domaine-elie-raby-fut-de-cerise" data-texte="rhum domaine elie raby fût de cerise">
+        <div class="produit-visuel"><svg class="bt-dessin bt-dessin--spiritueux" viewBox="0 0 80 200" aria-hidden="true"><path d="M33 10 h14 v34 c0 10 15 14 15 30 v108 c0 5 -4 8 -9 8 h-26 c-5 0 -9 -3 -9 -8 v-108 c0 -16 15 -20 15 -30z"/><rect x="24" y="112" width="32" height="40" rx="2"/></svg>
+          </div>
+        <p class="produit-app">Rhum</p>
+        <h3 class="produit-nom">Fût de Cerise<small>Domaine Elie Raby</small></h3>
+        <p class="produit-bas"><span class="produit-prix" data-prix>59,90 €</span><span class="produit-statut produit-statut--disponible">Disponible</span></p>
+        <button type="button" class="produit-ajout" data-ajout aria-label="Ajouter : Rhum Fût de Cerise">Ajouter</button>
+      </li>
+    </ul>
+    <p class="cat-vide" data-vide hidden>Aucune bouteille ne correspond : élargissez la recherche. <button type="button" class="lien-bouton" data-reinit>Tout afficher</button></p>
+    <p class="cat-demo">Sélection lue sur la boutique actuelle : la liste complète sera importée.</p>
+  </div>
+</section>
+<section class="cadeau-bande" id="offrir">
+  <div class="conteneur cadeau-grille">
+    <figure class="media cadeau-media" data-anime="rideau" style="--cadrage:50% 60%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/rayons-1200.webp" srcset="/assets/images/rayons-640.webp 640w, /assets/images/rayons-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 40vw" alt="Les rayons de la cave, bouteilles et ardoises" width="1200" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <p class="surtitre" data-anime>Offrir</p>
+      <h2 data-anime="lignes">Une bouteille dans son sac cadeau</h2>
+      <p data-anime>Sac 1, 2 ou 3 bouteilles : 1 €. Ou une carte cadeau du montant de votre choix.</p>
+      <svg class="sac" viewBox="0 0 160 120" aria-hidden="true" data-effet="sac-cadeau"><path class="sac-anse" d="M58 40 c0 -26 44 -26 44 0" fill="none" stroke="#0E3B4F" stroke-width="5" stroke-linecap="round"/><path d="M36 40 h88 l10 74 h-108z" fill="#9E1B32"/><path class="sac-bt" d="M74 10 h12 v18 c0 6 8 8 8 16 v30 h-28 v-30 c0 -8 8 -10 8 -16z" fill="#1F3B2C"/></svg>
+      <p data-anime><a href="/extras#carte-cadeau" class="lien-fleche" data-libelle="Les extras">La carte cadeau</a></p>
+    </div>
+  </div>
+</section>
+<div class="panier" id="panier" data-panier role="dialog" aria-modal="true" aria-labelledby="panier-titre" data-recouvrement hidden>
+  <div class="panier-fond" data-panier-fermer></div>
+  <div class="panier-tiroir">
+    <div class="panier-tete"><h2 id="panier-titre">Votre panier</h2><button type="button" class="panier-x" data-panier-fermer aria-label="Fermer le panier">×</button></div>
+    <ul class="panier-liste" data-panier-liste></ul>
+    <p class="panier-vide" data-panier-vide>Votre panier est vide.</p>
+    <label class="bascule"><input type="checkbox" data-panier-cadeau> Sac cadeau (1 €)</label>
+    <fieldset class="panier-mode"><legend class="visuellement-cache">Mode</legend>
+      <label><input type="radio" name="mode" value="retrait" checked> Retrait à la cave</label>
+      <label><input type="radio" name="mode" value="livraison"> Livraison secteur sablais ou La Roche-sur-Yon</label>
+    </fieldset>
+    <p class="panier-total"><span>Total</span> <strong data-panier-total data-prix>0,00 €</strong></p>
+    <button type="button" class="bouton panier-commander" data-panier-commander>Commander (simulé)</button>
+    <p class="panier-msg" data-panier-msg role="status" hidden>Commande simulée : rien n&#39;a été envoyé ni payé. Votre panier a été vidé.</p>
+    <p class="panier-evin">Vente d&#39;alcool interdite aux mineurs.</p>
+  </div>
+</div>
+<p class="visuellement-cache" aria-live="polite" data-annonce></p>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-240.webp" alt="" width="96" height="94" loading="lazy">
+      <p class="pied-devise">Du vin, des copains !</p>
+    </div>
+    <div>
+      <p><strong>La Cave Sablaise</strong></p>
+      <p>32 promenade de l&#39;Amiral Lafargue, sur le remblai<br>85100 Les Sables-d&#39;Olonne<br><a href="tel:+33251326160">02 51 32 61 60</a><br><a href="mailto:juliette_steeve@lacavesablaise.fr">juliette_steeve@lacavesablaise.fr</a></p>
+      <p class="pied-jours">Ouvert dès 11 h. Fermé le lundi ; le lundi et le mardi hors saison et hors vacances scolaires.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/bar-a-manger" data-libelle="Bar à manger">Bar à manger</a></li><li><a href="/cave" data-libelle="La cave" aria-current="page">La cave</a></li><li><a href="/extras" data-libelle="Les extras">Les extras</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p class="pied-evin">L&#39;abus d&#39;alcool est dangereux pour la santé, à consommer avec modération. Vente d&#39;alcool interdite aux mineurs.</p>
+    <p>Mentions légales · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : réservations, panier et envois sont simulés.</p>
+    <p>© La Cave Sablaise</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33251326160">Appeler</a>
+  <button type="button" class="bouton panier-bouton-barre" data-panier-ouvrir aria-controls="panier" aria-expanded="false">Panier <span class="panier-nb" data-panier-nb>0</span></button>
+</div>
+</body>
+</html>

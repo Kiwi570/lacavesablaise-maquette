@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Cave Sablaise : cave à vin et bar à manger sur le remblai des Sables-d&#39;Olonne</title>
+<meta name="description" content="Cave à vin et bar à manger sur le remblai des Sables-d&#39;Olonne : vins, bières et spiritueux sur place ou à emporter, petite restauration toute la journée dès 11 h 30, kits de plage.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lacavesablaise-maquette.vercel.app/">
+<style>:root{--fond:#F3F5F2;--texte:#0E2A36;--voile-fond:#0E3B4F;--ouverture-fond:#F3F5F2;--menu-fond:#0E3B4F}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F3F5F2">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Cave Sablaise">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="La Cave Sablaise : cave à vin et bar à manger sur le remblai des Sables-d&#39;Olonne">
+<meta property="og:description" content="Cave à vin et bar à manger sur le remblai des Sables-d&#39;Olonne : vins, bières et spiritueux sur place ou à emporter, petite restauration toute la journée dès 11 h 30, kits de plage.">
+<meta property="og:url" content="https://lacavesablaise-maquette.vercel.app/">
+<meta property="og:image" content="https://lacavesablaise-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La Cave Sablaise, cave à vin et bar à manger sur le remblai">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["WineBar","LiquorStore"],"name":"La Cave Sablaise","url":"https://lacavesablaise-maquette.vercel.app/","telephone":"+33251326160","email":"juliette_steeve@lacavesablaise.fr","slogan":"Du vin, des copains !","address":{"@type":"PostalAddress","streetAddress":"32 promenade de l'Amiral Lafargue","postalCode":"85100","addressLocality":"Les Sables-d'Olonne","addressCountry":"FR"},"description":"Cave à vin et bar à manger sur le remblai des Sables-d'Olonne : vins, bières et spiritueux sur place ou à emporter, petite restauration toute la journée dès 11 h 30."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-blanc-240.webp" alt="" width="240" height="81"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-480.webp" alt="" width="240" height="235" data-ouverture-objet>
+  <p class="ouverture-nom">La Cave Sablaise</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Cave à vin · Bar à manger</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="La Cave Sablaise" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo-240.webp" alt="" width="48" height="47"><span>La Cave Sablaise</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/bar-a-manger" data-libelle="Bar à manger">Bar à manger</a></li><li><a href="/cave" data-libelle="La cave">La cave</a></li><li><a href="/extras" data-libelle="Les extras">Les extras</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#reserver" data-libelle="Contact">Réserver une table</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/bar-a-manger" class="menu-lien" data-libelle="Bar à manger">Bar à manger</a></li><li style="--i:2"><a href="/cave" class="menu-lien" data-libelle="La cave">La cave</a></li><li style="--i:3"><a href="/extras" class="menu-lien" data-libelle="Les extras">Les extras</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33251326160">Appeler 02 51 32 61 60</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv" id="debut" data-boucle-css>
+  <figure class="media ouv-media" data-grok style="--cadrage:60% 55%;--cadrage-mobile:62% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-ouverture-mobile-640.webp 640w, /assets/images/grok/accueil-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-ouverture-1280.webp" srcset="/assets/images/grok/accueil-ouverture-640.webp 640w, /assets/images/grok/accueil-ouverture-1280.webp 1280w, /assets/images/grok/accueil-ouverture-1920.webp 1920w" sizes="100vw" alt="La plage et l&#39;océan vus depuis le remblai, deux verres de rouge sur une petite table" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <svg class="ouv-houle" data-effet="houle" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C 120 10 240 50 360 30 S 600 10 720 30 S 960 50 1080 30 S 1320 10 1440 30 S 1680 50 1800 30 S 2040 10 2160 30 S 2400 50 2520 30 S 2760 10 2880 30"/></svg>
+  <div class="ouv-texte">
+    <p class="ouv-sur" data-anime="gsap">Cave à vin · Bar à manger · Les Sables-d&#39;Olonne</p>
+    <h1 class="ouv-titre"><span class="ouv-ligne-m"><span class="ouv-ligne" data-anime="gsap">Une cave à vin</span></span> <span class="ouv-ligne-m"><span class="ouv-ligne" data-anime="gsap">pas comme les autres,</span></span> <span class="ouv-ligne-m"><span class="ouv-ligne" data-anime="gsap">sur le remblai.</span></span></h1>
+    <p class="ouv-intro masque-ecran-bas" data-anime="gsap">Des vins choisis, des bières et des spiritueux, sur place ou à emporter. Et de quoi manger toute la journée dès 11 h 30, à deux pas de la plage.</p>
+    <div class="ouv-actions" data-anime="gsap">
+      <a href="/contact#reserver" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Réserver une table</a>
+      <a href="/cave" class="bouton bouton--clair" data-libelle="La cave">La cave en ligne</a>
+    </div>
+    <p class="ouv-statut statut" data-info-cle data-anime="gsap" data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Ouvert dès 11 h, du mercredi au dimanche</span></p>
+  </div>
+  <div class="pastille" data-iris-centre="disque">
+    <svg class="pastille-anneau" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="pastille-cercle" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs><text><textPath href="#pastille-cercle" textLength="486" lengthAdjust="spacing">Du vin, des copains ! · Cave à vin · Bar à manger · </textPath></text></svg>
+    <img class="pastille-logo" src="/assets/images/logo-240.webp" alt="" width="240" height="235">
+  </div>
+  <button type="button" class="pause-houle" data-pause-pour="debut" data-libelle-pause="Pause" data-libelle-lecture="Lecture" aria-label="Pause : vagues"><span data-libelle-bouton>Pause</span></button>
+</section>
+<section class="bar" id="bar">
+  <div class="conteneur bar-tete">
+    <div>
+      <p class="surtitre" data-anime>Le bar à manger</p>
+      <h2 data-anime="lignes">À table dès <span class="insecable">11 h 30</span>, en continu</h2>
+    </div>
+    <p class="bar-texte" data-anime>Huit assiettes simples, toutes signées par un producteur d&#39;ici ou d&#39;à côté. Sur place ou à emporter.</p>
+  </div>
+  <ul class="conteneur assiettes" data-anime="cascade">
+    <li class="assiette">
+      <figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-fruits-de-mer-900.webp" srcset="/assets/images/plat-fruits-de-mer-480.webp 480w, /assets/images/plat-fruits-de-mer-900.webp 900w" sizes="(max-width: 760px) 46vw, 23vw" alt="" width="900" height="1126" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Les fruits de mer</h3>
+      <p class="etiquette" data-effet="etiquettes"><span>Vendée Crustacés</span></p>
+    </li><li class="assiette">
+      <figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-tartinades-900.webp" srcset="/assets/images/plat-tartinades-480.webp 480w, /assets/images/plat-tartinades-900.webp 900w" sizes="(max-width: 760px) 46vw, 23vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Les tartinades</h3>
+      <p class="etiquette" data-effet="etiquettes"><span>La Sablaise</span></p>
+    </li><li class="assiette">
+      <figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-soupe-900.webp" srcset="/assets/images/plat-soupe-480.webp 480w, /assets/images/plat-soupe-900.webp 900w" sizes="(max-width: 760px) 46vw, 23vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>La soupe de poissons</h3>
+      <p class="etiquette" data-effet="etiquettes"><span>40 % de poissons</span></p>
+    </li><li class="assiette">
+      <figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-camembert-900.webp" srcset="/assets/images/plat-camembert-480.webp 480w, /assets/images/plat-camembert-900.webp 900w" sizes="(max-width: 760px) 46vw, 23vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Le camembert rôti</h3>
+      <p class="etiquette" data-effet="etiquettes"><span>En solo ou à partager</span></p>
+    </li><li class="assiette">
+      <figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-assiette-900.webp" srcset="/assets/images/plat-assiette-480.webp 480w, /assets/images/plat-assiette-900.webp 900w" sizes="(max-width: 760px) 46vw, 23vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Fromages et charcuterie</h3>
+      <p class="etiquette" data-effet="etiquettes"><span>Individuelle ou à partager</span></p>
+    </li><li class="assiette">
+      <figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-mogettes-900.webp" srcset="/assets/images/plat-mogettes-480.webp 480w, /assets/images/plat-mogettes-900.webp 900w" sizes="(max-width: 760px) 46vw, 23vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Les mogettes de Vendée</h3>
+      <p class="etiquette" data-effet="etiquettes"><span>Recette à l&#39;ancienne</span></p>
+    </li><li class="assiette">
+      <figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-desserts-900.webp" srcset="/assets/images/plat-desserts-480.webp 480w, /assets/images/plat-desserts-900.webp 900w" sizes="(max-width: 760px) 46vw, 23vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Les desserts</h3>
+      <p class="etiquette" data-effet="etiquettes"><span>Beillevaire</span></p>
+    </li><li class="assiette">
+      <figure class="media assiette-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/plat-cafe-gourmand-900.webp" srcset="/assets/images/plat-cafe-gourmand-480.webp 480w, /assets/images/plat-cafe-gourmand-900.webp 900w" sizes="(max-width: 760px) 46vw, 23vw" alt="" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h3>Café ou thé gourmand</h3>
+      <p class="etiquette" data-effet="etiquettes"><span>Carré Gourmand</span></p>
+    </li>
+  </ul>
+  <p class="conteneur bar-lien" data-anime><a href="/bar-a-manger" class="lien-fleche" data-libelle="Bar à manger">Toute la carte du bar à manger</a></p>
+</section>
+<section class="kit" id="kit" data-moment data-scene data-entete-cache data-choix="muscadet" aria-labelledby="kit-titre">
+  <div class="kit-cadre" data-collant>
+    <div class="kit-decor" aria-hidden="true"><div class="kit-piste" data-effet="kit-de-plage">
+<svg class="kit-panneau kit-panneau--cave" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <rect width="1200" height="800" fill="#EEF1EE"/>
+  <rect x="0" y="610" width="1200" height="190" fill="#C9A37C"/><rect x="0" y="610" width="1200" height="10" fill="#B48C64"/>
+  <g fill="#B48C64"><rect x="60" y="120" width="420" height="8"/><rect x="60" y="212" width="420" height="8"/><rect x="60" y="304" width="420" height="8"/><rect x="60" y="396" width="420" height="8"/><rect x="60" y="488" width="420" height="8"/><rect x="60" y="120" width="8" height="490"/><rect x="472" y="120" width="8" height="490"/></g>
+  <g><circle cx="100" cy="172" r="19" fill="#0E3B4F"/><circle cx="100" cy="172" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="156" cy="172" r="19" fill="#9E1B32"/><circle cx="156" cy="172" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="212" cy="172" r="19" fill="#5F7B4E"/><circle cx="212" cy="172" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="268" cy="172" r="19" fill="#2E6E86"/><circle cx="268" cy="172" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="324" cy="172" r="19" fill="#0E3B4F"/><circle cx="324" cy="172" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="380" cy="172" r="19" fill="#9E1B32"/><circle cx="380" cy="172" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="436" cy="172" r="19" fill="#5F7B4E"/><circle cx="436" cy="172" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="100" cy="264" r="19" fill="#9E1B32"/><circle cx="100" cy="264" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="156" cy="264" r="19" fill="#5F7B4E"/><circle cx="156" cy="264" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="212" cy="264" r="19" fill="#2E6E86"/><circle cx="212" cy="264" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="268" cy="264" r="19" fill="#0E3B4F"/><circle cx="268" cy="264" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="324" cy="264" r="19" fill="#9E1B32"/><circle cx="324" cy="264" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="380" cy="264" r="19" fill="#5F7B4E"/><circle cx="380" cy="264" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="436" cy="264" r="19" fill="#2E6E86"/><circle cx="436" cy="264" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="100" cy="356" r="19" fill="#5F7B4E"/><circle cx="100" cy="356" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="156" cy="356" r="19" fill="#2E6E86"/><circle cx="156" cy="356" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="212" cy="356" r="19" fill="#0E3B4F"/><circle cx="212" cy="356" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="268" cy="356" r="19" fill="#9E1B32"/><circle cx="268" cy="356" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="324" cy="356" r="19" fill="#5F7B4E"/><circle cx="324" cy="356" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="380" cy="356" r="19" fill="#2E6E86"/><circle cx="380" cy="356" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="436" cy="356" r="19" fill="#0E3B4F"/><circle cx="436" cy="356" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="100" cy="448" r="19" fill="#2E6E86"/><circle cx="100" cy="448" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="156" cy="448" r="19" fill="#0E3B4F"/><circle cx="156" cy="448" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="212" cy="448" r="19" fill="#9E1B32"/><circle cx="212" cy="448" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="268" cy="448" r="19" fill="#5F7B4E"/><circle cx="268" cy="448" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="324" cy="448" r="19" fill="#2E6E86"/><circle cx="324" cy="448" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="380" cy="448" r="19" fill="#0E3B4F"/><circle cx="380" cy="448" r="8" fill="#EEF1EE" opacity=".55"/><circle cx="436" cy="448" r="19" fill="#9E1B32"/><circle cx="436" cy="448" r="8" fill="#EEF1EE" opacity=".55"/></g>
+  <rect x="760" y="170" width="300" height="200" rx="10" fill="#22343C"/><rect x="772" y="182" width="276" height="176" rx="6" fill="#2E4651"/>
+  <g stroke="#EEF1EE" stroke-width="5" stroke-linecap="round" opacity=".75"><path d="M800 220h150M800 262h200M800 304h120"/></g>
+</svg>
+<svg class="kit-panneau kit-panneau--remblai" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <rect width="1200" height="800" fill="#DCEBEF"/><rect y="330" width="1200" height="140" fill="#2E6E86"/><rect y="330" width="1200" height="6" fill="#4F8BA0"/>
+  <rect y="470" width="1200" height="40" fill="#E6D6B8"/>
+  <rect y="505" width="1200" height="105" fill="#FFFFFF"/><g fill="#E3E8E6"><rect x="30" y="525" width="40" height="70" rx="6"/><rect x="130" y="525" width="40" height="70" rx="6"/><rect x="230" y="525" width="40" height="70" rx="6"/><rect x="330" y="525" width="40" height="70" rx="6"/><rect x="430" y="525" width="40" height="70" rx="6"/><rect x="530" y="525" width="40" height="70" rx="6"/><rect x="630" y="525" width="40" height="70" rx="6"/><rect x="730" y="525" width="40" height="70" rx="6"/><rect x="830" y="525" width="40" height="70" rx="6"/><rect x="930" y="525" width="40" height="70" rx="6"/><rect x="1030" y="525" width="40" height="70" rx="6"/><rect x="1130" y="525" width="40" height="70" rx="6"/><rect x="1230" y="525" width="40" height="70" rx="6"/></g>
+  <rect y="610" width="1200" height="190" fill="#E9E2D4"/><g stroke="#D6CDBB" stroke-width="3"><path d="M0 610 L-60 800"/><path d="M110 610 L50 800"/><path d="M220 610 L160 800"/><path d="M330 610 L270 800"/><path d="M440 610 L380 800"/><path d="M550 610 L490 800"/><path d="M660 610 L600 800"/><path d="M770 610 L710 800"/><path d="M880 610 L820 800"/><path d="M990 610 L930 800"/><path d="M1100 610 L1040 800"/><path d="M1210 610 L1150 800"/></g>
+</svg>
+<svg class="kit-panneau kit-panneau--plage" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <rect width="1200" height="800" fill="#DCEBEF"/><circle cx="930" cy="170" r="62" fill="#F7D89A"/>
+  <rect y="330" width="1200" height="170" fill="#2E6E86"/><rect y="330" width="1200" height="6" fill="#4F8BA0"/>
+  <path class="kit-ecume" d="M0 488 C 150 470 300 505 450 486 S 750 470 900 490 S 1100 500 1200 484 V 520 H0Z" fill="#F4F7F5"/>
+  <rect y="510" width="1200" height="290" fill="#E6D6B8"/>
+  <g fill="#D7C39E"><ellipse cx="0" cy="560" rx="14" ry="3"/><ellipse cx="173" cy="597" rx="14" ry="3"/><ellipse cx="346" cy="634" rx="14" ry="3"/><ellipse cx="519" cy="671" rx="14" ry="3"/><ellipse cx="692" cy="708" rx="14" ry="3"/><ellipse cx="865" cy="745" rx="14" ry="3"/><ellipse cx="1038" cy="562" rx="14" ry="3"/><ellipse cx="11" cy="599" rx="14" ry="3"/><ellipse cx="184" cy="636" rx="14" ry="3"/><ellipse cx="357" cy="673" rx="14" ry="3"/><ellipse cx="530" cy="710" rx="14" ry="3"/><ellipse cx="703" cy="747" rx="14" ry="3"/><ellipse cx="876" cy="564" rx="14" ry="3"/><ellipse cx="1049" cy="601" rx="14" ry="3"/><ellipse cx="22" cy="638" rx="14" ry="3"/><ellipse cx="195" cy="675" rx="14" ry="3"/><ellipse cx="368" cy="712" rx="14" ry="3"/><ellipse cx="541" cy="749" rx="14" ry="3"/><ellipse cx="714" cy="566" rx="14" ry="3"/><ellipse cx="887" cy="603" rx="14" ry="3"/><ellipse cx="1060" cy="640" rx="14" ry="3"/><ellipse cx="33" cy="677" rx="14" ry="3"/><ellipse cx="206" cy="714" rx="14" ry="3"/><ellipse cx="379" cy="751" rx="14" ry="3"/><ellipse cx="552" cy="568" rx="14" ry="3"/><ellipse cx="725" cy="605" rx="14" ry="3"/></g>
+</svg></div></div>
+    <div class="kit-scene" aria-hidden="true">
+<svg class="kit-objets" viewBox="0 0 600 520" aria-hidden="true">
+  <ellipse cx="300" cy="474" rx="200" ry="16" fill="#0E2A36" opacity=".12"/>
+  <g class="kit-plaid"><path d="M70 430 H530 L585 500 H15 Z" fill="#1E2A30"/><g stroke="#3B4C55" stroke-width="5"><path d="M95 440 H505"/><path d="M60 470 H545"/></g><path d="M15 500 H585 L580 508 H20Z" fill="#141D22"/></g>
+  <g class="kit-verre kit-verre--g"><path d="M150 330 h56 c0 46 -12 66 -28 70 c-16 -4 -28 -24 -28 -70z" fill="#FFFFFF" fill-opacity=".55" stroke="#0E3B4F" stroke-width="3"/><path d="M178 400 v62 M156 464 h44" stroke="#0E3B4F" stroke-width="3" stroke-linecap="round"/></g>
+  <g class="kit-verre kit-verre--d"><path d="M398 330 h56 c0 46 -12 66 -28 70 c-16 -4 -28 -24 -28 -70z" fill="#FFFFFF" fill-opacity=".55" stroke="#0E3B4F" stroke-width="3"/><path d="M426 400 v62 M404 464 h44" stroke="#0E3B4F" stroke-width="3" stroke-linecap="round"/></g>
+  <g class="kit-tire"><path d="M402 492 l96 -18" stroke="#9E1B32" stroke-width="10" stroke-linecap="round"/><path d="M420 486 c6 -10 12 -14 22 -12" stroke="#7A8A90" stroke-width="4" fill="none"/><path d="M452 482 l-6 -20 m6 4 l-8 4 m8 4 l-8 4" stroke="#7A8A90" stroke-width="3" stroke-linecap="round" fill="none"/></g>
+  <g class="kit-bouteille">
+    <path class="bt-verre" d="M282 96 h36 v62 c0 22 34 30 34 66 v228 c0 10 -8 16 -18 16 h-68 c-10 0 -18 -6 -18 -16 v-228 c0 -36 34 -44 34 -66z"/>
+    <path class="bt-vin" d="M250 300 h100 v152 c0 10 -8 16 -18 16 h-64 c-10 0 -18 -6 -18 -16z"/>
+    <rect class="bt-cap" x="280" y="76" width="40" height="44" rx="4"/>
+    <rect x="258" y="300" width="84" height="96" rx="4" fill="#F7F2E6"/><path d="M272 330 h56 M272 350 h44 M272 372 h50" stroke="#0E3B4F" stroke-width="5" stroke-linecap="round"/>
+    <path d="M262 200 c6 -8 14 -12 22 -14" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <g class="kit-sac">
+    <path d="M222 236 c26 -10 130 -10 156 0 l10 222 c0 12 -10 20 -22 20 h-132 c-12 0 -22 -8 -22 -20z" fill="#DDEFF3" fill-opacity=".72" stroke="#5E8A9A" stroke-width="3"/>
+    <g fill="#FFFFFF" fill-opacity=".75" stroke="#9CC3CF" stroke-width="2"><rect x="236" y="380" width="30" height="28" rx="6" transform="rotate(-12 251 394)"/><rect x="334" y="390" width="28" height="28" rx="6" transform="rotate(10 348 404)"/><rect x="246" y="424" width="30" height="28" rx="6" transform="rotate(8 261 438)"/><rect x="326" y="430" width="30" height="30" rx="6" transform="rotate(-6 341 445)"/></g>
+    <path d="M226 252 c40 -8 108 -8 148 0" stroke="#5E8A9A" stroke-width="3" fill="none"/>
+    <rect x="270" y="440" width="60" height="22" rx="3" fill="#9E1B32"/>
+  </g>
+</svg></div>
+    <figure class="kit-photo">
+      <figure class="media kit-photo-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/kit-plage-1080.webp" srcset="/assets/images/kit-plage-640.webp 640w, /assets/images/kit-plage-1080.webp 1080w" sizes="(max-width: 760px) 40vw, 22vw" alt="Le vrai kit, sur le sable des Sables." width="1080" height="1350" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figcaption>Photo de la cave</figcaption>
+    </figure>
+    <div class="kit-carte">
+      <p class="surtitre">Le moment plage</p>
+      <h2 id="kit-titre">Votre bouteille, la plage en plus</h2>
+      <p class="kit-intro masque-ecran-bas">Choisissez votre bouteille : la cave fournit le reste. La plus belle des terrasses est à quelques mètres.</p>
+      <div class="kit-choix" role="group" aria-label="Choisir la bouteille du kit">
+        <button type="button" class="kit-bouton" data-bouteille="muscadet" aria-pressed="true"><span class="kit-bouton-nom">Muscadet<small>Château de la Noë</small></span><span class="kit-bouton-prix" data-prix>6,90 €</span></button><button type="button" class="kit-bouton" data-bouteille="rose" aria-pressed="false"><span class="kit-bouton-nom">Rosé<small>Vignerons de Plaimont</small></span><span class="kit-bouton-prix" data-prix>9,90 €</span></button><button type="button" class="kit-bouton" data-bouteille="champagne" aria-pressed="false"><span class="kit-bouton-nom">Champagne<small>Maison EPC</small></span><span class="kit-bouton-prix" data-prix>45,90 €</span></button>
+      </div>
+      <p class="kit-liste-titre">La cave fournit</p>
+      <ul class="kit-liste"><li data-element="0"><span class="coche" aria-hidden="true"></span>Ice-bag</li><li data-element="1"><span class="coche" aria-hidden="true"></span>Verres adaptés</li><li data-element="2"><span class="coche" aria-hidden="true"></span>Tire-bouchon</li><li data-element="3"><span class="coche" aria-hidden="true"></span>Plaid</li></ul>
+      <p class="kit-fin"><a href="/extras?bouteille=muscadet#kit" class="bouton" data-libelle="Les extras" data-kit-lien>Réserver ce kit</a></p>
+    </div>
+  </div>
+</section>
+<section class="mer" id="cave">
+  <div class="conteneur mer-tete">
+    <p class="surtitre" data-anime>La cave</p>
+    <h2 data-anime="lignes">Chaque bouteille pose face à la mer</h2>
+    <p data-anime>Du Muscadet à 6,90 € au R de Ruinart, des Fiefs vendéens au cognac de la Distillerie Elie Raby : 110 références, de 5,90 € à 59,90 €, à emporter, à boire sur place ou livrées.</p>
+  </div>
+  <div class="mer-rangee" data-galerie role="region" aria-label="Rangée de bouteilles" tabindex="0">
+    <ul class="mer-piste" data-effet="maree">
+      <li class="mer-carte">
+        <figure class="media mer-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/mer-epc-brut-900.webp" srcset="/assets/images/mer-epc-brut-480.webp 480w, /assets/images/mer-epc-brut-900.webp 900w" sizes="(max-width: 760px) 62vw, 22vw" alt="Champagne Brut, Maison EPC" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="mer-nom">Champagne Brut<small>Maison EPC</small></p>
+        <p class="mer-prix" data-prix>45,90 €</p>
+      </li><li class="mer-carte">
+        <figure class="media mer-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/mer-kiki-900.webp" srcset="/assets/images/mer-kiki-480.webp 480w, /assets/images/mer-kiki-900.webp 900w" sizes="(max-width: 760px) 62vw, 22vw" alt="Kiki Vendéen Épines Noires, Domaine Mercier" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="mer-nom">Kiki Vendéen Épines Noires<small>Domaine Mercier</small></p>
+        <p class="mer-prix" data-prix>8,90 €</p>
+        <p class="mer-vendee">Le Coin des Vendéens</p>
+      </li><li class="mer-carte">
+        <figure class="media mer-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/mer-faite-900.webp" srcset="/assets/images/mer-faite-480.webp 480w, /assets/images/mer-faite-900.webp 900w" sizes="(max-width: 760px) 62vw, 22vw" alt="Saint-Mont Le Faîte, Vignerons de Plaimont" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="mer-nom">Saint-Mont Le Faîte<small>Vignerons de Plaimont</small></p>
+        <p class="mer-prix" data-prix>24,90 €</p>
+      </li><li class="mer-carte">
+        <figure class="media mer-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/mer-addict-900.webp" srcset="/assets/images/mer-addict-480.webp 480w, /assets/images/mer-addict-900.webp 900w" sizes="(max-width: 760px) 62vw, 22vw" alt="Cuvée M Addict Gris Gourmand, Domaine Mercier" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="mer-nom">Cuvée M Addict Gris Gourmand<small>Domaine Mercier</small></p>
+        <p class="mer-prix" data-prix>7,90 €</p>
+      </li><li class="mer-carte">
+        <figure class="media mer-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/mer-pastis-900.webp" srcset="/assets/images/mer-pastis-480.webp 480w, /assets/images/mer-pastis-900.webp 900w" sizes="(max-width: 760px) 62vw, 22vw" alt="Pastis Le Tigre Jaune, La Distillerie du Tigre" width="900" height="1125" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="mer-nom">Pastis Le Tigre Jaune<small>La Distillerie du Tigre</small></p>
+        <p class="mer-prix" data-prix>35,90 €</p>
+      </li><li class="mer-carte">
+        <figure class="media mer-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cave/cognac-domaine-elie-raby-800.webp" srcset="/assets/images/cave/cognac-domaine-elie-raby-400.webp 400w, /assets/images/cave/cognac-domaine-elie-raby-800.webp 800w" sizes="(max-width: 760px) 62vw, 22vw" alt="Cognac L&#39;Affranchi VS, Domaine Elie Raby" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="mer-nom">Cognac L&#39;Affranchi VS<small>Domaine Elie Raby</small></p>
+        <p class="mer-prix" data-prix>46,90 €</p>
+      </li>
+    </ul>
+  </div>
+  <p class="conteneur mer-lien" data-anime><a href="/cave" class="bouton bouton--clair" data-libelle="La cave">Voir les 110 références</a></p>
+</section>
+<section class="copains" id="copains">
+  <div class="conteneur copains-grille">
+    <figure class="media copains-portrait" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:16 / 10">
+  <picture>
+    <img src="/assets/images/juliette-steeve-1280.webp" srcset="/assets/images/juliette-steeve-640.webp 640w, /assets/images/juliette-steeve-1280.webp 1280w, /assets/images/juliette-steeve-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 50vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="copains-texte">
+      <p class="surtitre" data-anime>Juliette et Steeve</p>
+      <h2 class="copains-devise"><span class="copains-mot">Du vin,</span> <span class="copains-mot">des copains&nbsp;!</span></h2>
+      <div class="copains-deco" aria-hidden="true">
+        <svg class="copains-trait" viewBox="0 0 400 40" preserveAspectRatio="none" data-fx="trace"><path d="M6 28 C 90 8 200 36 300 18 S 380 14 394 22" /></svg>
+        <svg class="copains-verres" viewBox="0 0 120 80" data-effet="tchin"><g class="tchin-g"><path d="M30 12 h24 c0 22 -6 30 -12 32 c-6 -2 -12 -10 -12 -32z" fill="#9E1B32" fill-opacity=".85" stroke="#0E3B4F" stroke-width="2.5"/><path d="M42 44 v24 M32 70 h20" stroke="#0E3B4F" stroke-width="2.5" stroke-linecap="round"/></g><g class="tchin-d"><path d="M66 12 h24 c0 22 -6 30 -12 32 c-6 -2 -12 -10 -12 -32z" fill="#F3D58A" fill-opacity=".9" stroke="#0E3B4F" stroke-width="2.5"/><path d="M78 44 v24 M68 70 h20" stroke="#0E3B4F" stroke-width="2.5" stroke-linecap="round"/></g><g class="tchin-eclat" stroke="#9E1B32" stroke-width="2.5" stroke-linecap="round"><path d="M60 6 v-5 M52 8 l-4 -4 M68 8 l4 -4"/></g></svg>
+      </div>
+      <p data-anime>C&#39;est la devise de la maison. Juliette et Steeve ont voulu un lieu convivial où la qualité va avec la simplicité : un café le matin, un blanc au verre, des produits d&#39;ici, et la mer en face.</p>
+      <p data-anime><a href="/contact" class="lien-fleche" data-libelle="Contact">Venir nous voir</a></p>
+    </div>
+  </div>
+</section>
+<section class="offrir" id="offrir">
+  <div class="conteneur">
+    <p class="surtitre" data-anime>Et aussi</p>
+    <h2 data-anime="lignes">Offrir, livrer, privatiser</h2>
+    <ul class="offrir-cartes" data-anime="cascade">
+      <li class="offrir-carte">
+        <svg class="offrir-picto offrir-picto--cadeau" viewBox="0 0 120 90" aria-hidden="true"><rect x="10" y="20" width="100" height="60" rx="8" fill="#9E1B32"/><path d="M10 40 H110" stroke="#F3F5F2" stroke-width="3"/><g class="ruban"><path d="M60 20 V80" stroke="#F3D58A" stroke-width="6"/><path d="M60 20 c-14 -16 -30 -10 -22 0 z M60 20 c14 -16 30 -10 22 0 z" fill="#F3D58A"/></g></svg>
+        <h3>Offrir</h3><p>Une carte cadeau du montant de votre choix, ou une bouteille dans son sac cadeau pour 1 €.</p>
+        <a href="/extras#carte-cadeau" class="lien-fleche" data-libelle="Les extras">Offrir</a>
+      </li>
+      <li class="offrir-carte">
+        <svg class="offrir-picto" viewBox="0 0 240 90" aria-hidden="true" data-effet="livraison"><path class="livraison-cote" d="M4 86 C 20 60 18 40 30 20 S 40 6 46 2" stroke="#9CC3CF" stroke-width="3" fill="none"/><circle cx="40" cy="62" r="7" fill="#9E1B32"/><circle cx="214" cy="24" r="7" fill="#0E3B4F"/><path class="livraison-trait" d="M40 62 C 90 70 140 20 214 24" stroke="#0E3B4F" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round" fill="none"/></svg>
+        <h3>Livrer</h3><p>Livraison sur le secteur sablais et jusqu&#39;à La Roche-sur-Yon.</p>
+        <a href="/extras#livraison" class="lien-fleche" data-libelle="Les extras">Livrer</a>
+      </li>
+      <li class="offrir-carte">
+        <svg class="offrir-picto offrir-picto--table" viewBox="0 0 120 90" aria-hidden="true"><path d="M8 62 H112" stroke="#0E3B4F" stroke-width="5" stroke-linecap="round"/><g class="verres-table" fill="none" stroke="#0E3B4F" stroke-width="3"><path d="M24 30 h16 c0 14 -4 18 -8 20 c-4 -2 -8 -6 -8 -20z M32 50 v10"/><path d="M52 30 h16 c0 14 -4 18 -8 20 c-4 -2 -8 -6 -8 -20z M60 50 v10"/><path d="M80 30 h16 c0 14 -4 18 -8 20 c-4 -2 -8 -6 -8 -20z M88 50 v10"/></g></svg>
+        <h3>Privatiser</h3><p>La cave pour vos soirées entre amis, et des cadeaux sur mesure pour les entreprises.</p>
+        <a href="/extras#privatisation" class="lien-fleche" data-libelle="Les extras">Privatiser</a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="venir" id="venir">
+  <div class="conteneur venir-grille">
+    <div class="venir-texte">
+      <p class="surtitre" data-anime>Venir</p>
+      <h2 data-anime="lignes">Sur le remblai, à côté du Casino des Atlantes</h2>
+      <p class="venir-adresse" data-anime>32 promenade de l&#39;Amiral Lafargue, sur le remblai<br>85100 Les Sables-d&#39;Olonne</p>
+      <p class="statut" data-anime data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>Ouvert dès 11 h, du mercredi au dimanche</span></p>
+      <p class="venir-jours" data-anime>Ouvert dès 11 h. Fermé le lundi ; le lundi et le mardi hors saison et hors vacances scolaires.</p>
+      <p class="venir-parking" data-anime>Parkings : Base de Mer (12 rue Marcel Garnier) et Indigo des Atlantes (18 boulevard Franklin Roosevelt). Motos et vélos : devant la cave.</p>
+      <p data-anime><a class="bouton" href="tel:+33251326160">02 51 32 61 60</a> <a href="/contact#venir" class="lien-fleche" data-libelle="Contact">Tous les accès</a></p>
+    </div>
+    <figure class="plan" data-effet="point-cave">
+      <svg viewBox="0 0 560 420" role="img" aria-labelledby="plan-titre">
+        <title id="plan-titre">Plan schématique, sans échelle : la cave sur le remblai, à côté du Casino des Atlantes, face à la Grande Plage</title>
+        <rect width="560" height="420" fill="#E6D6B8"/>
+        <path d="M0 0 H560 V150 C 470 170 380 160 280 175 S 90 200 0 190 Z" fill="#2E6E86"/>
+        <path class="plan-ecume" d="M0 190 C 90 200 180 182 280 175 S 470 170 560 150" stroke="#F4F7F5" stroke-width="6" fill="none"/>
+        <path class="plan-remblai" d="M0 236 C 120 226 260 214 380 206 S 520 196 560 192" stroke="#FFFFFF" stroke-width="16" fill="none" stroke-linecap="round"/>
+        <rect x="0" y="262" width="560" height="158" fill="#EFE8DA"/>
+        <rect x="300" y="262" width="96" height="58" rx="6" fill="#0E3B4F"/>
+        <rect x="402" y="300" width="80" height="50" rx="6" fill="#FFFFFF" stroke="#0E3B4F" stroke-width="2"/>
+        <rect x="70" y="330" width="80" height="50" rx="6" fill="#FFFFFF" stroke="#0E3B4F" stroke-width="2"/>
+        <path d="M104 344 v22 M104 344 h9 a7 7 0 0 1 0 14 h-9 M436 314 v22 M436 314 h9 a7 7 0 0 1 0 14 h-9" stroke="#0E3B4F" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <g class="plan-point"><circle class="plan-onde" cx="270" cy="238" r="12" fill="none" stroke="#9E1B32" stroke-width="3"/><circle cx="270" cy="238" r="11" fill="#9E1B32"/><circle cx="270" cy="238" r="4" fill="#FFFFFF"/></g>
+      </svg>
+      <ul class="plan-legende">
+        <li><span class="plan-cle plan-cle--cave" aria-hidden="true"></span>La Cave Sablaise</li>
+        <li><span class="plan-cle plan-cle--casino" aria-hidden="true"></span>Casino des Atlantes</li>
+        <li><span class="plan-cle plan-cle--p" aria-hidden="true">P</span>Base de Mer, Indigo des Atlantes</li>
+        <li><span class="plan-cle plan-cle--mer" aria-hidden="true"></span>Grande Plage</li>
+      </ul>
+      <figcaption>Plan schématique, sans échelle</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <figure class="media appel-media" data-grok data-fx="zoom" style="--cadrage:60% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-appel-mobile-640.webp 640w, /assets/images/grok/accueil-appel-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-appel-1280.webp" srcset="/assets/images/grok/accueil-appel-640.webp 640w, /assets/images/grok/accueil-appel-1280.webp 1280w, /assets/images/grok/accueil-appel-1920.webp 1920w" sizes="100vw" alt="Coucher de soleil sur l&#39;océan depuis la plage" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="appel-texte conteneur">
+    <span class="appel-soleil" data-effet="soleil" aria-hidden="true"></span>
+    <h2 data-anime="lignes">À tout à l&#39;heure sur le remblai</h2>
+    <p data-anime>Une table en terrasse, un verre au comptoir ou une bouteille pour la plage.</p>
+    <p data-anime><a href="/contact#reserver" class="bouton" data-libelle="Contact">Réserver une table</a> <a class="bouton bouton--clair" href="tel:+33251326160">02 51 32 61 60</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-240.webp" alt="" width="96" height="94" loading="lazy">
+      <p class="pied-devise">Du vin, des copains !</p>
+    </div>
+    <div>
+      <p><strong>La Cave Sablaise</strong></p>
+      <p>32 promenade de l&#39;Amiral Lafargue, sur le remblai<br>85100 Les Sables-d&#39;Olonne<br><a href="tel:+33251326160">02 51 32 61 60</a><br><a href="mailto:juliette_steeve@lacavesablaise.fr">juliette_steeve@lacavesablaise.fr</a></p>
+      <p class="pied-jours">Ouvert dès 11 h. Fermé le lundi ; le lundi et le mardi hors saison et hors vacances scolaires.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/bar-a-manger" data-libelle="Bar à manger">Bar à manger</a></li><li><a href="/cave" data-libelle="La cave">La cave</a></li><li><a href="/extras" data-libelle="Les extras">Les extras</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p class="pied-evin">L&#39;abus d&#39;alcool est dangereux pour la santé, à consommer avec modération. Vente d&#39;alcool interdite aux mineurs.</p>
+    <p>Mentions légales · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : réservations, panier et envois sont simulés.</p>
+    <p>© La Cave Sablaise</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33251326160">Appeler</a>
+  <a class="bouton" href="/contact#reserver" data-libelle="Contact">Réserver une table</a>
+</div>
+</body>
+</html>

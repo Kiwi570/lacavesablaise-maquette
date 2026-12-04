@@ -1,0 +1,108 @@
+{
+ "assiettes": [
+  {
+   "id": "fruits-de-mer",
+   "image": "plat-fruits-de-mer",
+   "nom": "Les fruits de mer",
+   "texte": "Huîtres de la Guittière, crevettes sauvages et bulots, livrés frais chaque matin.",
+   "producteur": "Vendée Crustacés",
+   "detail": "Spécialiste depuis 4 générations"
+  },
+  {
+   "id": "tartinades",
+   "image": "plat-tartinades",
+   "nom": "Les tartinades",
+   "texte": "Les tartinades de la conserverie La Sablaise, pour l'apéritif.",
+   "producteur": "La Sablaise",
+   "detail": "Conserverie"
+  },
+  {
+   "id": "soupe",
+   "image": "plat-soupe",
+   "nom": "La soupe de poissons",
+   "texte": "40 % de poissons, servie avec emmental et croûtons à l'ail.",
+   "producteur": "40 % de poissons",
+   "detail": "Emmental et croûtons",
+   "jauge": 40
+  },
+  {
+   "id": "camembert",
+   "image": "plat-camembert",
+   "nom": "Le camembert rôti",
+   "texte": "En solo ou à partager, avec un filet de miel, des herbes de Provence et une confiture de cerise noire corse.",
+   "producteur": "En solo ou à partager",
+   "detail": "Miel et cerise noire"
+  },
+  {
+   "id": "assiettes",
+   "image": "plat-assiette",
+   "nom": "Fromages et charcuterie",
+   "texte": "Les assiettes de fromage et de charcuterie, individuelles ou à partager.",
+   "producteur": "Individuelle ou à partager",
+   "detail": ""
+  },
+  {
+   "id": "mogettes",
+   "image": "plat-mogettes",
+   "nom": "Les mogettes de Vendée",
+   "texte": "Mogettes à l'ancienne, mijotées avec des lardons et des petits légumes.",
+   "producteur": "Recette à l'ancienne",
+   "detail": "Lardons et petits légumes"
+  },
+  {
+   "id": "desserts",
+   "image": "plat-desserts",
+   "nom": "Les desserts",
+   "texte": "Mousse au chocolat, panna cotta, riz au lait, petit pot de crème : les recettes du fromager-crémier Beillevaire.",
+   "producteur": "Beillevaire",
+   "detail": "Fromager-crémier"
+  },
+  {
+   "id": "cafe",
+   "image": "plat-cafe-gourmand",
+   "nom": "Café ou thé gourmand",
+   "texte": "Avec les mignardises du chocolatier voisin, Carré Gourmand.",
+   "producteur": "Carré Gourmand",
+   "detail": "Chocolatier voisin"
+  }
+ ],
+ "mer": [
+  {
+   "image": "mer-epc-brut",
+   "nom": "Champagne Brut",
+   "domaine": "Maison EPC",
+   "prix": "45,90 €"
+  },
+  {
+   "image": "mer-kiki",
+   "nom": "Kiki Vendéen Épines Noires",
+   "domaine": "Domaine Mercier",
+   "prix": "8,90 €",
+   "vendee": true
+  },
+  {
+   "image": "mer-faite",
+   "nom": "Saint-Mont Le Faîte",
+   "domaine": "Vignerons de Plaimont",
+   "prix": "24,90 €"
+  },
+  {
+   "image": "mer-addict",
+   "nom": "Cuvée M Addict Gris Gourmand",
+   "domaine": "Domaine Mercier",
+   "prix": "7,90 €"
+  },
+  {
+   "image": "mer-pastis",
+   "nom": "Pastis Le Tigre Jaune",
+   "domaine": "La Distillerie du Tigre",
+   "prix": "35,90 €"
+  },
+  {
+   "image": "cave/cognac-domaine-elie-raby",
+   "nom": "Cognac L'Affranchi VS",
+   "domaine": "Domaine Elie Raby",
+   "prix": "46,90 €"
+  }
+ ]
+}

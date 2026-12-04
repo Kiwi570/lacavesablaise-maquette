@@ -1,0 +1,366 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "langueAutre": "English version",
+  "actionEntete": "Réserver une table",
+  "appeler": "Appeler",
+  "sommaire": "Sommaire",
+  "confort": "La cave",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette de démonstration : réservations, panier et envois sont simulés.",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Cave à vin · Bar à manger",
+  "evin": "L'abus d'alcool est dangereux pour la santé, à consommer avec modération. Vente d'alcool interdite aux mineurs.",
+  "jours": "Ouvert dès 11 h. Fermé le lundi ; le lundi et le mardi hors saison et hors vacances scolaires.",
+  "statutDefaut": "Ouvert dès 11 h, du mercredi au dimanche",
+  "devise": "Du vin, des copains !",
+  "adresseCourte": "32 promenade de l'Amiral Lafargue, sur le remblai",
+  "ville": "85100 Les Sables-d'Olonne",
+  "mentionsLigne": "Mentions légales · Politique de confidentialité : à compléter"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "La Cave Sablaise : cave à vin et bar à manger sur le remblai des Sables-d'Olonne",
+   "description": "Cave à vin et bar à manger sur le remblai des Sables-d'Olonne : vins, bières et spiritueux sur place ou à emporter, petite restauration toute la journée dès 11 h 30, kits de plage.",
+   "nav": "Accueil",
+   "partageAlt": "La Cave Sablaise, cave à vin et bar à manger sur le remblai",
+   "accroche": "Une cave à vin pas comme les autres, sur le remblai"
+  },
+  "bar-a-manger": {
+   "titre": "Le bar à manger : La Cave Sablaise",
+   "description": "Fruits de mer livrés chaque matin, tartinades La Sablaise, camembert rôti, mogettes, desserts Beillevaire : service continu dès 11 h 30 sur le remblai.",
+   "nav": "Bar à manger",
+   "partageAlt": "Le bar à manger de La Cave Sablaise",
+   "accroche": "À table dès 11 h 30, sur le remblai"
+  },
+  "cave": {
+   "titre": "La cave en ligne : La Cave Sablaise",
+   "description": "Vins, champagnes, spiritueux et le Coin des Vendéens : la cave des Sables-d'Olonne, de 5,90 € à 59,90 €, à emporter ou livrée.",
+   "nav": "La cave",
+   "partageAlt": "La cave en ligne de La Cave Sablaise",
+   "accroche": "110 références, de 5,90 € à 59,90 €"
+  },
+  "extras": {
+   "titre": "Kits de plage, privatisation, livraison : La Cave Sablaise",
+   "description": "Le kit de plage (ice-bag, verres, tire-bouchon, plaid), la privatisation, la livraison sur le secteur sablais et à La Roche-sur-Yon, les cadeaux d'entreprise et la carte cadeau.",
+   "nav": "Les extras",
+   "partageAlt": "Les extras de La Cave Sablaise : kit de plage et cadeaux",
+   "accroche": "La plus belle des terrasses est à quelques mètres"
+  },
+  "contact": {
+   "titre": "Contact et réservation : La Cave Sablaise",
+   "description": "Réserver une table, venir sur le remblai, se garer, écrire à Juliette et Steeve : 02 51 32 61 60.",
+   "nav": "Contact",
+   "partageAlt": "Juliette et Steeve, La Cave Sablaise",
+   "accroche": "Juliette et Steeve vous attendent sur le remblai"
+  },
+  "404": {
+   "titre": "Page introuvable : La Cave Sablaise",
+   "description": "Cette page n'existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Page introuvable",
+   "accroche": "Page introuvable"
+  }
+ },
+ "accueil": {
+  "ouv": {
+   "sur": "Cave à vin · Bar à manger · Les Sables-d'Olonne",
+   "titre1": "Une cave à vin",
+   "titre2": "pas comme les autres,",
+   "titre3": "sur le remblai.",
+   "texte": "Des vins choisis, des bières et des spiritueux, sur place ou à emporter. Et de quoi manger toute la journée dès 11 h 30, à deux pas de la plage.",
+   "action": "Réserver une table",
+   "action2": "La cave en ligne",
+   "alt": "La plage et l'océan vus depuis le remblai, deux verres de rouge sur une petite table",
+   "anneau": "Du vin, des copains ! · Cave à vin · Bar à manger · ",
+   "pause": "Pause"
+  },
+  "bar": {
+   "sur": "Le bar à manger",
+   "titre": "À table dès <span class=\"insecable\">11 h 30</span>, en continu",
+   "texte": "Huit assiettes simples, toutes signées par un producteur d'ici ou d'à côté. Sur place ou à emporter.",
+   "lien": "Toute la carte du bar à manger"
+  },
+  "kit": {
+   "sur": "Le moment plage",
+   "titre": "Votre bouteille, la plage en plus",
+   "texte": "Choisissez votre bouteille : la cave fournit le reste. La plus belle des terrasses est à quelques mètres.",
+   "choix": "Choisir la bouteille du kit",
+   "liste": "La cave fournit",
+   "fin": "Le vrai kit, sur le sable des Sables.",
+   "lien": "Réserver ce kit",
+   "photo": "Photo de la cave"
+  },
+  "cave": {
+   "sur": "La cave",
+   "titre": "Chaque bouteille pose face à la mer",
+   "texte": "Du Muscadet à 6,90 € au R de Ruinart, des Fiefs vendéens au cognac de la Distillerie Elie Raby : 110 références, de 5,90 € à 59,90 €, à emporter, à boire sur place ou livrées.",
+   "lien": "Voir les 110 références",
+   "vendee": "Le Coin des Vendéens",
+   "region": "Rangée de bouteilles"
+  },
+  "copains": {
+   "sur": "Juliette et Steeve",
+   "titre": "Du vin, des copains !",
+   "texte": "C'est la devise de la maison. Juliette et Steeve ont voulu un lieu convivial où la qualité va avec la simplicité : un café le matin, un blanc au verre, des produits d'ici, et la mer en face.",
+   "lien": "Venir nous voir",
+   "alt": "La salle de la cave, nappes vichy rouges et mur de photos"
+  },
+  "offrir": {
+   "sur": "Et aussi",
+   "titre": "Offrir, livrer, privatiser",
+   "cadeau": "Offrir",
+   "cadeauTexte": "Une carte cadeau du montant de votre choix, ou une bouteille dans son sac cadeau pour 1 €.",
+   "livrer": "Livrer",
+   "livrerTexte": "Livraison sur le secteur sablais et jusqu'à La Roche-sur-Yon.",
+   "priv": "Privatiser",
+   "privTexte": "La cave pour vos soirées entre amis, et des cadeaux sur mesure pour les entreprises.",
+   "voir": "Voir les extras"
+  },
+  "venir": {
+   "sur": "Venir",
+   "titre": "Sur le remblai, à côté du Casino des Atlantes",
+   "schema": "Plan schématique, sans échelle",
+   "parking": "Parkings : Base de Mer (12 rue Marcel Garnier) et Indigo des Atlantes (18 boulevard Franklin Roosevelt). Motos et vélos : devant la cave.",
+   "lien": "Tous les accès",
+   "casino": "Casino des Atlantes",
+   "plage": "Grande Plage",
+   "cave": "La Cave Sablaise",
+   "p1": "P Base de Mer",
+   "p2": "P Indigo des Atlantes"
+  },
+  "appel": {
+   "titre": "À tout à l'heure sur le remblai",
+   "texte": "Une table en terrasse, un verre au comptoir ou une bouteille pour la plage.",
+   "action": "Réserver une table",
+   "alt": "Coucher de soleil sur l'océan depuis la plage"
+  }
+ },
+ "introuvable": {
+  "titre": "La marée a emporté cette page",
+  "texte": "Elle n'existe pas ou plus. Le remblai, lui, est toujours là.",
+  "retour": "Revenir à l'accueil",
+  "alt": "Un verre vide dans le sable, au bord de l'eau"
+ },
+ "bar": {
+  "ouv": {
+   "sur": "Le bar à manger",
+   "titre": "À table dès <span class=\"insecable\">11 h 30</span>, sur le remblai",
+   "texte": "Service continu toute la journée. Des assiettes simples et des produits d'ici, avec un verre de blanc, une bière ou un café. Sur place ou à emporter.",
+   "action": "Réserver une table",
+   "alt": "Une assiette à partager et deux verres de rouge en terrasse, devant la façade"
+  },
+  "carte": {
+   "sur": "La carte",
+   "titre": "Huit assiettes, autant de producteurs",
+   "texte": "Toute la journée dès 11 h 30, sur place ou à emporter.",
+   "allergenes": "Informations sur les allergènes disponibles sur demande.",
+   "jauge": "de poissons"
+  },
+  "prod": {
+   "sur": "D'où ça vient",
+   "titre": "Les producteurs de la carte",
+   "alt": "La terrasse sur le remblai, parasol rouge et tables en fer",
+   "vc": "Vendée Crustacés",
+   "vcTexte": "Spécialiste depuis quatre générations : huîtres de la Guittière, crevettes sauvages et bulots, livrés chaque matin.",
+   "matin": "Livré chaque matin",
+   "ls": "La Sablaise",
+   "lsTexte": "La conserverie qui signe les tartinades de l'apéritif.",
+   "be": "Beillevaire",
+   "beTexte": "Le fromager-crémier des desserts : mousse au chocolat, panna cotta, riz au lait, petit pot de crème.",
+   "cg": "Carré Gourmand",
+   "cgTexte": "Le chocolatier voisin, pour les mignardises du café gourmand."
+  },
+  "verre": {
+   "titre": "Un verre, une bière, un café",
+   "texte": "Café le matin, vin blanc au verre, vins, bières et spiritueux de la cave : à boire sur place ou à emporter.",
+   "lien": "Voir la cave"
+  },
+  "fin": {
+   "titre": "Une table en terrasse ?",
+   "texte": "Réservez, ou passez : service continu dès 11 h 30.",
+   "action": "Réserver une table"
+  }
+ },
+ "cave": {
+  "ouv": {
+   "sur": "La cave en ligne",
+   "titre": "110 références, de 5,90 € à 59,90 €",
+   "texte": "Des Fiefs vendéens au champagne, du Muscadet au cognac : à emporter, à boire sur place ou livrées sur le secteur sablais et à La Roche-sur-Yon.",
+   "action": "Parcourir la cave",
+   "info": "Sac cadeau : 1 € · Livraison secteur sablais et La Roche-sur-Yon",
+   "alt": "Casiers de bois clair remplis de bouteilles, lumière du jour"
+  },
+  "cat": {
+   "titre": "Les bouteilles",
+   "recherche": "Chercher une bouteille, un domaine, une appellation",
+   "type": "Type",
+   "region": "Région",
+   "prix": "Prix",
+   "tous": "Tout",
+   "stock": "Disponibles seulement",
+   "vendee": "Coin des Vendéens",
+   "aucun": "Aucune bouteille ne correspond : élargissez la recherche.",
+   "compte": "bouteilles",
+   "ajouter": "Ajouter",
+   "disponible": "Disponible",
+   "precommande": "Précommande",
+   "rupture": "Rupture de stock",
+   "demo": "Sélection lue sur la boutique actuelle : la liste complète sera importée.",
+   "reinit": "Tout afficher"
+  },
+  "panier": {
+   "ouvrir": "Panier",
+   "titre": "Votre panier",
+   "vide": "Votre panier est vide.",
+   "total": "Total",
+   "cadeau": "Sac cadeau (1 €)",
+   "retrait": "Retrait à la cave",
+   "livraison": "Livraison secteur sablais ou La Roche-sur-Yon",
+   "commander": "Commander (simulé)",
+   "simule": "Commande simulée : rien n'a été envoyé ni payé. Votre panier a été vidé.",
+   "fermer": "Fermer le panier",
+   "retirer": "Retirer",
+   "moins": "Un de moins",
+   "plus": "Un de plus",
+   "ajoute": "ajouté au panier",
+   "evin": "Vente d'alcool interdite aux mineurs."
+  },
+  "cadeau": {
+   "sur": "Offrir",
+   "titre": "Une bouteille dans son sac cadeau",
+   "texte": "Sac 1, 2 ou 3 bouteilles : 1 €. Ou une carte cadeau du montant de votre choix.",
+   "lien": "La carte cadeau",
+   "alt": "Les rayons de la cave, bouteilles et ardoises"
+  }
+ },
+ "extras": {
+  "ouv": {
+   "sur": "Les extras sympas",
+   "titre": "La plus belle des terrasses est à quelques mètres",
+   "texte": "Le kit de plage, la cave rien que pour vous, la livraison et les cadeaux : tout ce que la cave fait en plus.",
+   "action": "Réserver un kit de plage",
+   "info": "Kit fourni avec votre bouteille de la cave",
+   "alt": "Un plaid sur le sable, un sac isotherme, deux verres et un tire-bouchon, l'océan derrière"
+  },
+  "kit": {
+   "sur": "Le kit de plage",
+   "titre": "Vous choisissez la bouteille, la cave fournit le reste",
+   "texte": "Passez à la cave et choisissez votre bouteille : la cave fournit l'ice-bag, les verres, le tire-bouchon et le plaid.",
+   "e1": "Un ice-bag, pour la garder fraîche",
+   "e2": "Des verres adaptés",
+   "e3": "Un tire-bouchon",
+   "e4": "Un plaid",
+   "alt": "Un vrai kit de plage sur le sable : la bouteille dans son ice-bag, deux verres, le plaid et la carte de la cave",
+   "form": "Réserver un kit",
+   "bouteille": "Votre bouteille",
+   "autre": "Je choisis sur place",
+   "date": "Jour",
+   "prenom": "Prénom",
+   "tel": "Téléphone",
+   "envoyer": "Réserver le kit (simulé)",
+   "donnees": "Vos coordonnées servent seulement à préparer votre kit."
+  },
+  "priv": {
+   "sur": "Privatisation",
+   "titre": "La cave rien que pour vous",
+   "texte": "Un lieu convivial pour se retrouver entre amis, en famille ou entre collègues : dites-nous vos envies.",
+   "lien": "Demander une privatisation",
+   "alt": "Une longue table de bois prête pour une soirée"
+  },
+  "livr": {
+   "sur": "Livraison",
+   "titre": "Livré sur le secteur sablais et à La Roche-sur-Yon",
+   "texte": "La cave livre ses bouteilles sur le secteur sablais et jusqu'à La Roche-sur-Yon.",
+   "lien": "Commander en ligne",
+   "sables": "Les Sables-d'Olonne",
+   "roche": "La Roche-sur-Yon"
+  },
+  "ent": {
+   "sur": "Entreprises",
+   "titre": "Des cadeaux qui ont le goût d'ici",
+   "texte": "Comités d'entreprise, cadeaux pour vos clients, vos collaborateurs ou vos fournisseurs, événements : l'offre se construit après avoir étudié vos besoins.",
+   "l1": "Comités d'entreprise",
+   "l2": "Cadeaux clients",
+   "l3": "Collaborateurs et fournisseurs",
+   "l4": "Événements",
+   "lien": "Parler de votre projet",
+   "alt": "Des coffrets emballés de papier kraft et de ficelle"
+  },
+  "cc": {
+   "sur": "Carte cadeau",
+   "titre": "Offrez le montant de votre choix",
+   "texte": "Le chèque cadeau de La Cave Sablaise, du montant de votre choix.",
+   "montant": "Montant",
+   "libre": "Autre montant",
+   "quantite": "Quantité",
+   "ajouter": "Ajouter au panier (simulé)",
+   "carte": "Chèque cadeau",
+   "ajoute": "Chèque cadeau ajouté au panier (simulé)."
+  }
+ },
+ "contact": {
+  "ouv": {
+   "sur": "Contact",
+   "titre": "Juliette et Steeve vous attendent sur le remblai",
+   "texte": "Pour réserver une table, préparer un kit de plage ou organiser une soirée : appelez, écrivez, ou passez nous voir.",
+   "action": "Réserver une table",
+   "alt": "Steeve et Juliette, portrait illustré"
+  },
+  "res": {
+   "sur": "Réserver",
+   "titre": "Votre table sur le remblai",
+   "jours": "Les quatorze prochains jours",
+   "ouvert": "Ouvert dès 11 h",
+   "ferme": "Fermé",
+   "confirmer": "À confirmer",
+   "legende": "Le mardi est ouvert pendant la saison et les vacances scolaires : à confirmer par téléphone hors vacances.",
+   "date": "Jour",
+   "moment": "Moment",
+   "midi": "Le midi",
+   "apresmidi": "L'après-midi",
+   "soir": "Le soir",
+   "couverts": "Nombre de personnes",
+   "nom": "Nom",
+   "tel": "Téléphone",
+   "email": "E-mail",
+   "message": "Une précision ? (terrasse, anniversaire…)",
+   "envoyer": "Demander la réservation (simulé)",
+   "donnees": "Vos coordonnées servent seulement à confirmer votre réservation. ",
+   "politique": "Politique de confidentialité : à compléter.",
+   "choisir": "Touchez un jour ouvert pour le choisir."
+  },
+  "venir": {
+   "sur": "Venir",
+   "titre": "Sur le remblai, à côté du Casino des Atlantes",
+   "voiture": "En voiture",
+   "voitureTexte": "Parking de la Base de Mer, 12 rue Marcel Garnier, ou parking Indigo des Atlantes, 18 boulevard Franklin Roosevelt.",
+   "deux": "À moto ou à vélo",
+   "deuxTexte": "Des emplacements dédiés, juste devant la cave.",
+   "pied": "À pied",
+   "piedTexte": "Par le remblai, à côté du Casino des Atlantes.",
+   "itineraire": "Ouvrir l'itinéraire",
+   "alt": "La promenade du bord de mer à l'heure dorée"
+  },
+  "ecrire": {
+   "sur": "Écrire",
+   "titre": "Une question, une envie ?",
+   "sujet": "Sujet",
+   "s1": "Une question",
+   "s2": "Une privatisation",
+   "s3": "Une offre entreprise",
+   "s4": "Une livraison",
+   "s5": "Autre chose",
+   "nom": "Nom",
+   "email": "E-mail",
+   "tel": "Téléphone (facultatif)",
+   "message": "Votre message",
+   "envoyer": "Envoyer (simulé)"
+  }
+ }
+}

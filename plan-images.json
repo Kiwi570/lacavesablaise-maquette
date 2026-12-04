@@ -1,0 +1,853 @@
+[
+ {
+  "nom": "logo",
+  "source": "recu/logo-sombre.png",
+  "role": "logo",
+  "alt": "La Cave Sablaise"
+ },
+ {
+  "nom": "logo-blanc",
+  "source": "recu/logo-clair.png",
+  "role": "logo",
+  "alt": "La Cave Sablaise"
+ },
+ {
+  "nom": "terrasse",
+  "source": "recu/cave-sablaise-cave-vin-2.png",
+  "role": "galerie",
+  "alt": "La terrasse sur le remblai, parasol rouge et tables en fer",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ]
+ },
+ {
+  "nom": "kit-plage",
+  "source": "recu/extras-sympas.png",
+  "role": "galerie",
+  "alt": "Un vrai kit de plage sur le sable : la bouteille dans son ice-bag, deux verres, le plaid et la carte de la cave",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1080
+  ]
+ },
+ {
+  "nom": "rayons",
+  "source": "recu/cave-sablaise-cave-vin.jpg",
+  "role": "galerie",
+  "alt": "Les rayons de la cave, bouteilles et ardoises",
+  "beaute": 4,
+  "ratio": "3:4",
+  "largeurs": [
+   640,
+   1200
+  ]
+ },
+ {
+  "nom": "salle",
+  "source": "recu/cave-sablaise-cave-vin-8.jpg",
+  "role": "galerie",
+  "alt": "La salle : nappes vichy rouges, comptoir et mur de photos",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ {
+  "nom": "planche-terrasse",
+  "source": "recu/cave-sablaise-cave-vin-7.jpg",
+  "role": "galerie",
+  "alt": "Une assiette à partager et deux verres de rouge en terrasse, devant la façade",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1200
+  ]
+ },
+ {
+  "nom": "facade",
+  "source": "recu/cave-sablaise-cave-vin-12.jpg",
+  "role": "galerie",
+  "alt": "La façade et son enseigne rouge La Cave Sablaise",
+  "beaute": 4,
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   1200
+  ]
+ },
+ {
+  "nom": "juliette-steeve",
+  "source": "recu/steeve-juliette.jpg",
+  "role": "galerie",
+  "alt": "Steeve et Juliette, portrait illustré",
+  "beaute": 4,
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ {
+  "nom": "salle-pleine",
+  "source": "recu/cave-sablaise-cave-vin-10.jpg",
+  "role": "galerie",
+  "alt": "La salle pleine, un jour d'affluence",
+  "beaute": 3,
+  "ratio": "21:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ {
+  "nom": "plat-fruits-de-mer",
+  "source": "recu/cave-sablaise-cave-vin-13.jpg",
+  "role": "produit",
+  "alt": "Huîtres, crevettes et bulots sur un plateau",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "plat-soupe",
+  "source": "recu/bar-manger-cave-sablaise.jpg",
+  "role": "produit",
+  "alt": "Soupe de poissons, emmental râpé et croûtons",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "plat-desserts",
+  "source": "recu/bar-manger-cave-sablaise-2.jpg",
+  "role": "produit",
+  "alt": "Les petits pots de desserts Beillevaire",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "plat-mogettes",
+  "source": "recu/bar-manger-cave-sablaise-3.jpg",
+  "role": "produit",
+  "alt": "Mogettes de Vendée et pain grillé",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "plat-cafe-gourmand",
+  "source": "recu/bar-manger-cave-sablaise-4.png",
+  "role": "produit",
+  "alt": "Café gourmand et mignardises",
+  "beaute": 3,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "plat-camembert",
+  "source": "recu/bar-manger-cave-sablaise-5.jpg",
+  "role": "produit",
+  "alt": "Camembert rôti, miel, confiture de cerise noire et noix",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "plat-assiette",
+  "source": "recu/bar-manger-cave-sablaise-6.jpg",
+  "role": "produit",
+  "alt": "Assiette de charcuterie et de fromages",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "plat-tartinades",
+  "source": "recu/bar-manger-cave-sablaise-7.png",
+  "role": "produit",
+  "alt": "Les tartinades de la conserverie La Sablaise",
+  "beaute": 3,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "mer-epc-brut",
+  "source": "recu/champagne-maison-epc-brut.jpg",
+  "role": "produit",
+  "alt": "Champagne EPC Brut posé sur la plage au coucher du soleil",
+  "beaute": 5,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "mer-faite",
+  "source": "recu/cave-sablaise-cave-vin-3.png",
+  "role": "produit",
+  "alt": "Saint-Mont Le Faîte sur les rochers, la jetée et le phare derrière",
+  "beaute": 5,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "mer-lys",
+  "source": "recu/cave-sablaise-cave-vin-6.png",
+  "role": "produit",
+  "alt": "Cuvée M Lys du Domaine Mercier près des canons du port",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "mer-pastis",
+  "source": "recu/cave-sablaise-cave-vin-5.png",
+  "role": "produit",
+  "alt": "Pastis Le Tigre Jaune face à la mer",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "mer-addict",
+  "source": "recu/cave-sablaise-cave-vin-4.png",
+  "role": "produit",
+  "alt": "Cuvée M Addict du Domaine Mercier sur les rochers du port",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "mer-kiki",
+  "source": "recu/filtrer.png",
+  "role": "produit",
+  "alt": "Kiki Vendéen Épines Noires face à la mer",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   900
+  ]
+ },
+ {
+  "nom": "cave/petit-chablis-domaine-guillaume",
+  "source": "recu/petit-chablis-domaine-guillaume.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/luberon-vignoble-marrenon-classique",
+  "source": "recu/luberon-vignoble-marrenon-classique.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/bourgueil-domaine-ouches-20",
+  "source": "recu/bourgueil-domaine-ouches-20.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/anjou-blanc-domaine-brumes",
+  "source": "recu/anjou-blanc-domaine-brumes.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/bordeaux-domaine-chateau-portillon",
+  "source": "recu/bordeaux-domaine-chateau-portillon.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/champagne-maison-ruinart-r",
+  "source": "recu/champagne-maison-ruinart-r.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/cahors-domaine-clos-audhuy",
+  "source": "recu/cahors-domaine-clos-audhuy.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/chateaumeillant-domaine-roux-heritage",
+  "source": "recu/chateaumeillant-domaine-roux-heritage.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/cairanne-domaine-dionysos-cigalette",
+  "source": "recu/cairanne-domaine-dionysos-cigalette.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/champagne-domaine-david-barnier",
+  "source": "recu/champagne-domaine-david-barnier.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/cheverny-domaine-portail-passionnement",
+  "source": "recu/cheverny-domaine-portail-passionnement.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/cognac-domaine-elie-raby",
+  "source": "recu/cognac-domaine-elie-raby.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/chinon-domaine-angelliaume-vieilles",
+  "source": "recu/chinon-domaine-angelliaume-vieilles.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/coteaux-lyonnais-domaine-monts",
+  "source": "recu/coteaux-lyonnais-domaine-monts.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/coteaux-layon-domaine-terrebrune",
+  "source": "recu/coteaux-layon-domaine-terrebrune.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/cotes-bourg-chateau-nodoz",
+  "source": "recu/cotes-bourg-chateau-nodoz.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/cotes-provence-chateau-launes",
+  "source": "recu/cotes-provence-chateau-launes.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/cotes-rhone-collectif-rhonea",
+  "source": "recu/cotes-rhone-collectif-rhonea.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/coteaux-varois-provence-chateau",
+  "source": "recu/coteaux-varois-provence-chateau.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/cotes-rhone-domaine-aubert",
+  "source": "recu/cotes-rhone-domaine-aubert.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/cotes-gascogne-vignerons-plaimont",
+  "source": "recu/cotes-gascogne-vignerons-plaimont.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/pays-oc-domaine-j",
+  "source": "recu/pays-oc-domaine-j.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/vin-france-domaine-antonin",
+  "source": "recu/vin-france-domaine-antonin.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/pays-oc-domaine-jamelles",
+  "source": "recu/pays-oc-domaine-jamelles.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/saint-chinian-chateau-fontanche",
+  "source": "recu/saint-chinian-chateau-fontanche.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/saumur-champigny-domaine-7",
+  "source": "recu/saumur-champigny-domaine-7.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/saint-nicolas-bourgueil-domaine",
+  "source": "recu/saint-nicolas-bourgueil-domaine.jpg",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/languedoc-domaine-calmel-joseph",
+  "source": "recu/languedoc-domaine-calmel-joseph.jpg",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/champagne-maison-epc-blanc",
+  "source": "recu/champagne-maison-epc-blanc.jpg",
+  "role": "produit",
+  "alt": "",
+  "beaute": 4,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   800
+  ]
+ },
+ {
+  "nom": "cave/brasserie-melusine-coffret-6",
+  "source": "recu/brasserie-melusine-coffret-6.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 3,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   623
+  ]
+ },
+ {
+  "nom": "cave/cotes-rhone-domaine-magerans",
+  "source": "recu/cotes-rhone-domaine-magerans.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 3,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   623
+  ]
+ },
+ {
+  "nom": "cave/minervois-domaine-borie-blanche",
+  "source": "recu/minervois-domaine-borie-blanche.png",
+  "role": "produit",
+  "alt": "",
+  "beaute": 3,
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   623
+  ]
+ },
+ {
+  "nom": "grok/accueil-ouverture",
+  "source": "recu/grok/accueil-ouverture.jpg",
+  "source_mobile": "recu/grok/accueil-ouverture-mobile.jpg",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Accueil",
+  "emplacement": "ouverture plein cadre",
+  "priorite": "Indispensable",
+  "alt": "La plage et l'océan vus depuis le remblai, deux verres sur une petite table",
+  "consigne_scene": "A wide sandy beach and a calm ocean horizon seen from a seafront promenade at midday, a low white-painted sea wall along the bottom of the frame and, on the right, the corner of a small sun-bleached wooden café table with two empty stemmed wine glasses catching the light, long gentle waves, nobody on the beach",
+  "beaute": 4,
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ {
+  "nom": "grok/moment-sable",
+  "source": "recu/grok/moment-sable.jpg",
+  "source_mobile": "recu/grok/moment-sable-mobile.jpg",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "page": "Accueil",
+  "emplacement": "le kit de plage (fond de la scène)",
+  "priorite": "Conseillée",
+  "alt": "Sable clair et bord d'écume vus d'en haut",
+  "consigne_scene": "Top-down view of smooth pale dry sand turning to wet sand, the white foam of a gentle wave edge curling across the upper part of the frame, clean and minimal, plenty of empty sand in the middle",
+  "beaute": 3,
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ {
+  "nom": "grok/accueil-appel",
+  "source": "recu/grok/accueil-appel.jpg",
+  "source_mobile": "recu/grok/accueil-appel-mobile.jpg",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "page": "Accueil",
+  "emplacement": "grand appel final",
+  "priorite": "Conseillée",
+  "alt": "Coucher de soleil sur l'océan depuis la plage",
+  "consigne_scene": "The ocean at sunset seen from an empty sandy beach, the sun low above a clean horizon, warm golden reflections on the wet sand, soft pastel sky, nobody",
+  "beaute": 4,
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ {
+  "nom": "grok/extras-ouverture",
+  "source": "recu/grok/extras-ouverture.jpg",
+  "source_mobile": "recu/grok/extras-ouverture-mobile.jpg",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Les extras",
+  "emplacement": "ouverture plein cadre",
+  "priorite": "Indispensable",
+  "alt": "Plaid sur le sable avec un sac isotherme, deux verres et un tire-bouchon, l'océan derrière",
+  "consigne_scene": "A striped linen beach blanket spread on fine pale sand on the right side of the frame, a soft grey insulated wine cooler bag standing on it with the plain dark neck of an unlabelled bottle peeking out, two empty stemmed glasses and a waiter's corkscrew lying beside it, the calm ocean and late afternoon light behind, nobody",
+  "beaute": 4,
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ {
+  "nom": "grok/extras-privatisation",
+  "source": "recu/grok/extras-privatisation.jpg",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "page": "Les extras",
+  "emplacement": "carte Privatisation",
+  "priorite": "Conseillée",
+  "alt": "Longue table de bois prête pour une soirée entre amis",
+  "consigne_scene": "Close-up along a long wooden table ready for a private evening gathering, a row of empty stemmed glasses, folded natural linen napkins and small candles, warm string lights blurred in the background, nobody",
+  "beaute": 4,
+  "largeurs": [
+   640,
+   1168
+  ]
+ },
+ {
+  "nom": "grok/extras-entreprises",
+  "source": "recu/grok/extras-entreprises.jpg",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "page": "Les extras",
+  "emplacement": "carte Entreprises",
+  "priorite": "Conseillée",
+  "alt": "Coffrets emballés de papier kraft et de ficelle sur un comptoir en bois",
+  "consigne_scene": "A neat stack of gift boxes wrapped in plain kraft paper and natural twine with small sprigs of rosemary, on a sunlit pale wooden counter, soft shadows, plain wrapping without any print",
+  "beaute": 4,
+  "largeurs": [
+   640,
+   1168
+  ]
+ },
+ {
+  "nom": "grok/cave-bandeau",
+  "source": "recu/grok/cave-bandeau.jpg",
+  "source_mobile": "recu/grok/cave-bandeau-mobile.jpg",
+  "role": "section-fond",
+  "ratio": "21:9",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "page": "La cave",
+  "emplacement": "bandeau d'ouverture",
+  "priorite": "Conseillée",
+  "alt": "Casiers en bois clair remplis de bouteilles, lumière du jour",
+  "consigne_scene": "Close view of tall pale sun-bleached wooden wine racks filled with dark unlabelled bottles lying on their side, bright daylight from a large window on the right, crisp shadows",
+  "beaute": 4,
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ {
+  "nom": "grok/contact-remblai",
+  "source": "recu/grok/contact-remblai.jpg",
+  "source_mobile": "recu/grok/contact-remblai-mobile.jpg",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "page": "Contact",
+  "emplacement": "bande Venir",
+  "priorite": "Conseillée",
+  "alt": "La promenade du bord de mer à l'heure dorée",
+  "consigne_scene": "A long wide seafront promenade at golden hour seen along its length, pale paving, a low sea wall with the beach and the ocean on the left, buildings softly out of focus on the right, nobody close to the camera",
+  "beaute": 4,
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ {
+  "nom": "grok/bar-matin",
+  "source": "recu/grok/bar-matin.jpg",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "page": "Bar à manger",
+  "emplacement": "bande « livrés chaque matin »",
+  "priorite": "Facultative",
+  "alt": "Caisses de glace pilée sur un quai au petit matin",
+  "consigne_scene": "Early morning on a small fishing harbour quay, stacked pale wooden crates filled with crushed ice, soft blue dawn light and sea mist, wet stones, nobody",
+  "beaute": 3,
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ {
+  "nom": "grok/page-404",
+  "source": "recu/grok/page-404.jpg",
+  "source_mobile": "recu/grok/page-404-mobile.jpg",
+  "role": "404",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "page": "404",
+  "emplacement": "ouverture de la page 404",
+  "priorite": "Conseillée",
+  "alt": "Un verre à vin vide à moitié enfoui dans le sable, au bord de l'eau",
+  "consigne_scene": "A single empty stemmed wine glass half buried in pale sand at the water's edge, the foam of a small wave about to reach it, a trail of footprints leading away, gentle humour",
+  "beaute": 5,
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ]
+ }
+]

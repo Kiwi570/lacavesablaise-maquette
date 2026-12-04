@@ -1,0 +1,41 @@
+… fichiers
+  fait en 0 s
+… ouverture
+  fait en 32 s
+… mesures
+  20/66
+  37/66
+  56/66
+  fait en 106 s
+… mesures:balayage
+  fait en 29 s
+… films
+  fait en 133 s
+… bords
+  fait en 63 s
+… parcours:intro
+  fait en 57 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 126 s
+… parcours:hauteur
+  fait en 55 s
+… parcours:projet
+  fait en 0 s
+… ecran
+  fait en 13 s
+… fluidite
+  fait en 184 s
+… mouvement
+  fait en 145 s
+… vitesse
+  fait en 19 s
+… captures
+  fait en 149 s
+… safari
+  fait en 0 s
+
+Échecs : 10 · À regarder : 38 · Non lancé : 1
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --pages=/,/404,/cave,/bar-a-manger --seulement=fichiers,mesures,films
+Rapport : /home/claude/lacavesablaise-maquette/_audit/rapport/rapport.md (passe 20261204-122308-standard)

@@ -1,0 +1,237 @@
+{
+  "client": "La Cave Sablaise",
+  "activite": "tourisme",
+  "direction": "Grande Plage",
+  "date": "2026-12-04T11:54:24.571Z",
+  "images": [
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture.jpg",
+      "page": "Accueil",
+      "emplacement": "ouverture plein cadre (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A wide sandy beach and a calm ocean horizon seen from a seafront promenade at midday, a low white-painted sea wall along the bottom of the frame and, on the right, the corner of a small sun-bleached wooden café table with two empty stemmed wine glasses catching the light, long gentle waves, nobody on the beach. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. A seaside resort on the French Atlantic coast landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "page": "Accueil",
+      "emplacement": "ouverture plein cadre (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A wide sandy beach and a calm ocean horizon seen from a seafront promenade at midday, a low white-painted sea wall along the bottom of the frame and, on the right, the corner of a small sun-bleached wooden café table with two empty stemmed wine glasses catching the light, long gentle waves, nobody on the beach. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. A seaside resort on the French Atlantic coast landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "moment-sable",
+      "fichier": "moment-sable.jpg",
+      "page": "Accueil",
+      "emplacement": "le kit de plage (fond de la scène) (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Top-down view of smooth pale dry sand turning to wet sand, the white foam of a gentle wave edge curling across the upper part of the frame, clean and minimal, plenty of empty sand in the middle. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "moment-sable",
+      "fichier": "moment-sable-mobile.jpg",
+      "page": "Accueil",
+      "emplacement": "le kit de plage (fond de la scène) (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Top-down view of smooth pale dry sand turning to wet sand, the white foam of a gentle wave edge curling across the upper part of the frame, clean and minimal, plenty of empty sand in the middle. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-appel",
+      "fichier": "accueil-appel.jpg",
+      "page": "Accueil",
+      "emplacement": "grand appel final (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "The ocean at sunset seen from an empty sandy beach, the sun low above a clean horizon, warm golden reflections on the wet sand, soft pastel sky, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-appel",
+      "fichier": "accueil-appel-mobile.jpg",
+      "page": "Accueil",
+      "emplacement": "grand appel final (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "The ocean at sunset seen from an empty sandy beach, the sun low above a clean horizon, warm golden reflections on the wet sand, soft pastel sky, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "extras-ouverture",
+      "fichier": "extras-ouverture.jpg",
+      "page": "Les extras",
+      "emplacement": "ouverture plein cadre (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A striped linen beach blanket spread on fine pale sand on the right side of the frame, a soft grey insulated wine cooler bag standing on it with the plain dark neck of an unlabelled bottle peeking out, two empty stemmed glasses and a waiter's corkscrew lying beside it, the calm ocean and late afternoon light behind, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. A seaside resort on the French Atlantic coast landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "extras-ouverture",
+      "fichier": "extras-ouverture-mobile.jpg",
+      "page": "Les extras",
+      "emplacement": "ouverture plein cadre (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A striped linen beach blanket spread on fine pale sand on the right side of the frame, a soft grey insulated wine cooler bag standing on it with the plain dark neck of an unlabelled bottle peeking out, two empty stemmed glasses and a waiter's corkscrew lying beside it, the calm ocean and late afternoon light behind, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. A seaside resort on the French Atlantic coast landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "extras-privatisation",
+      "fichier": "extras-privatisation.jpg",
+      "page": "Les extras",
+      "emplacement": "carte Privatisation",
+      "role": "carte-service",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Close-up along a long wooden table ready for a private evening gathering, a row of empty stemmed glasses, folded natural linen napkins and small candles, warm string lights blurred in the background, nobody. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "extras-entreprises",
+      "fichier": "extras-entreprises.jpg",
+      "page": "Les extras",
+      "emplacement": "carte Entreprises",
+      "role": "carte-service",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A neat stack of gift boxes wrapped in plain kraft paper and natural twine with small sprigs of rosemary, on a sunlit pale wooden counter, soft shadows, plain wrapping without any print. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "cave-bandeau",
+      "fichier": "cave-bandeau.jpg",
+      "page": "La cave",
+      "emplacement": "bandeau d'ouverture (ordinateur)",
+      "role": "section-fond",
+      "format": "21:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Close view of tall pale sun-bleached wooden wine racks filled with dark unlabelled bottles lying on their side, bright daylight from a large window on the right, crisp shadows. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "cave-bandeau",
+      "fichier": "cave-bandeau-mobile.jpg",
+      "page": "La cave",
+      "emplacement": "bandeau d'ouverture (téléphone)",
+      "role": "section-fond",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Close view of tall pale sun-bleached wooden wine racks filled with dark unlabelled bottles lying on their side, bright daylight from a large window on the right, crisp shadows. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "contact-remblai",
+      "fichier": "contact-remblai.jpg",
+      "page": "Contact",
+      "emplacement": "bande Venir (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A long wide seafront promenade at golden hour seen along its length, pale paving, a low sea wall with the beach and the ocean on the left, buildings softly out of focus on the right, nobody close to the camera. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "contact-remblai",
+      "fichier": "contact-remblai-mobile.jpg",
+      "page": "Contact",
+      "emplacement": "bande Venir (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A long wide seafront promenade at golden hour seen along its length, pale paving, a low sea wall with the beach and the ocean on the left, buildings softly out of focus on the right, nobody close to the camera. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "bar-matin",
+      "fichier": "bar-matin.jpg",
+      "page": "Bar à manger",
+      "emplacement": "bande « livrés chaque matin »",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Facultative",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Early morning on a small fishing harbour quay, stacked pale wooden crates filled with crushed ice, soft blue dawn light and sea mist, wet stones, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "page-404.jpg",
+      "page": "404",
+      "emplacement": "ouverture de la page 404 (ordinateur)",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single empty stemmed wine glass half buried in pale sand at the water's edge, the foam of a small wave about to reach it, a trail of footprints leading away, gentle humour. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "page-404-mobile.jpg",
+      "page": "404",
+      "emplacement": "ouverture de la page 404 (téléphone)",
+      "role": "404",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single empty stemmed wine glass half buried in pale sand at the water's edge, the foam of a small wave about to reach it, a trail of footprints leading away, gentle humour. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic documentary travel photograph, full-frame camera, 35mm lens, bright, airy and convivial mood, palette of salt white, pale sand beige, deep ocean blue and a small touch of wine red, clear Atlantic daylight with a soft sea haze, tactile fine pale sand, sun-bleached wood, raw linen and clear glass, set in a seaside resort on the French Atlantic coast on a clear late-spring day, soft natural contrast, subtle fine film grain, calm minimal composition with generous negative space, photorealistic, high detail. No tourists' faces, no boat names, no vehicle, no road sign, no painted text on the road, no famous landmark, no postcard cliché, no place presented as the client's real site. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

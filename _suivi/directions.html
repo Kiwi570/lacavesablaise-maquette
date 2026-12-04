@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Cave Sablaise · directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;600&family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;600&family=Archivo:wdth,wght@62..125,400;62..125,600;125,900&display=swap" rel="stylesheet">
+<style>
+/* VOICE : planche de travail, nette et lisible
+   IDEA : trois cartes d'échantillons posées côte à côte, comme des nuanciers de caviste
+   PICTURE : chaque carte est rendue dans sa propre palette et ses polices
+   COLOUR and TYPE : chaque direction porte les siennes ; le cadre reste neutre
+   LAYOUT : trois colonnes, une sous 980 px */
+:root{color-scheme:light;--bg:#ecebe8;--ink:#1b1b1a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.tete{padding:32px max(4vw,16px) 8px;max-width:1500px;margin:auto}
+.tete h1{font:600 30px/1.1 "Instrument Sans",sans-serif;margin:0 0 6px}
+.tete p{margin:0;max-width:75ch;color:#45443f}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:22px max(4vw,16px) 48px;max-width:1500px;margin:auto}
+@media(max-width:980px){.grille{grid-template-columns:minmax(0,1fr)}}
+.d{border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(0,0,0,.08),0 14px 30px -18px rgba(0,0,0,.35)}
+.d .haut{padding:26px 24px 22px}
+.d .num{font-size:13px;font-weight:600;opacity:.8}
+.d h2{margin:.25em 0 .2em;line-height:1.02}
+.d .amb{margin:0;font-size:15.5px;opacity:.92}
+.nuancier{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.nuancier div{padding:14px 12px 12px;font-size:13px;line-height:1.35;min-height:108px;display:flex;flex-direction:column;justify-content:flex-end}
+.nuancier b{font-size:14px}
+.corps{padding:20px 24px 26px;font-size:15px;flex:1}
+.corps h3{font-size:13px;font-weight:600;margin:18px 0 4px;opacity:.75}
+.corps h3:first-child{margin-top:0}
+.corps p{margin:0}
+.corps ol{margin:4px 0 0;padding-left:1.2em}
+.corps li{margin:1px 0}
+.btn{display:inline-block;padding:11px 18px;border-radius:999px;font-weight:600;font-size:15px;margin-top:14px}
+.reco{display:inline-block;font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;margin-left:6px;vertical-align:middle}
+/* 1 · Grande Plage */
+.d1{background:#F3F5F2;color:#0E2A36;font-family:"Instrument Sans",sans-serif}
+.d1 h2{font:400 46px/1 "Gloock",serif;color:#0E3B4F}
+.d1 .corps{border-top:1px solid #cfd9d6}
+.d1 .btn{background:#9E1B32;color:#fff}
+.d1 .reco{background:#0E3B4F;color:#fff}
+/* 2 · Le casier */
+.d2{background:#1E1416;color:#F2EBDF;font-family:"Work Sans",sans-serif}
+.d2 h2{font:400 48px/1 "DM Serif Display",serif}
+.d2 h2 i{font-style:italic;color:#E3B04B}
+.d2 .corps{background:#F2EBDF;color:#2a1c1e}
+.d2 .btn{background:#E3B04B;color:#1E1416}
+/* 3 · Du vin, des copains */
+.d3{background:#1446A0;color:#FFF4E2;font-family:"Archivo",sans-serif}
+.d3 h2{font:900 44px/.95 "Archivo",sans-serif;font-stretch:125%;text-transform:uppercase;letter-spacing:-.01em}
+.d3 .corps{background:#FFF4E2;color:#10316F}
+.d3 .btn{background:#FFC93C;color:#10316F}
+.soleil{display:block;width:72px;height:36px;margin-bottom:10px}
+</style>
+<header class="tete">
+  <h1>La Cave Sablaise · trois directions</h1>
+  <p>Chaque carte est rendue dans sa palette et ses polices. Contrastes mesurés (texte des boutons sur l'accent, texte sur les fonds). Le moment de l'accueil est écrit en trois temps, avec les vraies données du site.</p>
+</header>
+<main class="grille">
+
+<article class="d d1">
+  <div class="haut">
+    <span class="num">Direction 1 <span class="reco">Recommandée</span></span>
+    <h2>Grande Plage</h2>
+    <p class="amb">La lumière du remblai à midi : écume, bleu de l'océan, rouge du vin. Beaucoup d'air, les plats et le lieu en grandes photos. Titres unis, très grands.</p>
+  </div>
+  <div class="nuancier">
+    <div style="background:#F3F5F2;color:#0E3B4F;border-top:1px solid #dfe6e3"><b>#F3F5F2</b>écume · fond dominant<br>texte océan 10,7:1</div>
+    <div style="background:#0E3B4F;color:#fff"><b>#0E3B4F</b>océan · bandes, appel final<br>texte blanc 12:1</div>
+    <div style="background:#9E1B32;color:#fff"><b>#9E1B32</b>rouge vin · boutons<br>texte blanc 7,9:1</div>
+  </div>
+  <div class="corps">
+    <h3>Typographies</h3>
+    <p>Titres Gloock · texte Instrument Sans. <a class="btn">Réserver une table</a></p>
+    <h3>Le moment de l'accueil · le geste</h3>
+    <p>Le visiteur choisit sa bouteille fraîche dans la vraie cave (Muscadet Château de la Noë 6,90 €, Rosé d'Enfer 9,90 €, Champagne EPC Brut 45,90 €) et le kit de plage se compose autour d'elle au défilement : l'ice-bag l'enveloppe, les deux verres, le tire-bouchon et le plaid se rangent, puis le sac part vers le sable. Il comprend que la cave lui prête de quoi boire son vin sur la plage, à quelques mètres. Il peut ensuite réserver son kit avec la bouteille déjà choisie.</p>
+    <h3>Sur téléphone · bloc remplacé</h3>
+    <p>Plein écran, trois grosses pastilles de bouteille, le kit en trois étapes au défilement. Remplace le bloc « Les extras ».</p>
+    <h3>Plan de l'accueil</h3>
+    <ol><li>Ouverture : le lieu sur le remblai, ouvert aujourd'hui dès 11 h</li><li>Le bar à manger en huit assiettes et leurs producteurs</li><li>Le kit de plage (le moment)</li><li>La cave : Coin des Vendéens, petits prix, bulles</li><li>Juliette et Steeve, « Du vin, des copains ! »</li><li>Offrir, livrer, privatiser</li><li>Venir : adresse, jours, parkings, plan dessiné</li><li>Grand appel final</li></ol>
+    <h3>Animations</h3>
+    <p>Ligne d'horizon qui se trace à l'intro, écume qui respire sous l'ouverture, assiettes révélées en vague, noms des producteurs qui défilent, plan du remblai qui se dessine.</p>
+    <h3>Favorite la plus proche (niveau)</h3>
+    <p>Tiki Cassis, Lemoy Premium.</p>
+  </div>
+</article>
+
+<article class="d d2">
+  <div class="haut">
+    <span class="num">Direction 2</span>
+    <h2>Le <i>casier</i></h2>
+    <p class="amb">L'intérieur de la cave le soir : bois sombre, verre, lumière chaude sur les bouteilles. Romain et italique mêlés. Catalogue, carte et infos pratiques en sections claires.</p>
+  </div>
+  <div class="nuancier">
+    <div style="background:#1E1416;color:#F2EBDF;border-top:1px solid #3a2a2d"><b>#1E1416</b>brun vin · fond dominant<br>texte craie 15,2:1</div>
+    <div style="background:#F2EBDF;color:#1E1416"><b>#F2EBDF</b>craie · sections utiles<br>texte brun 15,2:1</div>
+    <div style="background:#E3B04B;color:#1E1416"><b>#E3B04B</b>paille · boutons<br>texte brun 9,1:1</div>
+  </div>
+  <div class="corps">
+    <h3>Typographies</h3>
+    <p>Titres DM Serif Display · texte Work Sans. <a class="btn">Trouver ma bouteille</a></p>
+    <h3>Le moment de l'accueil · l'outil utile</h3>
+    <p>Le visiteur fait trois choix (rouge, blanc, rosé, bulles ou spiritueux · moins de 10 €, 10 à 20 €, au-delà · Vendée ou ailleurs) et les vraies bouteilles qui répondent glissent hors d'un mur de casiers, nom et prix réels, statut en stock ou précommande. Il comprend que la cave couvre toute la France et la Vendée à prix doux, de 5,90 € à 59,90 €. Il peut ensuite l'ajouter au panier ou la faire mettre de côté.</p>
+    <h3>Sur téléphone · bloc remplacé</h3>
+    <p>Casier de quatre colonnes en plein écran, choix en grosses pastilles au-dessus. Remplace le bloc « La cave ».</p>
+    <h3>Plan de l'accueil</h3>
+    <ol><li>Ouverture : le mur de bouteilles, lumière qui balaie</li><li>Le casier qui répond (le moment)</li><li>Le bar à manger à l'ardoise</li><li>Le kit de plage et les extras</li><li>Juliette et Steeve</li><li>Venir, en section claire</li><li>Grand appel final</li></ol>
+    <h3>Animations</h3>
+    <p>Reflet chaud qui suit le pointeur sur le verre (WebGL), ardoise écrite à la craie, bouteilles qui glissent, chiffres de prix qui se posent.</p>
+    <h3>Favorite la plus proche (niveau)</h3>
+    <p>Pierre Becq Lanterne, Château Haut-Piquat.</p>
+  </div>
+</article>
+
+<article class="d d3">
+  <div class="haut">
+    <span class="num">Direction 3 · contre-pied</span>
+    <svg class="soleil" viewBox="0 0 72 36" aria-hidden="true"><path d="M4 36a32 32 0 0 1 64 0z" fill="#FFC93C"/></svg>
+    <h2>Du vin, des copains&nbsp;!</h2>
+    <p class="amb">Une affiche de station balnéaire, joyeuse et franche : cobalt, crème et jaune soleil, capitales larges, le remblai dessiné en illustration plate. Plan « l'outil d'abord ».</p>
+  </div>
+  <div class="nuancier">
+    <div style="background:#1446A0;color:#FFF4E2;border-top:1px solid #2a5bb4"><b>#1446A0</b>cobalt · fond dominant<br>texte crème 8:1</div>
+    <div style="background:#FFF4E2;color:#10316F"><b>#FFF4E2</b>crème · sections utiles<br>texte marine 12:1</div>
+    <div style="background:#FFC93C;color:#10316F"><b>#FFC93C</b>soleil · boutons<br>texte marine 8,1:1</div>
+  </div>
+  <div class="corps">
+    <h3>Typographies</h3>
+    <p>Titres Archivo Expanded Black en capitales · texte Archivo. <a class="btn">Choisir mon plan</a></p>
+    <h3>Le moment de l'accueil · l'outil utile</h3>
+    <p>Le visiteur choisit son plan (sur place, à la plage, livré ou offert) et le remblai dessiné se transforme : la table se dresse devant la cave, le kit file sur le sable, la livraison part vers La Roche-sur-Yon, le paquet cadeau se ferme. Il comprend tout ce que fait la cave, avec les vraies infos (service continu dès 11 h 30, ice-bag, verres, tire-bouchon et plaid, secteur sablais et La Roche-sur-Yon, emballage à 1 €). Il peut ensuite réserver, commander ou offrir, le bon choix déjà fait.</p>
+    <h3>Sur téléphone · bloc remplacé</h3>
+    <p>La scène en plein écran, quatre boutons en bas. Remplace le bloc « Services ».</p>
+    <h3>Plan de l'accueil</h3>
+    <ol><li>Ouverture courte : titre géant, ouvert aujourd'hui</li><li>Le remblai qui se transforme (le moment)</li><li>La carte du bar à manger en pastilles photo</li><li>La cave en rayons colorés</li><li>Juliette et Steeve</li><li>Venir</li><li>Grand appel final</li></ol>
+    <h3>Animations</h3>
+    <p>Soleil qui se lève derrière le titre, parasols qui s'ouvrent, cabines et mouettes en boucle discrète, pastilles qui rebondissent, ruban des producteurs.</p>
+    <h3>Favorite la plus proche (niveau)</h3>
+    <p>Cool Canyoning, Vizrok.</p>
+  </div>
+</article>
+
+</main>
+</body>
+</html>

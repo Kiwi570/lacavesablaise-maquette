@@ -1,0 +1,29 @@
+{
+ "pagesTypes": [
+  "/",
+  "/bar-a-manger",
+  "/cave",
+  "/extras",
+  "/contact"
+ ],
+ "effets": [
+  "kit-de-plage",
+  "houle",
+  "etiquettes",
+  "maree",
+  "tchin",
+  "livraison",
+  "point-cave",
+  "soleil",
+  "jauge-soupe",
+  "lever-du-jour",
+  "sac-cadeau",
+  "kit-coche",
+  "route",
+  "carte-cadeau",
+  "calendrier-jours",
+  "enveloppe",
+  "parasol"
+ ],
+ "siteActuel": "www.lacavesablaise.fr"
+}

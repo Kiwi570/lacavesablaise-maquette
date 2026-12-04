@@ -1,0 +1,16 @@
+{
+ "id": "20261204-131453-standard-cible-partiel",
+ "date": "2026-12-04T13:15:27.198Z",
+ "niveau": "standard",
+ "pages": "/cave",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 3,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["WineBar", "LiquorStore"],
+  "name": "La Cave Sablaise",
+  "url": "https://lacavesablaise-maquette.vercel.app/",
+  "telephone": "+33251326160",
+  "email": "juliette_steeve@lacavesablaise.fr",
+  "slogan": "Du vin, des copains !",
+  "address": { "@type": "PostalAddress", "streetAddress": "32 promenade de l'Amiral Lafargue", "postalCode": "85100", "addressLocality": "Les Sables-d'Olonne", "addressCountry": "FR" },
+  "description": { "fr": "Cave à vin et bar à manger sur le remblai des Sables-d'Olonne : vins, bières et spiritueux sur place ou à emporter, petite restauration toute la journée dès 11 h 30." }
+}

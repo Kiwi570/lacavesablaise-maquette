@@ -1,0 +1,9 @@
+… fichiers
+  fait en 0 s
+… mesures
+  fait en 27 s
+… mesures:balayage
+  fait en 6 s
+
+Échecs : 0 · À regarder : 3 · Non lancé : 0
+Rapport : /home/claude/lacavesablaise-maquette/_audit/rapport/rapport.md (passe 20261204-131453-standard-cible-partiel)

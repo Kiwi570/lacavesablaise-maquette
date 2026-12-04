@@ -1,0 +1,20 @@
+… mesures
+  15/234
+  42/234
+  73/234
+  95/234
+  121/234
+  133/234
+  154/234
+  174/234
+  202/234
+  228/234
+  fait en 311 s
+… mesures:balayage
+  fait en 46 s
+… ecran
+  fait en 13 s
+
+Échecs : 1 · À regarder : 14 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/404 --seulement=fichiers,mesures
+Rapport : /home/claude/lacavesablaise-maquette/_audit/rapport/rapport.md (passe 20261204-124407-complet-partiel)

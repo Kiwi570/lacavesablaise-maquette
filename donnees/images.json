@@ -1,0 +1,4575 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-sombre.png",
+    "role": "logo",
+    "alt": "La Cave Sablaise",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "ab866b2e10475a67",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 10010,
+      "logo-480.webp": 21008
+    },
+    "media": "c.media({ nom: 'logo', alt: \"La Cave Sablaise\", sizes: '240px' })"
+  },
+  "logo-blanc": {
+    "nom": "logo-blanc",
+    "source": "recu/logo-clair.png",
+    "role": "logo",
+    "alt": "La Cave Sablaise",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "cb2c1b373f895b2f",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-blanc-240.webp",
+      "logo-blanc-480.webp"
+    ],
+    "poids": {
+      "logo-blanc-240.webp": 7242,
+      "logo-blanc-480.webp": 16628
+    },
+    "media": "c.media({ nom: 'logo-blanc', alt: \"La Cave Sablaise\", sizes: '240px' })"
+  },
+  "terrasse": {
+    "nom": "terrasse",
+    "source": "recu/cave-sablaise-cave-vin-2.png",
+    "role": "galerie",
+    "alt": "La terrasse sur le remblai, parasol rouge et tables en fer",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "11d066828f754a5e",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "52% 49%",
+    "sujet": {
+      "x": 39.7,
+      "y": 36.8,
+      "l": 25,
+      "h": 25
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "terrasse-640.webp",
+      "terrasse-1280.webp"
+    ],
+    "poids": {
+      "terrasse-640.webp": 86994,
+      "terrasse-1280.webp": 273142
+    },
+    "media": "c.media({ nom: 'terrasse', alt: \"La terrasse sur le remblai, parasol rouge et tables en fer\", cadrage: '52% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "kit-plage": {
+    "nom": "kit-plage",
+    "source": "recu/extras-sympas.png",
+    "role": "galerie",
+    "alt": "Un vrai kit de plage sur le sable : la bouteille dans son ice-bag, deux verres, le plaid et la carte de la cave",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0838272d2e71c563",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 32.7,
+      "y": 23.8,
+      "l": 37.7,
+      "h": 59.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 104,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        1738,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "kit-plage-640.webp",
+      "kit-plage-1080.webp"
+    ],
+    "poids": {
+      "kit-plage-640.webp": 114638,
+      "kit-plage-1080.webp": 265044
+    },
+    "media": "c.media({ nom: 'kit-plage', alt: \"Un vrai kit de plage sur le sable : la bouteille dans son ice-bag, deux verres, le plaid et la carte de la cave\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "rayons": {
+    "nom": "rayons",
+    "source": "recu/cave-sablaise-cave-vin.jpg",
+    "role": "galerie",
+    "alt": "Les rayons de la cave, bouteilles et ardoises",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2c4d0bea5316077c",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "49% 45%",
+    "sujet": {
+      "x": 19.1,
+      "y": 13.2,
+      "l": 58.8,
+      "h": 63.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "rayons-640.webp",
+      "rayons-1200.webp"
+    ],
+    "poids": {
+      "rayons-640.webp": 92324,
+      "rayons-1200.webp": 233466
+    },
+    "media": "c.media({ nom: 'rayons', alt: \"Les rayons de la cave, bouteilles et ardoises\", cadrage: '49% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "salle": {
+    "nom": "salle",
+    "source": "recu/cave-sablaise-cave-vin-8.jpg",
+    "role": "galerie",
+    "alt": "La salle : nappes vichy rouges, comptoir et mur de photos",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1c01eb331e502ab3",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "38% 44%",
+    "sujet": {
+      "x": 10.7,
+      "y": 25,
+      "l": 55,
+      "h": 38.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1924,
+      "height": 1443,
+      "source": [
+        2000,
+        1443
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-640.webp",
+      "salle-1280.webp",
+      "salle-1920.webp"
+    ],
+    "poids": {
+      "salle-640.webp": 66704,
+      "salle-1280.webp": 198526,
+      "salle-1920.webp": 275532
+    },
+    "media": "c.media({ nom: 'salle', alt: \"La salle : nappes vichy rouges, comptoir et mur de photos\", cadrage: '38% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "planche-terrasse": {
+    "nom": "planche-terrasse",
+    "source": "recu/cave-sablaise-cave-vin-7.jpg",
+    "role": "galerie",
+    "alt": "Une assiette à partager et deux verres de rouge en terrasse, devant la façade",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "298a8535489f3f6f",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "53% 44%",
+    "sujet": {
+      "x": 33.7,
+      "y": 0.2,
+      "l": 48.2,
+      "h": 99.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 36,
+      "width": 1571,
+      "height": 1964,
+      "source": [
+        1571,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "planche-terrasse-640.webp",
+      "planche-terrasse-1200.webp"
+    ],
+    "poids": {
+      "planche-terrasse-640.webp": 86752,
+      "planche-terrasse-1200.webp": 210766
+    },
+    "media": "c.media({ nom: 'planche-terrasse', alt: \"Une assiette à partager et deux verres de rouge en terrasse, devant la façade\", cadrage: '53% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "facade": {
+    "nom": "facade",
+    "source": "recu/cave-sablaise-cave-vin-12.jpg",
+    "role": "galerie",
+    "alt": "La façade et son enseigne rouge La Cave Sablaise",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "70ba13dd84861ac4",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 28%",
+    "sujet": {
+      "x": 18.2,
+      "y": 0.3,
+      "l": 78.8,
+      "h": 49
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 74,
+      "top": 0,
+      "width": 1200,
+      "height": 1200,
+      "source": [
+        1297,
+        1200
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "facade-640.webp",
+      "facade-1200.webp"
+    ],
+    "poids": {
+      "facade-640.webp": 57530,
+      "facade-1200.webp": 143524
+    },
+    "media": "c.media({ nom: 'facade', alt: \"La façade et son enseigne rouge La Cave Sablaise\", cadrage: '50% 28%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "juliette-steeve": {
+    "nom": "juliette-steeve",
+    "source": "recu/steeve-juliette.jpg",
+    "role": "galerie",
+    "alt": "Steeve et Juliette, portrait illustré",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "09df1ebe7126a566",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "48% 48%",
+    "sujet": {
+      "x": 8.5,
+      "y": 0,
+      "l": 78,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "juliette-steeve-640.webp",
+      "juliette-steeve-1280.webp",
+      "juliette-steeve-1920.webp"
+    ],
+    "poids": {
+      "juliette-steeve-640.webp": 34244,
+      "juliette-steeve-1280.webp": 75900,
+      "juliette-steeve-1920.webp": 121096
+    },
+    "media": "c.media({ nom: 'juliette-steeve', alt: \"Steeve et Juliette, portrait illustré\", cadrage: '48% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "salle-pleine": {
+    "nom": "salle-pleine",
+    "source": "recu/cave-sablaise-cave-vin-10.jpg",
+    "role": "galerie",
+    "alt": "La salle pleine, un jour d'affluence",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ba25511e981e7b41",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "46% 49%",
+    "sujet": {
+      "x": 22.5,
+      "y": 35.3,
+      "l": 47.9,
+      "h": 26.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1965,
+      "height": 842,
+      "source": [
+        2000,
+        842
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-pleine-640.webp",
+      "salle-pleine-1280.webp",
+      "salle-pleine-1920.webp"
+    ],
+    "poids": {
+      "salle-pleine-640.webp": 38442,
+      "salle-pleine-1280.webp": 114456,
+      "salle-pleine-1920.webp": 194062
+    },
+    "media": "c.media({ nom: 'salle-pleine', alt: \"La salle pleine, un jour d'affluence\", cadrage: '46% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '21 / 9' })"
+  },
+  "plat-fruits-de-mer": {
+    "nom": "plat-fruits-de-mer",
+    "source": "recu/cave-sablaise-cave-vin-13.jpg",
+    "role": "produit",
+    "alt": "Huîtres, crevettes et bulots sur un plateau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1ea74186eab1c442",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 15.6,
+      "l": 100,
+      "h": 74.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 157,
+      "top": 0,
+      "width": 886,
+      "height": 1108,
+      "source": [
+        1200,
+        1108
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1200 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "plat-fruits-de-mer-480.webp",
+      "plat-fruits-de-mer-900.webp"
+    ],
+    "poids": {
+      "plat-fruits-de-mer-480.webp": 34820,
+      "plat-fruits-de-mer-900.webp": 76232
+    },
+    "media": "c.media({ nom: 'plat-fruits-de-mer', alt: \"Huîtres, crevettes et bulots sur un plateau\", cadrage: '50% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "plat-soupe": {
+    "nom": "plat-soupe",
+    "source": "recu/bar-manger-cave-sablaise.jpg",
+    "role": "produit",
+    "alt": "Soupe de poissons, emmental râpé et croûtons",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a49a93ec495fa8aa",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "53% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 29.3,
+      "l": 93.5,
+      "h": 68.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-soupe-480.webp",
+      "plat-soupe-900.webp"
+    ],
+    "poids": {
+      "plat-soupe-480.webp": 22706,
+      "plat-soupe-900.webp": 49950
+    },
+    "media": "c.media({ nom: 'plat-soupe', alt: \"Soupe de poissons, emmental râpé et croûtons\", cadrage: '53% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "plat-desserts": {
+    "nom": "plat-desserts",
+    "source": "recu/bar-manger-cave-sablaise-2.jpg",
+    "role": "produit",
+    "alt": "Les petits pots de desserts Beillevaire",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "361ccf6cded749ad",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 24.9,
+      "l": 95.2,
+      "h": 56.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 63,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-desserts-480.webp",
+      "plat-desserts-900.webp"
+    ],
+    "poids": {
+      "plat-desserts-480.webp": 39578,
+      "plat-desserts-900.webp": 110322
+    },
+    "media": "c.media({ nom: 'plat-desserts', alt: \"Les petits pots de desserts Beillevaire\", cadrage: '49% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "plat-mogettes": {
+    "nom": "plat-mogettes",
+    "source": "recu/bar-manger-cave-sablaise-3.jpg",
+    "role": "produit",
+    "alt": "Mogettes de Vendée et pain grillé",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0c5d01e418a07624",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "49% 56%",
+    "sujet": {
+      "x": 14.1,
+      "y": 35.6,
+      "l": 73.2,
+      "h": 61.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-mogettes-480.webp",
+      "plat-mogettes-900.webp"
+    ],
+    "poids": {
+      "plat-mogettes-480.webp": 56746,
+      "plat-mogettes-900.webp": 166288
+    },
+    "media": "c.media({ nom: 'plat-mogettes', alt: \"Mogettes de Vendée et pain grillé\", cadrage: '49% 56%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "plat-cafe-gourmand": {
+    "nom": "plat-cafe-gourmand",
+    "source": "recu/bar-manger-cave-sablaise-4.png",
+    "role": "produit",
+    "alt": "Café gourmand et mignardises",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5347214100ad2af6",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "55% 47%",
+    "sujet": {
+      "x": 0.1,
+      "y": 13.9,
+      "l": 99.2,
+      "h": 83.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-cafe-gourmand-480.webp",
+      "plat-cafe-gourmand-900.webp"
+    ],
+    "poids": {
+      "plat-cafe-gourmand-480.webp": 43358,
+      "plat-cafe-gourmand-900.webp": 108514
+    },
+    "media": "c.media({ nom: 'plat-cafe-gourmand', alt: \"Café gourmand et mignardises\", cadrage: '55% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "plat-camembert": {
+    "nom": "plat-camembert",
+    "source": "recu/bar-manger-cave-sablaise-5.jpg",
+    "role": "produit",
+    "alt": "Camembert rôti, miel, confiture de cerise noire et noix",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9daa9b42e171880e",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 6,
+      "y": 6,
+      "l": 84.4,
+      "h": 85.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 88,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        1707,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plat-camembert-480.webp",
+      "plat-camembert-900.webp"
+    ],
+    "poids": {
+      "plat-camembert-480.webp": 39670,
+      "plat-camembert-900.webp": 99566
+    },
+    "media": "c.media({ nom: 'plat-camembert', alt: \"Camembert rôti, miel, confiture de cerise noire et noix\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "plat-assiette": {
+    "nom": "plat-assiette",
+    "source": "recu/bar-manger-cave-sablaise-6.jpg",
+    "role": "produit",
+    "alt": "Assiette de charcuterie et de fromages",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "578bab8b7bc72229",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 11.7,
+      "l": 100,
+      "h": 78.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 127,
+      "top": 0,
+      "width": 922,
+      "height": 1152,
+      "source": [
+        1200,
+        1152
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1200 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "plat-assiette-480.webp",
+      "plat-assiette-900.webp"
+    ],
+    "poids": {
+      "plat-assiette-480.webp": 33518,
+      "plat-assiette-900.webp": 72990
+    },
+    "media": "c.media({ nom: 'plat-assiette', alt: \"Assiette de charcuterie et de fromages\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "plat-tartinades": {
+    "nom": "plat-tartinades",
+    "source": "recu/bar-manger-cave-sablaise-7.png",
+    "role": "produit",
+    "alt": "Les tartinades de la conserverie La Sablaise",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4dd1b8bb303caa40",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 5.3,
+      "y": 16.2,
+      "l": 84.5,
+      "h": 64.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 90,
+      "top": 0,
+      "width": 800,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 800 px après recadrage)"
+    ],
+    "fichiers": [
+      "plat-tartinades-480.webp",
+      "plat-tartinades-900.webp"
+    ],
+    "poids": {
+      "plat-tartinades-480.webp": 55592,
+      "plat-tartinades-900.webp": 108954
+    },
+    "media": "c.media({ nom: 'plat-tartinades', alt: \"Les tartinades de la conserverie La Sablaise\", cadrage: '50% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "mer-epc-brut": {
+    "nom": "mer-epc-brut",
+    "source": "recu/champagne-maison-epc-brut.jpg",
+    "role": "produit",
+    "alt": "Champagne EPC Brut posé sur la plage au coucher du soleil",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "c8e6250a3d4c31f6",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 36.9,
+      "y": 13.8,
+      "l": 27,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.75,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.66,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 144,
+      "top": 0,
+      "width": 1440,
+      "height": 1800,
+      "source": [
+        1800,
+        1800
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mer-epc-brut-480.webp",
+      "mer-epc-brut-900.webp"
+    ],
+    "poids": {
+      "mer-epc-brut-480.webp": 19614,
+      "mer-epc-brut-900.webp": 52998
+    },
+    "media": "c.media({ nom: 'mer-epc-brut', alt: \"Champagne EPC Brut posé sur la plage au coucher du soleil\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "mer-faite": {
+    "nom": "mer-faite",
+    "source": "recu/cave-sablaise-cave-vin-3.png",
+    "role": "produit",
+    "alt": "Saint-Mont Le Faîte sur les rochers, la jetée et le phare derrière",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "e64c7e6b139c73be",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 35.4,
+      "y": 10,
+      "l": 32.4,
+      "h": 84.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.69,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 180,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mer-faite-480.webp",
+      "mer-faite-900.webp"
+    ],
+    "poids": {
+      "mer-faite-480.webp": 37074,
+      "mer-faite-900.webp": 103762
+    },
+    "media": "c.media({ nom: 'mer-faite', alt: \"Saint-Mont Le Faîte sur les rochers, la jetée et le phare derrière\", cadrage: '50% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "mer-lys": {
+    "nom": "mer-lys",
+    "source": "recu/cave-sablaise-cave-vin-6.png",
+    "role": "produit",
+    "alt": "Cuvée M Lys du Domaine Mercier près des canons du port",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "84e005f4dbfe4e2a",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 44%",
+    "sujet": {
+      "x": 29.1,
+      "y": 23.5,
+      "l": 45.8,
+      "h": 71.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mer-lys-480.webp",
+      "mer-lys-900.webp"
+    ],
+    "poids": {
+      "mer-lys-480.webp": 61138,
+      "mer-lys-900.webp": 190988
+    },
+    "media": "c.media({ nom: 'mer-lys', alt: \"Cuvée M Lys du Domaine Mercier près des canons du port\", cadrage: '50% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "mer-pastis": {
+    "nom": "mer-pastis",
+    "source": "recu/cave-sablaise-cave-vin-5.png",
+    "role": "produit",
+    "alt": "Pastis Le Tigre Jaune face à la mer",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d3173d0b3e8b0533",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 29.4,
+      "y": 15.5,
+      "l": 49.7,
+      "h": 80.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 100,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mer-pastis-480.webp",
+      "mer-pastis-900.webp"
+    ],
+    "poids": {
+      "mer-pastis-480.webp": 31194,
+      "mer-pastis-900.webp": 82446
+    },
+    "media": "c.media({ nom: 'mer-pastis', alt: \"Pastis Le Tigre Jaune face à la mer\", cadrage: '50% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "mer-addict": {
+    "nom": "mer-addict",
+    "source": "recu/cave-sablaise-cave-vin-4.png",
+    "role": "produit",
+    "alt": "Cuvée M Addict du Domaine Mercier sur les rochers du port",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c3e98d02add08210",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 28.2,
+      "y": 12.4,
+      "l": 59.1,
+      "h": 81.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 360,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mer-addict-480.webp",
+      "mer-addict-900.webp"
+    ],
+    "poids": {
+      "mer-addict-480.webp": 60066,
+      "mer-addict-900.webp": 157874
+    },
+    "media": "c.media({ nom: 'mer-addict', alt: \"Cuvée M Addict du Domaine Mercier sur les rochers du port\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "mer-kiki": {
+    "nom": "mer-kiki",
+    "source": "recu/filtrer.png",
+    "role": "produit",
+    "alt": "Kiki Vendéen Épines Noires face à la mer",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "190e5441e7410ffe",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 33.4,
+      "y": 9.3,
+      "l": 26.6,
+      "h": 85.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 260,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mer-kiki-480.webp",
+      "mer-kiki-900.webp"
+    ],
+    "poids": {
+      "mer-kiki-480.webp": 34828,
+      "mer-kiki-900.webp": 96894
+    },
+    "media": "c.media({ nom: 'mer-kiki', alt: \"Kiki Vendéen Épines Noires face à la mer\", cadrage: '50% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/petit-chablis-domaine-guillaume": {
+    "nom": "cave/petit-chablis-domaine-guillaume",
+    "source": "recu/petit-chablis-domaine-guillaume.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "89e8e894ddc4ea9e",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 36,
+      "y": 26,
+      "l": 22.8,
+      "h": 71.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 260,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/petit-chablis-domaine-guillaume-400.webp",
+      "cave/petit-chablis-domaine-guillaume-800.webp"
+    ],
+    "poids": {
+      "cave/petit-chablis-domaine-guillaume-400.webp": 56000,
+      "cave/petit-chablis-domaine-guillaume-800.webp": 174830
+    },
+    "media": "c.media({ nom: 'cave/petit-chablis-domaine-guillaume', alt: \"\", cadrage: '50% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/luberon-vignoble-marrenon-classique": {
+    "nom": "cave/luberon-vignoble-marrenon-classique",
+    "source": "recu/luberon-vignoble-marrenon-classique.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "fcd3b66e3cb51894",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 41,
+      "y": 15.4,
+      "l": 29,
+      "h": 71.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.73,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.65,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 100,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/luberon-vignoble-marrenon-classique-400.webp",
+      "cave/luberon-vignoble-marrenon-classique-800.webp"
+    ],
+    "poids": {
+      "cave/luberon-vignoble-marrenon-classique-400.webp": 19220,
+      "cave/luberon-vignoble-marrenon-classique-800.webp": 64118
+    },
+    "media": "c.media({ nom: 'cave/luberon-vignoble-marrenon-classique', alt: \"\", cadrage: '50% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/bourgueil-domaine-ouches-20": {
+    "nom": "cave/bourgueil-domaine-ouches-20",
+    "source": "recu/bourgueil-domaine-ouches-20.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "52348c07ebc76e60",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 42.8,
+      "y": 11.7,
+      "l": 30.9,
+      "h": 88
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 60,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/bourgueil-domaine-ouches-20-400.webp",
+      "cave/bourgueil-domaine-ouches-20-800.webp"
+    ],
+    "poids": {
+      "cave/bourgueil-domaine-ouches-20-400.webp": 31574,
+      "cave/bourgueil-domaine-ouches-20-800.webp": 97180
+    },
+    "media": "c.media({ nom: 'cave/bourgueil-domaine-ouches-20', alt: \"\", cadrage: '50% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/anjou-blanc-domaine-brumes": {
+    "nom": "cave/anjou-blanc-domaine-brumes",
+    "source": "recu/anjou-blanc-domaine-brumes.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "43edb8a12f951d8d",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 44%",
+    "sujet": {
+      "x": 27.2,
+      "y": 9.2,
+      "l": 32.6,
+      "h": 84.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 360,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/anjou-blanc-domaine-brumes-400.webp",
+      "cave/anjou-blanc-domaine-brumes-800.webp"
+    ],
+    "poids": {
+      "cave/anjou-blanc-domaine-brumes-400.webp": 46058,
+      "cave/anjou-blanc-domaine-brumes-800.webp": 147440
+    },
+    "media": "c.media({ nom: 'cave/anjou-blanc-domaine-brumes', alt: \"\", cadrage: '50% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/bordeaux-domaine-chateau-portillon": {
+    "nom": "cave/bordeaux-domaine-chateau-portillon",
+    "source": "recu/bordeaux-domaine-chateau-portillon.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "93c881d5492c3ddb",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 43.6,
+      "y": 15.9,
+      "l": 25.3,
+      "h": 72.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.72,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 120,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/bordeaux-domaine-chateau-portillon-400.webp",
+      "cave/bordeaux-domaine-chateau-portillon-800.webp"
+    ],
+    "poids": {
+      "cave/bordeaux-domaine-chateau-portillon-400.webp": 19668,
+      "cave/bordeaux-domaine-chateau-portillon-800.webp": 66476
+    },
+    "media": "c.media({ nom: 'cave/bordeaux-domaine-chateau-portillon', alt: \"\", cadrage: '50% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/champagne-maison-ruinart-r": {
+    "nom": "cave/champagne-maison-ruinart-r",
+    "source": "recu/champagne-maison-ruinart-r.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6109acb74f8cefac",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 30.9,
+      "y": 21,
+      "l": 33.5,
+      "h": 72.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 200,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/champagne-maison-ruinart-r-400.webp",
+      "cave/champagne-maison-ruinart-r-800.webp"
+    ],
+    "poids": {
+      "cave/champagne-maison-ruinart-r-400.webp": 36242,
+      "cave/champagne-maison-ruinart-r-800.webp": 119292
+    },
+    "media": "c.media({ nom: 'cave/champagne-maison-ruinart-r', alt: \"\", cadrage: '50% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/cahors-domaine-clos-audhuy": {
+    "nom": "cave/cahors-domaine-clos-audhuy",
+    "source": "recu/cahors-domaine-clos-audhuy.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "fb417323a24e1e7b",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 67%",
+    "sujet": {
+      "x": 37.1,
+      "y": 34.2,
+      "l": 23.9,
+      "h": 64
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 220,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/cahors-domaine-clos-audhuy-400.webp",
+      "cave/cahors-domaine-clos-audhuy-800.webp"
+    ],
+    "poids": {
+      "cave/cahors-domaine-clos-audhuy-400.webp": 63800,
+      "cave/cahors-domaine-clos-audhuy-800.webp": 206932
+    },
+    "media": "c.media({ nom: 'cave/cahors-domaine-clos-audhuy', alt: \"\", cadrage: '50% 67%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/chateaumeillant-domaine-roux-heritage": {
+    "nom": "cave/chateaumeillant-domaine-roux-heritage",
+    "source": "recu/chateaumeillant-domaine-roux-heritage.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c6f087eee34a363d",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 30.4,
+      "y": 10.8,
+      "l": 29.4,
+      "h": 84.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 260,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/chateaumeillant-domaine-roux-heritage-400.webp",
+      "cave/chateaumeillant-domaine-roux-heritage-800.webp"
+    ],
+    "poids": {
+      "cave/chateaumeillant-domaine-roux-heritage-400.webp": 31150,
+      "cave/chateaumeillant-domaine-roux-heritage-800.webp": 94040
+    },
+    "media": "c.media({ nom: 'cave/chateaumeillant-domaine-roux-heritage', alt: \"\", cadrage: '50% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/cairanne-domaine-dionysos-cigalette": {
+    "nom": "cave/cairanne-domaine-dionysos-cigalette",
+    "source": "recu/cairanne-domaine-dionysos-cigalette.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4e59fbe3de1b2a46",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 56%",
+    "sujet": {
+      "x": 36.6,
+      "y": 26.8,
+      "l": 22.8,
+      "h": 69.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 260,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/cairanne-domaine-dionysos-cigalette-400.webp",
+      "cave/cairanne-domaine-dionysos-cigalette-800.webp"
+    ],
+    "poids": {
+      "cave/cairanne-domaine-dionysos-cigalette-400.webp": 52486,
+      "cave/cairanne-domaine-dionysos-cigalette-800.webp": 156868
+    },
+    "media": "c.media({ nom: 'cave/cairanne-domaine-dionysos-cigalette', alt: \"\", cadrage: '50% 56%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/champagne-domaine-david-barnier": {
+    "nom": "cave/champagne-domaine-david-barnier",
+    "source": "recu/champagne-domaine-david-barnier.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "01e2fe1f19ac0fbf",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 44%",
+    "sujet": {
+      "x": 40.3,
+      "y": 1.1,
+      "l": 32.7,
+      "h": 94.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 100,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/champagne-domaine-david-barnier-400.webp",
+      "cave/champagne-domaine-david-barnier-800.webp"
+    ],
+    "poids": {
+      "cave/champagne-domaine-david-barnier-400.webp": 39460,
+      "cave/champagne-domaine-david-barnier-800.webp": 121988
+    },
+    "media": "c.media({ nom: 'cave/champagne-domaine-david-barnier', alt: \"\", cadrage: '50% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/cheverny-domaine-portail-passionnement": {
+    "nom": "cave/cheverny-domaine-portail-passionnement",
+    "source": "recu/cheverny-domaine-portail-passionnement.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "de314e6b27a7a1eb",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 41.6,
+      "y": 11.8,
+      "l": 30.6,
+      "h": 80.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.69,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 100,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/cheverny-domaine-portail-passionnement-400.webp",
+      "cave/cheverny-domaine-portail-passionnement-800.webp"
+    ],
+    "poids": {
+      "cave/cheverny-domaine-portail-passionnement-400.webp": 25686,
+      "cave/cheverny-domaine-portail-passionnement-800.webp": 82514
+    },
+    "media": "c.media({ nom: 'cave/cheverny-domaine-portail-passionnement', alt: \"\", cadrage: '50% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/cognac-domaine-elie-raby": {
+    "nom": "cave/cognac-domaine-elie-raby",
+    "source": "recu/cognac-domaine-elie-raby.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "00ea22c8ad8aa20e",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 5.9,
+      "y": 19.4,
+      "l": 67.8,
+      "h": 72
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 120,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/cognac-domaine-elie-raby-400.webp",
+      "cave/cognac-domaine-elie-raby-800.webp"
+    ],
+    "poids": {
+      "cave/cognac-domaine-elie-raby-400.webp": 34052,
+      "cave/cognac-domaine-elie-raby-800.webp": 123612
+    },
+    "media": "c.media({ nom: 'cave/cognac-domaine-elie-raby', alt: \"\", cadrage: '50% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/chinon-domaine-angelliaume-vieilles": {
+    "nom": "cave/chinon-domaine-angelliaume-vieilles",
+    "source": "recu/chinon-domaine-angelliaume-vieilles.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "86fe8239fb8d65d9",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 30,
+      "y": 6.3,
+      "l": 31.1,
+      "h": 88.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 260,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/chinon-domaine-angelliaume-vieilles-400.webp",
+      "cave/chinon-domaine-angelliaume-vieilles-800.webp"
+    ],
+    "poids": {
+      "cave/chinon-domaine-angelliaume-vieilles-400.webp": 32114,
+      "cave/chinon-domaine-angelliaume-vieilles-800.webp": 98634
+    },
+    "media": "c.media({ nom: 'cave/chinon-domaine-angelliaume-vieilles', alt: \"\", cadrage: '50% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/coteaux-lyonnais-domaine-monts": {
+    "nom": "cave/coteaux-lyonnais-domaine-monts",
+    "source": "recu/coteaux-lyonnais-domaine-monts.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2b069d4ac818a696",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 37.8,
+      "y": 10.8,
+      "l": 36.3,
+      "h": 89.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.68,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 80,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/coteaux-lyonnais-domaine-monts-400.webp",
+      "cave/coteaux-lyonnais-domaine-monts-800.webp"
+    ],
+    "poids": {
+      "cave/coteaux-lyonnais-domaine-monts-400.webp": 15656,
+      "cave/coteaux-lyonnais-domaine-monts-800.webp": 42236
+    },
+    "media": "c.media({ nom: 'cave/coteaux-lyonnais-domaine-monts', alt: \"\", cadrage: '50% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/coteaux-layon-domaine-terrebrune": {
+    "nom": "cave/coteaux-layon-domaine-terrebrune",
+    "source": "recu/coteaux-layon-domaine-terrebrune.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c128083c5e020431",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 56%",
+    "sujet": {
+      "x": 43.4,
+      "y": 10.3,
+      "l": 28.6,
+      "h": 84.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 80,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/coteaux-layon-domaine-terrebrune-400.webp",
+      "cave/coteaux-layon-domaine-terrebrune-800.webp"
+    ],
+    "poids": {
+      "cave/coteaux-layon-domaine-terrebrune-400.webp": 29682,
+      "cave/coteaux-layon-domaine-terrebrune-800.webp": 105716
+    },
+    "media": "c.media({ nom: 'cave/coteaux-layon-domaine-terrebrune', alt: \"\", cadrage: '50% 56%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/cotes-bourg-chateau-nodoz": {
+    "nom": "cave/cotes-bourg-chateau-nodoz",
+    "source": "recu/cotes-bourg-chateau-nodoz.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "74315f92ae44bed2",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 27,
+      "y": 33.9,
+      "l": 46.3,
+      "h": 60.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 20,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/cotes-bourg-chateau-nodoz-400.webp",
+      "cave/cotes-bourg-chateau-nodoz-800.webp"
+    ],
+    "poids": {
+      "cave/cotes-bourg-chateau-nodoz-400.webp": 44720,
+      "cave/cotes-bourg-chateau-nodoz-800.webp": 160302
+    },
+    "media": "c.media({ nom: 'cave/cotes-bourg-chateau-nodoz', alt: \"\", cadrage: '50% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/cotes-provence-chateau-launes": {
+    "nom": "cave/cotes-provence-chateau-launes",
+    "source": "recu/cotes-provence-chateau-launes.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ac14673b8c17b9f4",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 62%",
+    "sujet": {
+      "x": 34.8,
+      "y": 38.4,
+      "l": 20.1,
+      "h": 56.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 280,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/cotes-provence-chateau-launes-400.webp",
+      "cave/cotes-provence-chateau-launes-800.webp"
+    ],
+    "poids": {
+      "cave/cotes-provence-chateau-launes-400.webp": 57854,
+      "cave/cotes-provence-chateau-launes-800.webp": 187874
+    },
+    "media": "c.media({ nom: 'cave/cotes-provence-chateau-launes', alt: \"\", cadrage: '50% 62%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/cotes-rhone-collectif-rhonea": {
+    "nom": "cave/cotes-rhone-collectif-rhonea",
+    "source": "recu/cotes-rhone-collectif-rhonea.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "636844e94264d908",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 62%",
+    "sujet": {
+      "x": 35.8,
+      "y": 31.5,
+      "l": 23.7,
+      "h": 64.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 260,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/cotes-rhone-collectif-rhonea-400.webp",
+      "cave/cotes-rhone-collectif-rhonea-800.webp"
+    ],
+    "poids": {
+      "cave/cotes-rhone-collectif-rhonea-400.webp": 63284,
+      "cave/cotes-rhone-collectif-rhonea-800.webp": 200638
+    },
+    "media": "c.media({ nom: 'cave/cotes-rhone-collectif-rhonea', alt: \"\", cadrage: '50% 62%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/coteaux-varois-provence-chateau": {
+    "nom": "cave/coteaux-varois-provence-chateau",
+    "source": "recu/coteaux-varois-provence-chateau.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f33a3cd5f1be87ea",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 65%",
+    "sujet": {
+      "x": 36.4,
+      "y": 45.2,
+      "l": 19.1,
+      "h": 52.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 280,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/coteaux-varois-provence-chateau-400.webp",
+      "cave/coteaux-varois-provence-chateau-800.webp"
+    ],
+    "poids": {
+      "cave/coteaux-varois-provence-chateau-400.webp": 65304,
+      "cave/coteaux-varois-provence-chateau-800.webp": 215882
+    },
+    "media": "c.media({ nom: 'cave/coteaux-varois-provence-chateau', alt: \"\", cadrage: '50% 65%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/cotes-rhone-domaine-aubert": {
+    "nom": "cave/cotes-rhone-domaine-aubert",
+    "source": "recu/cotes-rhone-domaine-aubert.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a81baba5ec1a2ec1",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 32.9,
+      "y": 10,
+      "l": 31.5,
+      "h": 84.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 240,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/cotes-rhone-domaine-aubert-400.webp",
+      "cave/cotes-rhone-domaine-aubert-800.webp"
+    ],
+    "poids": {
+      "cave/cotes-rhone-domaine-aubert-400.webp": 39746,
+      "cave/cotes-rhone-domaine-aubert-800.webp": 125100
+    },
+    "media": "c.media({ nom: 'cave/cotes-rhone-domaine-aubert', alt: \"\", cadrage: '50% 58%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/cotes-gascogne-vignerons-plaimont": {
+    "nom": "cave/cotes-gascogne-vignerons-plaimont",
+    "source": "recu/cotes-gascogne-vignerons-plaimont.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a722aeb63a105a5b",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 27.8,
+      "y": 32.1,
+      "l": 45.1,
+      "h": 65.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/cotes-gascogne-vignerons-plaimont-400.webp",
+      "cave/cotes-gascogne-vignerons-plaimont-800.webp"
+    ],
+    "poids": {
+      "cave/cotes-gascogne-vignerons-plaimont-400.webp": 44982,
+      "cave/cotes-gascogne-vignerons-plaimont-800.webp": 165404
+    },
+    "media": "c.media({ nom: 'cave/cotes-gascogne-vignerons-plaimont', alt: \"\", cadrage: '50% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/pays-oc-domaine-j": {
+    "nom": "cave/pays-oc-domaine-j",
+    "source": "recu/pays-oc-domaine-j.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "510be2f663b90575",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 65%",
+    "sujet": {
+      "x": 35.1,
+      "y": 17.5,
+      "l": 29.9,
+      "h": 78.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.81,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.74,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.67,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 180,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/pays-oc-domaine-j-400.webp",
+      "cave/pays-oc-domaine-j-800.webp"
+    ],
+    "poids": {
+      "cave/pays-oc-domaine-j-400.webp": 15214,
+      "cave/pays-oc-domaine-j-800.webp": 48358
+    },
+    "media": "c.media({ nom: 'cave/pays-oc-domaine-j', alt: \"\", cadrage: '50% 65%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/vin-france-domaine-antonin": {
+    "nom": "cave/vin-france-domaine-antonin",
+    "source": "recu/vin-france-domaine-antonin.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "180d492cdda9ab54",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 57%",
+    "sujet": {
+      "x": 36.9,
+      "y": 11.9,
+      "l": 27.5,
+      "h": 79.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 240,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/vin-france-domaine-antonin-400.webp",
+      "cave/vin-france-domaine-antonin-800.webp"
+    ],
+    "poids": {
+      "cave/vin-france-domaine-antonin-400.webp": 45588,
+      "cave/vin-france-domaine-antonin-800.webp": 133540
+    },
+    "media": "c.media({ nom: 'cave/vin-france-domaine-antonin', alt: \"\", cadrage: '50% 57%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/pays-oc-domaine-jamelles": {
+    "nom": "cave/pays-oc-domaine-jamelles",
+    "source": "recu/pays-oc-domaine-jamelles.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "deb8f7316fe16291",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 56%",
+    "sujet": {
+      "x": 41.6,
+      "y": 17.5,
+      "l": 19.4,
+      "h": 74.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 280,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/pays-oc-domaine-jamelles-400.webp",
+      "cave/pays-oc-domaine-jamelles-800.webp"
+    ],
+    "poids": {
+      "cave/pays-oc-domaine-jamelles-400.webp": 52670,
+      "cave/pays-oc-domaine-jamelles-800.webp": 161922
+    },
+    "media": "c.media({ nom: 'cave/pays-oc-domaine-jamelles', alt: \"\", cadrage: '50% 56%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/saint-chinian-chateau-fontanche": {
+    "nom": "cave/saint-chinian-chateau-fontanche",
+    "source": "recu/saint-chinian-chateau-fontanche.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1d7e5cdfd98721ce",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 36.9,
+      "y": 15.6,
+      "l": 24.5,
+      "h": 69.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 180,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/saint-chinian-chateau-fontanche-400.webp",
+      "cave/saint-chinian-chateau-fontanche-800.webp"
+    ],
+    "poids": {
+      "cave/saint-chinian-chateau-fontanche-400.webp": 45312,
+      "cave/saint-chinian-chateau-fontanche-800.webp": 137930
+    },
+    "media": "c.media({ nom: 'cave/saint-chinian-chateau-fontanche', alt: \"\", cadrage: '50% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/saumur-champigny-domaine-7": {
+    "nom": "cave/saumur-champigny-domaine-7",
+    "source": "recu/saumur-champigny-domaine-7.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0e5369668281e46a",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 57%",
+    "sujet": {
+      "x": 34.6,
+      "y": 15.1,
+      "l": 27.4,
+      "h": 74
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 140,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/saumur-champigny-domaine-7-400.webp",
+      "cave/saumur-champigny-domaine-7-800.webp"
+    ],
+    "poids": {
+      "cave/saumur-champigny-domaine-7-400.webp": 62582,
+      "cave/saumur-champigny-domaine-7-800.webp": 205934
+    },
+    "media": "c.media({ nom: 'cave/saumur-champigny-domaine-7', alt: \"\", cadrage: '50% 57%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/saint-nicolas-bourgueil-domaine": {
+    "nom": "cave/saint-nicolas-bourgueil-domaine",
+    "source": "recu/saint-nicolas-bourgueil-domaine.jpg",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3983b6f161223301",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 63%",
+    "sujet": {
+      "x": 37.4,
+      "y": 27.5,
+      "l": 25,
+      "h": 69.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 198,
+      "top": 0,
+      "width": 1440,
+      "height": 1800,
+      "source": [
+        1800,
+        1800
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/saint-nicolas-bourgueil-domaine-400.webp",
+      "cave/saint-nicolas-bourgueil-domaine-800.webp"
+    ],
+    "poids": {
+      "cave/saint-nicolas-bourgueil-domaine-400.webp": 59190,
+      "cave/saint-nicolas-bourgueil-domaine-800.webp": 168716
+    },
+    "media": "c.media({ nom: 'cave/saint-nicolas-bourgueil-domaine', alt: \"\", cadrage: '50% 63%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/languedoc-domaine-calmel-joseph": {
+    "nom": "cave/languedoc-domaine-calmel-joseph",
+    "source": "recu/languedoc-domaine-calmel-joseph.jpg",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "624a519bc6817997",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 31.4,
+      "y": 7.6,
+      "l": 35.5,
+      "h": 86.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 234,
+      "top": 0,
+      "width": 1440,
+      "height": 1800,
+      "source": [
+        1800,
+        1800
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/languedoc-domaine-calmel-joseph-400.webp",
+      "cave/languedoc-domaine-calmel-joseph-800.webp"
+    ],
+    "poids": {
+      "cave/languedoc-domaine-calmel-joseph-400.webp": 44520,
+      "cave/languedoc-domaine-calmel-joseph-800.webp": 132116
+    },
+    "media": "c.media({ nom: 'cave/languedoc-domaine-calmel-joseph', alt: \"\", cadrage: '50% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/champagne-maison-epc-blanc": {
+    "nom": "cave/champagne-maison-epc-blanc",
+    "source": "recu/champagne-maison-epc-blanc.jpg",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8409508819a3f4af",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 34.1,
+      "y": 4.3,
+      "l": 30.9,
+      "h": 90.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 180,
+      "top": 0,
+      "width": 1440,
+      "height": 1800,
+      "source": [
+        1800,
+        1800
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cave/champagne-maison-epc-blanc-400.webp",
+      "cave/champagne-maison-epc-blanc-800.webp"
+    ],
+    "poids": {
+      "cave/champagne-maison-epc-blanc-400.webp": 27856,
+      "cave/champagne-maison-epc-blanc-800.webp": 91596
+    },
+    "media": "c.media({ nom: 'cave/champagne-maison-epc-blanc', alt: \"\", cadrage: '50% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/brasserie-melusine-coffret-6": {
+    "nom": "cave/brasserie-melusine-coffret-6",
+    "source": "recu/brasserie-melusine-coffret-6.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "655cb67a3de5cf21",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      623
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 19.5,
+      "l": 87.6,
+      "h": 65.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 69,
+      "top": 0,
+      "width": 498,
+      "height": 623,
+      "source": [
+        623,
+        623
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "623 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 498 px après recadrage)"
+    ],
+    "fichiers": [
+      "cave/brasserie-melusine-coffret-6-400.webp",
+      "cave/brasserie-melusine-coffret-6-623.webp"
+    ],
+    "poids": {
+      "cave/brasserie-melusine-coffret-6-400.webp": 35352,
+      "cave/brasserie-melusine-coffret-6-623.webp": 67018
+    },
+    "media": "c.media({ nom: 'cave/brasserie-melusine-coffret-6', alt: \"\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/cotes-rhone-domaine-magerans": {
+    "nom": "cave/cotes-rhone-domaine-magerans",
+    "source": "recu/cotes-rhone-domaine-magerans.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "54d833f8f56a4f42",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      623
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 44,
+      "y": 22.6,
+      "l": 23.9,
+      "h": 72.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 44,
+      "top": 0,
+      "width": 498,
+      "height": 623,
+      "source": [
+        623,
+        623
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "623 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 498 px après recadrage)"
+    ],
+    "fichiers": [
+      "cave/cotes-rhone-domaine-magerans-400.webp",
+      "cave/cotes-rhone-domaine-magerans-623.webp"
+    ],
+    "poids": {
+      "cave/cotes-rhone-domaine-magerans-400.webp": 32814,
+      "cave/cotes-rhone-domaine-magerans-623.webp": 58914
+    },
+    "media": "c.media({ nom: 'cave/cotes-rhone-domaine-magerans', alt: \"\", cadrage: '50% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "cave/minervois-domaine-borie-blanche": {
+    "nom": "cave/minervois-domaine-borie-blanche",
+    "source": "recu/minervois-domaine-borie-blanche.png",
+    "role": "produit",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b647e3df858954ba",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      623
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 41.2,
+      "y": 21.5,
+      "l": 25.6,
+      "h": 73.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.79,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 44,
+      "top": 0,
+      "width": 498,
+      "height": 623,
+      "source": [
+        623,
+        623
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "623 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,25 fois (source de 498 px après recadrage)"
+    ],
+    "fichiers": [
+      "cave/minervois-domaine-borie-blanche-400.webp",
+      "cave/minervois-domaine-borie-blanche-623.webp"
+    ],
+    "poids": {
+      "cave/minervois-domaine-borie-blanche-400.webp": 27436,
+      "cave/minervois-domaine-borie-blanche-623.webp": 47892
+    },
+    "media": "c.media({ nom: 'cave/minervois-domaine-borie-blanche', alt: \"\", cadrage: '50% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "La plage et l'océan vus depuis le remblai, deux verres sur une petite table",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d2ac15b4bfcb842e",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "51% 82%"
+    },
+    "cadrage": "81% 40%",
+    "sujet": {
+      "x": 56.3,
+      "y": 19.2,
+      "l": 43.7,
+      "h": 80.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.72,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 128,
+      "width": 1728,
+      "height": 972,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-1280.webp",
+      "grok/accueil-ouverture-1920.webp",
+      "grok/accueil-ouverture-mobile-640.webp",
+      "grok/accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-640.webp": 20946,
+      "grok/accueil-ouverture-1280.webp": 66614,
+      "grok/accueil-ouverture-1920.webp": 112780,
+      "grok/accueil-ouverture-mobile-640.webp": 64362,
+      "grok/accueil-ouverture-mobile-1080.webp": 126146
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"La plage et l'océan vus depuis le remblai, deux verres sur une petite table\", cadrage: '81% 40%', cadrageMobile: '51% 82%', sizes: '100vw', priorite: true })"
+  },
+  "grok/moment-sable": {
+    "nom": "grok/moment-sable",
+    "source": "recu/grok/moment-sable.jpg",
+    "role": "section-fond",
+    "alt": "Sable clair et bord d'écume vus d'en haut",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 3,
+    "empreinte": "9495de55c2292db6",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "46% 13%"
+    },
+    "cadrage": "50% 66%",
+    "sujet": {
+      "x": 37.5,
+      "y": 54.3,
+      "l": 25,
+      "h": 21.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.8,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 153,
+      "width": 1728,
+      "height": 972,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/moment-sable-640.webp",
+      "grok/moment-sable-1280.webp",
+      "grok/moment-sable-1920.webp",
+      "grok/moment-sable-mobile-640.webp",
+      "grok/moment-sable-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/moment-sable-640.webp": 24194,
+      "grok/moment-sable-1280.webp": 148010,
+      "grok/moment-sable-1920.webp": 262888,
+      "grok/moment-sable-mobile-640.webp": 165074,
+      "grok/moment-sable-mobile-1080.webp": 274752
+    },
+    "media": "c.media({ nom: 'grok/moment-sable', alt: \"Sable clair et bord d'écume vus d'en haut\", cadrage: '50% 66%', cadrageMobile: '46% 13%', sizes: '100vw' })"
+  },
+  "grok/accueil-appel": {
+    "nom": "grok/accueil-appel",
+    "source": "recu/grok/accueil-appel.jpg",
+    "role": "section-fond",
+    "alt": "Coucher de soleil sur l'océan depuis la plage",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1a47d2ac8cbfa765",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "37% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 5.3,
+      "l": 100,
+      "h": 94.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 972,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-appel-640.webp",
+      "grok/accueil-appel-1280.webp",
+      "grok/accueil-appel-1920.webp",
+      "grok/accueil-appel-mobile-640.webp",
+      "grok/accueil-appel-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-appel-640.webp": 15976,
+      "grok/accueil-appel-1280.webp": 56428,
+      "grok/accueil-appel-1920.webp": 99620,
+      "grok/accueil-appel-mobile-640.webp": 62528,
+      "grok/accueil-appel-mobile-1080.webp": 127394
+    },
+    "media": "c.media({ nom: 'grok/accueil-appel', alt: \"Coucher de soleil sur l'océan depuis la plage\", cadrage: '37% 57%', cadrageMobile: '50% 58%', sizes: '100vw' })"
+  },
+  "grok/extras-ouverture": {
+    "nom": "grok/extras-ouverture",
+    "source": "recu/grok/extras-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Plaid sur le sable avec un sac isotherme, deux verres et un tire-bouchon, l'océan derrière",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "cc5d64f2dc30dcbc",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "58% 71%"
+    },
+    "cadrage": "72% 53%",
+    "sujet": {
+      "x": 62.5,
+      "y": 30,
+      "l": 31.3,
+      "h": 43.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 180,
+      "width": 1728,
+      "height": 972,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/extras-ouverture-640.webp",
+      "grok/extras-ouverture-1280.webp",
+      "grok/extras-ouverture-1920.webp",
+      "grok/extras-ouverture-mobile-640.webp",
+      "grok/extras-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/extras-ouverture-640.webp": 48564,
+      "grok/extras-ouverture-1280.webp": 145458,
+      "grok/extras-ouverture-1920.webp": 235170,
+      "grok/extras-ouverture-mobile-640.webp": 94310,
+      "grok/extras-ouverture-mobile-1080.webp": 182420
+    },
+    "media": "c.media({ nom: 'grok/extras-ouverture', alt: \"Plaid sur le sable avec un sac isotherme, deux verres et un tire-bouchon, l'océan derrière\", cadrage: '72% 53%', cadrageMobile: '58% 71%', sizes: '100vw', priorite: true })"
+  },
+  "grok/extras-privatisation": {
+    "nom": "grok/extras-privatisation",
+    "source": "recu/grok/extras-privatisation.jpg",
+    "role": "carte-service",
+    "alt": "Longue table de bois prête pour une soirée entre amis",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "af0756f98a4c7ab7",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "58% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 192,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/extras-privatisation-640.webp",
+      "grok/extras-privatisation-1168.webp"
+    ],
+    "poids": {
+      "grok/extras-privatisation-640.webp": 35394,
+      "grok/extras-privatisation-1168.webp": 83826
+    },
+    "media": "c.media({ nom: 'grok/extras-privatisation', alt: \"Longue table de bois prête pour une soirée entre amis\", cadrage: '58% 47%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "grok/extras-entreprises": {
+    "nom": "grok/extras-entreprises",
+    "source": "recu/grok/extras-entreprises.jpg",
+    "role": "carte-service",
+    "alt": "Coffrets emballés de papier kraft et de ficelle sur un comptoir en bois",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1e76fda8ed887aa1",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 63%",
+    "sujet": {
+      "x": 9.9,
+      "y": 27.3,
+      "l": 90.1,
+      "h": 59.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 10,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/extras-entreprises-640.webp",
+      "grok/extras-entreprises-1168.webp"
+    ],
+    "poids": {
+      "grok/extras-entreprises-640.webp": 27394,
+      "grok/extras-entreprises-1168.webp": 70966
+    },
+    "media": "c.media({ nom: 'grok/extras-entreprises', alt: \"Coffrets emballés de papier kraft et de ficelle sur un comptoir en bois\", cadrage: '50% 63%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "grok/cave-bandeau": {
+    "nom": "grok/cave-bandeau",
+    "source": "recu/grok/cave-bandeau.jpg",
+    "role": "section-fond",
+    "alt": "Casiers en bois clair remplis de bouteilles, lumière du jour",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5a8fef7fc14f53ad",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "38% 52%"
+    },
+    "cadrage": "65% 50%",
+    "sujet": {
+      "x": 50,
+      "y": 0,
+      "l": 31.3,
+      "h": 98.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.85,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 159,
+      "width": 1728,
+      "height": 741,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/cave-bandeau-640.webp",
+      "grok/cave-bandeau-1280.webp",
+      "grok/cave-bandeau-1920.webp",
+      "grok/cave-bandeau-mobile-640.webp",
+      "grok/cave-bandeau-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/cave-bandeau-640.webp": 16248,
+      "grok/cave-bandeau-1280.webp": 45402,
+      "grok/cave-bandeau-1920.webp": 78806,
+      "grok/cave-bandeau-mobile-640.webp": 44546,
+      "grok/cave-bandeau-mobile-1080.webp": 107994
+    },
+    "media": "c.media({ nom: 'grok/cave-bandeau', alt: \"Casiers en bois clair remplis de bouteilles, lumière du jour\", cadrage: '65% 50%', cadrageMobile: '38% 52%', sizes: '100vw' })"
+  },
+  "grok/contact-remblai": {
+    "nom": "grok/contact-remblai",
+    "source": "recu/grok/contact-remblai.jpg",
+    "role": "section-fond",
+    "alt": "La promenade du bord de mer à l'heure dorée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1140169fc069197e",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 65%"
+    },
+    "cadrage": "79% 50%",
+    "sujet": {
+      "x": 9.4,
+      "y": 13.8,
+      "l": 90.6,
+      "h": 86.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 127,
+      "width": 1728,
+      "height": 972,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-remblai-640.webp",
+      "grok/contact-remblai-1280.webp",
+      "grok/contact-remblai-1920.webp",
+      "grok/contact-remblai-mobile-640.webp",
+      "grok/contact-remblai-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/contact-remblai-640.webp": 24756,
+      "grok/contact-remblai-1280.webp": 74134,
+      "grok/contact-remblai-1920.webp": 122912,
+      "grok/contact-remblai-mobile-640.webp": 59082,
+      "grok/contact-remblai-mobile-1080.webp": 118178
+    },
+    "media": "c.media({ nom: 'grok/contact-remblai', alt: \"La promenade du bord de mer à l'heure dorée\", cadrage: '79% 50%', cadrageMobile: '50% 65%', sizes: '100vw' })"
+  },
+  "grok/bar-matin": {
+    "nom": "grok/bar-matin",
+    "source": "recu/grok/bar-matin.jpg",
+    "role": "section-fond",
+    "alt": "Caisses de glace pilée sur un quai au petit matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 3,
+    "empreinte": "3a4c16a5362d36b6",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 74%"
+    },
+    "cadrage": "68% 69%",
+    "sujet": {
+      "x": 6.3,
+      "y": 30,
+      "l": 93.7,
+      "h": 64.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.9,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 180,
+      "width": 1728,
+      "height": 972,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/bar-matin-640.webp",
+      "grok/bar-matin-1280.webp",
+      "grok/bar-matin-1920.webp",
+      "grok/bar-matin-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/bar-matin-640.webp": 35670,
+      "grok/bar-matin-1280.webp": 106828,
+      "grok/bar-matin-1920.webp": 171588,
+      "grok/bar-matin-mobile-640.webp": 61486
+    },
+    "media": "c.media({ nom: 'grok/bar-matin', alt: \"Caisses de glace pilée sur un quai au petit matin\", cadrage: '68% 69%', cadrageMobile: '50% 74%', sizes: '100vw' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Un verre à vin vide à moitié enfoui dans le sable, au bord de l'eau",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "96743c4b2c4c866a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "56% 72%"
+    },
+    "cadrage": "59% 62%",
+    "sujet": {
+      "x": 3.1,
+      "y": 24.6,
+      "l": 90.6,
+      "h": 64.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.86,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 180,
+      "width": 1728,
+      "height": 972,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp",
+      "grok/page-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 31018,
+      "grok/page-404-1280.webp": 103010,
+      "grok/page-404-1920.webp": 166114,
+      "grok/page-404-mobile-640.webp": 59954,
+      "grok/page-404-mobile-1080.webp": 114734
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Un verre à vin vide à moitié enfoui dans le sable, au bord de l'eau\", cadrage: '59% 62%', cadrageMobile: '56% 72%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}
