@@ -2,9 +2,9 @@
    les boucles, les mesures et la bibliothèque d'effets. Chaque effet propre porte data-effet="nom-du-plan".
    Plan : kit-de-plage (le moment), houle, etiquettes, maree, tchin, livraison, point-cave, soleil,
    et sur les pages intérieures : jauge-soupe, envol-panier, kit-coche, carte-cadeau, calendrier-jours. */
-import { demarrer, versObjet, etat } from './socle/index.js?v=1';
-import { initPages } from './pages.js?v=1';
-import { statutDuJour } from './statut.js?v=1';
+import { demarrer, versObjet, etat } from './socle/index.js?v=2';
+import { initPages } from './pages.js?v=2';
+import { statutDuJour } from './statut.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -39,6 +39,9 @@ function kitDePlage() {
   /* Choix de la bouteille : vrai bouton, le kit garde son avancement. */
   $$('.kit-bouton', kit).forEach((b) => b.addEventListener('click', () => {
     kit.dataset.choix = b.dataset.bouteille;
+    const nom = $('[data-kit-nom]', kit), prix = $('[data-kit-prix]', kit);
+    if (nom) nom.textContent = b.querySelector('.kit-bouton-nom').firstChild.textContent.trim();
+    if (prix) prix.textContent = b.querySelector('.kit-bouton-prix').textContent;
     $$('.kit-bouton', kit).forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     if (lien) lien.href = lien.href.replace(/bouteille=[^&#]*/, `bouteille=${b.dataset.bouteille}`);
     gsap.fromTo(kit, { '--bt': 0.3 }, { '--bt': 1, duration: 0.6, ease: 'back.out(2)' });
@@ -53,6 +56,7 @@ function kitDePlage() {
       plaid: sortieDouce(segment(q, 0.58, 0.76)),
       photo: sortieDouce(segment(q, 0.82, 0.94)),
     };
+    v.eclats = segment(q, 0.76, 0.84);
     poser(v);
     const seuils = [v.sac, v.verres, v.tire, v.plaid];
     elements.forEach((li, i) => li.classList.toggle('coche-ok', seuils[i] > 0.92));
@@ -110,10 +114,19 @@ function tchin() {
 function livraison() {
   const svg = $('[data-effet="livraison"]');
   if (!svg || !gsap || !ST()) return;
-  const t = $('.livraison-trait', svg), points = $$('circle', svg);
-  gsap.set(t, { strokeDashoffset: 160 });
-  gsap.set(points[1], { scale: 0, transformOrigin: '50% 50%' });
-  ST().create({ trigger: svg.closest('section'), start: 'top 60%', onEnter: () => gsap.timeline().to(t, { strokeDashoffset: 0, duration: 1.6, ease: 'power2.inOut' }).to(points[1], { scale: 1, duration: 0.5, ease: 'back.out(3)' }) });
+  const t = $('.livraison-trait', svg), arrivee = $('.livraison-arrivee', svg), camion = $('.livraison-camion', svg);
+  const pts = [];
+  const calculer = () => { const L = t.getTotalLength(); for (let i = 0; i <= 40; i++) { const p = t.getPointAtLength((L * i) / 40); pts.push([p.x, p.y]); } };
+  const o = { k: 0 };
+  const placer = () => { if (!pts.length) calculer(); const p = pts[Math.round(o.k * 40)]; camion.setAttribute('transform', `translate(${p[0]} ${p[1] - 6})`); };
+  camion.setAttribute('transform', 'translate(84 144)');
+  gsap.set(arrivee, { scale: 0.3, transformOrigin: '50% 50%' });
+  ST().create({ trigger: svg.closest('section'), start: 'top 60%', onEnter: () => gsap.timeline()
+    .to(o, { k: 1, duration: 2.2, ease: 'power1.inOut', onUpdate: placer })
+    .to(arrivee, { scale: 1, duration: 0.5, ease: 'back.out(3)' }, '-=.3') });
+  /* Le chèque cadeau se redresse en arrivant. */
+  const cheque = $('[data-effet="cheque"]');
+  if (cheque) { gsap.set(cheque, { '--penche': -14 }); ST().create({ trigger: svg.closest('section'), start: 'top 60%', onEnter: () => gsap.to(cheque, { '--penche': -4, duration: 1.2, ease: 'elastic.out(1, .45)' }) }); }
 }
 function pointCave() {
   const fig = $('[data-effet="point-cave"]');

@@ -120,6 +120,65 @@
    },
    "effetsRetires": [],
    "notes": "Le reste de l'accueil a été écrit avec le moment (12 h 55 - 13 h 10, images comprises) : les étapes 3 et 4 se lisent ensemble. Validée par l'utilisateur le 4 décembre 2026 ; note wouhaou : « pas encore vu » (à demander après sa visite)."
+  },
+  {
+   "version": 2,
+   "skill": "v11.2.2",
+   "perimetre": [
+    "accueil",
+    "bar-a-manger",
+    "cave",
+    "extras",
+    "contact",
+    "404"
+   ],
+   "demande": "Audit complet de l'expérience (ludique, beau, fluide, haut niveau), organisation, visuels, animations, design ; ajuster pour une version optimale.",
+   "etapes": [
+    {
+     "etape": "audit de l'expérience : captures, films, mesures",
+     "budget": 10,
+     "debut": "2026-12-04T15:24:30+01:00",
+     "fin": "2026-12-04T15:26:30+01:00"
+    },
+    {
+     "etape": "ajustements : moment, offrir, venir, cave, petits plus",
+     "budget": 30,
+     "debut": "2026-12-04T15:26:30+01:00",
+     "fin": "2026-12-04T15:32:27+01:00"
+    },
+    {
+     "etape": "audit standard, passe des formats, corrections",
+     "budget": 40,
+     "debut": "2026-12-04T15:32:27+01:00",
+     "fin": "2026-12-04T16:00:15+01:00"
+    },
+    {
+     "etape": "livraison",
+     "budget": 5,
+     "debut": "2026-12-04T16:00:15+01:00",
+     "fin": "2026-12-04T16:00:15+01:00"
+    }
+   ],
+   "attentes": [],
+   "allersRetours": 0,
+   "modules": [],
+   "moment": {
+    "famille": "le geste",
+    "phrase": "inchangée (décor redessiné, étiquette de la bouteille choisie)",
+    "forme": "scène collante sur 3,6 écrans",
+    "minutes": 0
+   },
+   "wouhaou": null,
+   "audit": {
+    "niveau": "standard + passe des formats",
+    "echecsPremierPassage": 0,
+    "passes": 2,
+    "minutesDePasses": 32,
+    "relances": 0,
+    "corrections": []
+   },
+   "effetsRetires": [],
+   "notes": ""
   }
  ]
 }

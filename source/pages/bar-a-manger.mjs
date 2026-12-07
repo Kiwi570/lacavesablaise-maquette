@@ -13,6 +13,7 @@ export default (c) => {
     <p class="pi-ouv-intro masque-ecran-bas" data-anime>${c.t('bar.ouv.texte')}</p>
     <p class="pi-actions" data-anime>${c.lien('contact', { ancre: 'reserver', classe: 'bouton', texte: c.t('bar.ouv.action'), attrs: 'data-action-principale data-survol="magnetique"' })} <a class="bouton bouton--clair" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></p>
     <p class="statut" data-info-cle data-anime data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>${c.t('commun.statutDefaut')}</span></p>
+    <ul class="bar-prod masque-ecran-bas" aria-label="${c.s('bar.prod.titre')}" data-anime="cascade">${['vc', 'ls', 'be', 'cg'].map((k) => html`<li>${c.t('bar.prod.' + k)}</li>`)}</ul>
   </div>
   <div class="arche" data-iris-centre>
     ${c.media({ nom: 'planche-terrasse', alt: c.s('bar.ouv.alt'), priorite: true, classe: 'arche-media', sizes: '(max-width: 760px) 70vw, 34vw', cadrage: '50% 60%', attrs: 'data-fx="parallaxe"' })}

@@ -6,33 +6,61 @@ import { html, brut } from '../../outils/gabarit.mjs';
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'grok/accueil-ouverture-1280.webp' };
 
 /* Dessins du kit (SVG décoratifs, aria-hidden) : décor en trois panneaux (cave, remblai, plage) et objets du kit. */
+/* Bouteille vue de côté, debout sur une étagère (x, base, hauteur, couleur, forme). */
+const bt = (x, y, h, c, f = 0) => {
+  const l = h * 0.27, col = h * 0.1, epaule = f === 1 ? h * 0.42 : h * 0.6;
+  return f === 1
+    ? `<path d="M${x - col / 2} ${y - h} h${col} v${h - epaule - h * 0.1} c0 ${h * 0.08} ${l / 2 - col / 2} ${h * 0.06} ${l / 2 - col / 2} ${h * 0.18} v${epaule - h * 0.08} h${-l} v${-(epaule - h * 0.08)} c0 -${h * 0.12} ${l / 2 - col / 2} -${h * 0.1} ${l / 2 - col / 2} -${h * 0.18}z" fill="${c}"/>`
+    : `<path d="M${x - col / 2} ${y - h} h${col} v${h * 0.3} q0 ${h * 0.06} ${l / 2 - col / 2} ${h * 0.1} v${h * 0.6} h${-l} v${-h * 0.6} q${l / 2 - col / 2} -${h * 0.04} ${l / 2 - col / 2} -${h * 0.1}z" fill="${c}"/>`;
+};
+const COUL = ['#0E3B4F', '#9E1B32', '#5F7B4E', '#2E6E86', '#C9A44C', '#6B1F3A', '#1F3B2C'];
+const etagere = (y, n, x0) => Array.from({ length: n }, (_, i) => bt(x0 + i * 44, y, 70 + ((i * 37) % 3) * 9, COUL[(i * 3 + y) % 7], (i + y) % 3 === 0 ? 1 : 0)).join('');
+
+/* Dessins du kit (SVG décoratifs, aria-hidden) : décor en trois panneaux qui se suivent sans coupure
+   (l'intérieur de la cave et sa porte, la façade à l'auvent rouge sur le remblai, l'escalier qui descend à la plage). */
 const decor = brut(`
 <svg class="kit-panneau kit-panneau--cave" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-  <rect width="1200" height="800" fill="#EEF1EE"/>
-  <rect x="0" y="610" width="1200" height="190" fill="#C9A37C"/><rect x="0" y="610" width="1200" height="10" fill="#B48C64"/>
-  <g fill="#B48C64">${Array.from({ length: 5 }, (_, r) => `<rect x="60" y="${120 + r * 92}" width="420" height="8"/>`).join('')}<rect x="60" y="120" width="8" height="490"/><rect x="472" y="120" width="8" height="490"/></g>
-  <g>${Array.from({ length: 4 }, (_, r) => Array.from({ length: 7 }, (_, c) => `<circle cx="${100 + c * 56}" cy="${172 + r * 92}" r="19" fill="${['#0E3B4F', '#9E1B32', '#5F7B4E', '#2E6E86'][(r + c) % 4]}"/><circle cx="${100 + c * 56}" cy="${172 + r * 92}" r="8" fill="#EEF1EE" opacity=".55"/>`).join('')).join('')}</g>
-  <rect x="760" y="170" width="300" height="200" rx="10" fill="#22343C"/><rect x="772" y="182" width="276" height="176" rx="6" fill="#2E4651"/>
-  <g stroke="#EEF1EE" stroke-width="5" stroke-linecap="round" opacity=".75"><path d="M800 220h150M800 262h200M800 304h120"/></g>
+  <rect width="1200" height="800" fill="#EFEDE6"/>
+  <rect y="0" width="1200" height="70" fill="#22343C"/>
+  <g stroke="#22343C" stroke-width="2">${[300, 640].map((x) => `<path d="M${x} 70 V150"/>`).join('')}</g>
+  ${[300, 640].map((x) => `<circle cx="${x}" cy="168" r="70" fill="#F7D89A" opacity=".22"/><path d="M${x - 22} 150 h44 l-8 20 h-28z" fill="#22343C"/><circle cx="${x}" cy="172" r="6" fill="#F7D89A"/>`).join('')}
+  <rect x="30" y="150" width="470" height="460" rx="6" fill="#B48C64"/><rect x="44" y="164" width="442" height="432" fill="#8E6B4B"/>
+  <g fill="#B48C64">${[290, 410, 530].map((y) => `<rect x="44" y="${y}" width="442" height="10"/>`).join('')}</g>
+  ${etagere(290, 10, 66)}${etagere(410, 10, 70)}${etagere(530, 10, 62)}
+  <rect x="560" y="430" width="420" height="180" fill="#C9A37C"/><rect x="545" y="415" width="450" height="22" rx="4" fill="#9E7A55"/>
+  <g stroke="#B48C64" stroke-width="3">${[620, 700, 780, 860, 940].map((x) => `<path d="M${x} 445 V600"/>`).join('')}</g>
+  <rect x="600" y="210" width="300" height="170" rx="10" fill="#B48C64"/><rect x="612" y="222" width="276" height="146" rx="6" fill="#26383F"/>
+  <g stroke="#EFEDE6" stroke-width="4" stroke-linecap="round" opacity=".8"><path d="M640 258 c20 -6 40 6 60 0 s40 -6 60 0"/><path d="M640 296 h170"/><path d="M640 330 h120"/><path d="M790 330 h40"/></g>
+  <rect x="1030" y="150" width="170" height="460" fill="#DCEBEF"/><rect x="1030" y="440" width="170" height="170" fill="#2E6E86"/><rect x="1030" y="520" width="170" height="90" fill="#E6D6B8"/>
+  <rect x="1020" y="140" width="14" height="470" fill="#22343C"/>
+  <rect y="610" width="1200" height="190" fill="#C9A37C"/><g stroke="#B48C64" stroke-width="3">${Array.from({ length: 9 }, (_, i) => `<path d="M0 ${640 + i * 20} H1200"/>`).join('')}</g>
 </svg>
 <svg class="kit-panneau kit-panneau--remblai" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-  <rect width="1200" height="800" fill="#DCEBEF"/><rect y="330" width="1200" height="140" fill="#2E6E86"/><rect y="330" width="1200" height="6" fill="#4F8BA0"/>
-  <rect y="470" width="1200" height="40" fill="#E6D6B8"/>
-  <rect y="505" width="1200" height="105" fill="#FFFFFF"/><g fill="#E3E8E6">${Array.from({ length: 13 }, (_, i) => `<rect x="${i * 100 + 30}" y="525" width="40" height="70" rx="6"/>`).join('')}</g>
+  <rect width="1200" height="800" fill="#DCEBEF"/>
+  <rect x="0" y="120" width="230" height="490" fill="#F4EFE6"/><rect x="40" y="300" width="150" height="310" fill="#2B3B42"/><rect x="52" y="312" width="126" height="298" fill="#3E5560"/>
+  <path d="M-10 230 H250 L230 290 H10 Z" fill="#9E1B32"/><path d="M10 290 q22 18 44 0 q22 18 44 0 q22 18 44 0 q22 18 44 0 q22 18 44 0 V290 Z" fill="#7F1528"/>
+  <rect x="230" y="120" width="14" height="490" fill="#E3DDD1"/>
+  <rect x="244" y="330" width="956" height="140" fill="#2E6E86"/><rect x="244" y="330" width="956" height="6" fill="#4F8BA0"/>
+  <rect x="244" y="470" width="956" height="40" fill="#E6D6B8"/>
+  <rect x="244" y="505" width="956" height="105" fill="#FFFFFF"/><g fill="#E3E8E6">${Array.from({ length: 10 }, (_, i) => `<rect x="${i * 96 + 270}" y="525" width="40" height="70" rx="6"/>`).join('')}</g>
+  ${[420, 820].map((x) => `<rect x="${x}" y="300" width="8" height="210" fill="#22343C"/><path d="M${x - 14} 300 h36 l-6 -22 h-24z" fill="#22343C"/><circle cx="${x + 4}" cy="300" r="9" fill="#F7D89A"/>`).join('')}
   <rect y="610" width="1200" height="190" fill="#E9E2D4"/><g stroke="#D6CDBB" stroke-width="3">${Array.from({ length: 12 }, (_, i) => `<path d="M${i * 110} 610 L${i * 110 - 60} 800"/>`).join('')}</g>
 </svg>
 <svg class="kit-panneau kit-panneau--plage" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-  <rect width="1200" height="800" fill="#DCEBEF"/><circle cx="930" cy="170" r="62" fill="#F7D89A"/>
+  <rect width="1200" height="800" fill="#DCEBEF"/><circle cx="930" cy="170" r="62" fill="#F7D89A"/><circle cx="930" cy="170" r="96" fill="#F7D89A" opacity=".25"/>
   <rect y="330" width="1200" height="170" fill="#2E6E86"/><rect y="330" width="1200" height="6" fill="#4F8BA0"/>
+  <g stroke="#F4F7F5" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M380 380 h70 M640 410 h90 M980 372 h60 M520 450 h50"/></g>
   <path class="kit-ecume" d="M0 488 C 150 470 300 505 450 486 S 750 470 900 490 S 1100 500 1200 484 V 520 H0Z" fill="#F4F7F5"/>
   <rect y="510" width="1200" height="290" fill="#E6D6B8"/>
-  <g fill="#D7C39E">${Array.from({ length: 26 }, (_, i) => `<ellipse cx="${(i * 173) % 1200}" cy="${560 + (i * 37) % 220}" rx="14" ry="3"/>`).join('')}</g>
+  <path d="M0 505 H150 V528 H176 V552 H202 V576 H228 V610 H0Z" fill="#FFFFFF"/><path d="M150 528 H176 M176 552 H202 M202 576 H228" stroke="#E3DDD1" stroke-width="3"/>
+  <g fill="#D7C39E">${Array.from({ length: 22 }, (_, i) => `<ellipse cx="${200 + ((i * 173) % 1000)}" cy="${560 + (i * 37) % 220}" rx="14" ry="3"/>`).join('')}</g>
+  <g transform="translate(1040 420)"><path d="M0 0 v160" stroke="#22343C" stroke-width="5"/><path d="M-80 10 q80 -70 160 0 q-20 -10 -40 0 q-20 -12 -40 0 q-20 -12 -40 0 q-20 -10 -40 0z" fill="#9E1B32"/></g>
 </svg>`);
 
 const objets = brut(`
 <svg class="kit-objets" viewBox="0 0 600 520" aria-hidden="true">
   <ellipse cx="300" cy="474" rx="200" ry="16" fill="#0E2A36" opacity=".12"/>
-  <g class="kit-plaid"><path d="M70 430 H530 L585 500 H15 Z" fill="#1E2A30"/><g stroke="#3B4C55" stroke-width="5"><path d="M95 440 H505"/><path d="M60 470 H545"/></g><path d="M15 500 H585 L580 508 H20Z" fill="#141D22"/></g>
+  <g class="kit-plaid"><path d="M70 430 H530 L585 500 H15 Z" fill="#1E2A30"/><g stroke-width="7"><path d="M90 438 H510" stroke="#9E1B32"/><path d="M62 470 H540" stroke="#F3F5F2" opacity=".85"/><path d="M50 486 H552" stroke="#9E1B32"/></g><path d="M15 500 H585 L580 508 H20Z" fill="#141D22"/><g stroke="#F3F5F2" stroke-width="2" opacity=".6"><path d="M20 508 v8 M60 508 v8 M100 508 v8 M500 508 v8 M540 508 v8 M580 508 v8"/></g></g>
   <g class="kit-verre kit-verre--g"><path d="M150 330 h56 c0 46 -12 66 -28 70 c-16 -4 -28 -24 -28 -70z" fill="#FFFFFF" fill-opacity=".55" stroke="#0E3B4F" stroke-width="3"/><path d="M178 400 v62 M156 464 h44" stroke="#0E3B4F" stroke-width="3" stroke-linecap="round"/></g>
   <g class="kit-verre kit-verre--d"><path d="M398 330 h56 c0 46 -12 66 -28 70 c-16 -4 -28 -24 -28 -70z" fill="#FFFFFF" fill-opacity=".55" stroke="#0E3B4F" stroke-width="3"/><path d="M426 400 v62 M404 464 h44" stroke="#0E3B4F" stroke-width="3" stroke-linecap="round"/></g>
   <g class="kit-tire"><path d="M402 492 l96 -18" stroke="#9E1B32" stroke-width="10" stroke-linecap="round"/><path d="M420 486 c6 -10 12 -14 22 -12" stroke="#7A8A90" stroke-width="4" fill="none"/><path d="M452 482 l-6 -20 m6 4 l-8 4 m8 4 l-8 4" stroke="#7A8A90" stroke-width="3" stroke-linecap="round" fill="none"/></g>
@@ -43,6 +71,7 @@ const objets = brut(`
     <rect x="258" y="300" width="84" height="96" rx="4" fill="#F7F2E6"/><path d="M272 330 h56 M272 350 h44 M272 372 h50" stroke="#0E3B4F" stroke-width="5" stroke-linecap="round"/>
     <path d="M262 200 c6 -8 14 -12 22 -14" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="5" stroke-linecap="round" fill="none"/>
   </g>
+  <g class="kit-eclats" fill="#F3D58A">${[[120, 250, 1], [480, 230, .8], [540, 380, .6], [70, 400, .7]].map(([x, y, k]) => `<path transform="translate(${x} ${y}) scale(${k})" d="M0 -18 L5 -5 L18 0 L5 5 L0 18 L-5 5 L-18 0 L-5 -5Z"/>`).join('')}</g>
   <g class="kit-sac">
     <path d="M222 236 c26 -10 130 -10 156 0 l10 222 c0 12 -10 20 -22 20 h-132 c-12 0 -22 -8 -22 -20z" fill="#DDEFF3" fill-opacity=".72" stroke="#5E8A9A" stroke-width="3"/>
     <g fill="#FFFFFF" fill-opacity=".75" stroke="#9CC3CF" stroke-width="2"><rect x="236" y="380" width="30" height="28" rx="6" transform="rotate(-12 251 394)"/><rect x="334" y="390" width="28" height="28" rx="6" transform="rotate(10 348 404)"/><rect x="246" y="424" width="30" height="28" rx="6" transform="rotate(8 261 438)"/><rect x="326" y="430" width="30" height="30" rx="6" transform="rotate(-6 341 445)"/></g>
@@ -58,7 +87,7 @@ export default (c) => {
   ${c.media({ nom: 'grok/accueil-ouverture', alt: c.s('accueil.ouv.alt'), cadrage: '60% 55%', cadrageMobile: '62% 60%', priorite: true, classe: 'ouv-media', sizes: '100vw' })}
   <svg class="ouv-houle" data-effet="houle" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C 120 10 240 50 360 30 S 600 10 720 30 S 960 50 1080 30 S 1320 10 1440 30 S 1680 50 1800 30 S 2040 10 2160 30 S 2400 50 2520 30 S 2760 10 2880 30"/></svg>
   <div class="ouv-texte">
-    <p class="ouv-sur" data-anime="gsap">${c.t('accueil.ouv.sur')}</p>
+    <p class="ouv-sur masque-ecran-bas" data-anime="gsap">${c.t('accueil.ouv.sur')}</p>
     <h1 class="ouv-titre"><span class="ouv-ligne-m"><span class="ouv-ligne" data-anime="gsap">${c.t('accueil.ouv.titre1')}</span></span> <span class="ouv-ligne-m"><span class="ouv-ligne" data-anime="gsap">${c.t('accueil.ouv.titre2')}</span></span> <span class="ouv-ligne-m"><span class="ouv-ligne" data-anime="gsap">${c.t('accueil.ouv.titre3')}</span></span></h1>
     <p class="ouv-intro masque-ecran-bas" data-anime="gsap">${c.t('accueil.ouv.texte')}</p>
     <div class="ouv-actions" data-anime="gsap">
@@ -84,7 +113,7 @@ export default (c) => {
   </div>
   <ul class="conteneur assiettes" data-anime="cascade">
     ${b.assiettes.map((a) => html`<li class="assiette">
-      ${c.media({ nom: a.image, alt: '', classe: 'assiette-media', sizes: '(max-width: 760px) 46vw, 23vw', ratio: '4 / 5' })}
+      ${c.media({ nom: a.image, alt: '', classe: 'assiette-media', sizes: '(max-width: 760px) 46vw, 23vw', ratio: '4 / 5', attrs: 'data-survol="incline" data-survol-force="5"' })}
       <h3>${a.nom}</h3>
       <p class="etiquette" data-effet="etiquettes"><span>${a.producteur}</span></p>
     </li>`)}
@@ -93,9 +122,9 @@ export default (c) => {
 </section>
 
 <section class="kit" id="kit" data-moment data-scene data-entete-cache data-choix="${k.bouteilles[0].id}" aria-labelledby="kit-titre">
-  <div class="kit-cadre" data-collant>
+  <div class="kit-cadre" data-collant data-plein-ecran>
     <div class="kit-decor" aria-hidden="true"><div class="kit-piste" data-effet="kit-de-plage">${decor}</div></div>
-    <div class="kit-scene" aria-hidden="true">${objets}</div>
+    <div class="kit-scene" aria-hidden="true">${objets}<p class="kit-etiquette"><span data-kit-nom>${k.bouteilles[0].court}</span><strong data-kit-prix>${k.bouteilles[0].prix}</strong></p></div>
     <figure class="kit-photo">
       ${c.media({ nom: 'kit-plage', alt: c.s('accueil.kit.fin'), classe: 'kit-photo-media', sizes: '(max-width: 760px) 40vw, 22vw', ratio: '4 / 5' })}
       <figcaption>${c.t('accueil.kit.photo')}</figcaption>
@@ -123,7 +152,7 @@ export default (c) => {
   <div class="mer-rangee" data-galerie role="region" aria-label="${c.s('accueil.cave.region')}" tabindex="0">
     <ul class="mer-piste" data-effet="maree">
       ${b.mer.map((m) => html`<li class="mer-carte">
-        ${c.media({ nom: m.image, alt: m.nom + ', ' + m.domaine, classe: 'mer-media', sizes: '(max-width: 760px) 62vw, 22vw', ratio: '4 / 5' })}
+        ${c.media({ nom: m.image, alt: m.nom + ', ' + m.domaine, classe: 'mer-media', sizes: '(max-width: 760px) 62vw, 22vw', ratio: '4 / 5', attrs: 'data-survol="incline" data-survol-force="6"' })}
         <p class="mer-nom">${m.nom}<small>${m.domaine}</small></p>
         <p class="mer-prix" data-prix>${m.prix}</p>
         ${m.vendee ? html`<p class="mer-vendee">${c.t('accueil.cave.vendee')}</p>` : ''}
@@ -155,19 +184,28 @@ export default (c) => {
     <h2 data-anime="lignes">${c.t('accueil.offrir.titre')}</h2>
     <ul class="offrir-cartes" data-anime="cascade">
       <li class="offrir-carte">
-        <svg class="offrir-picto offrir-picto--cadeau" viewBox="0 0 120 90" aria-hidden="true"><rect x="10" y="20" width="100" height="60" rx="8" fill="#9E1B32"/><path d="M10 40 H110" stroke="#F3F5F2" stroke-width="3"/><g class="ruban"><path d="M60 20 V80" stroke="#F3D58A" stroke-width="6"/><path d="M60 20 c-14 -16 -30 -10 -22 0 z M60 20 c14 -16 30 -10 22 0 z" fill="#F3D58A"/></g></svg>
+        <div class="offrir-visuel offrir-visuel--cheque" data-visuel aria-hidden="true">
+          <div class="mini-cheque" data-effet="cheque"><img src="/assets/images/logo-blanc-480.webp" alt="" width="240" height="81" loading="lazy"><span class="mini-cheque-titre">${c.t('extras.cc.carte')}</span><span class="mini-cheque-montant">${c.t('accueil.offrir.libre')}</span></div>
+        </div>
         <h3>${c.t('accueil.offrir.cadeau')}</h3><p>${c.t('accueil.offrir.cadeauTexte')}</p>
-        ${c.lien('extras', { ancre: 'carte-cadeau', classe: 'lien-fleche', texte: c.t('accueil.offrir.cadeau') })}
+        ${c.lien('extras', { ancre: 'carte-cadeau', classe: 'lien-fleche', texte: c.t('accueil.offrir.cadeauLien') })}
       </li>
       <li class="offrir-carte">
-        <svg class="offrir-picto" viewBox="0 0 240 90" aria-hidden="true" data-effet="livraison"><path class="livraison-cote" d="M4 86 C 20 60 18 40 30 20 S 40 6 46 2" stroke="#9CC3CF" stroke-width="3" fill="none"/><circle cx="40" cy="62" r="7" fill="#9E1B32"/><circle cx="214" cy="24" r="7" fill="#0E3B4F"/><path class="livraison-trait" d="M40 62 C 90 70 140 20 214 24" stroke="#0E3B4F" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round" fill="none"/></svg>
+        <div class="offrir-visuel offrir-visuel--carte" data-visuel aria-hidden="true">
+          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" data-effet="livraison"><rect width="320" height="200" fill="#EFE8DA"/><path d="M0 200 V40 C 30 70 40 110 70 140 S 110 200 120 200 Z" fill="#2E6E86"/><path d="M0 40 C 30 70 40 110 70 140 S 110 200 120 200" stroke="#F4F7F5" stroke-width="4" fill="none"/>
+            <path class="livraison-route" d="M84 150 C 140 150 170 100 210 90 S 260 60 272 54" stroke="#D6CDBB" stroke-width="10" fill="none" stroke-linecap="round"/>
+            <path class="livraison-trait" d="M84 150 C 140 150 170 100 210 90 S 260 60 272 54" stroke="#0E3B4F" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" fill="none"/>
+            <circle cx="84" cy="150" r="9" fill="#9E1B32" stroke="#FFFFFF" stroke-width="3"/><circle class="livraison-arrivee" cx="272" cy="54" r="9" fill="#0E3B4F" stroke="#FFFFFF" stroke-width="3"/>
+            <g class="livraison-camion"><rect x="-13" y="-9" width="18" height="13" rx="2" fill="#9E1B32"/><rect x="5" y="-5" width="8" height="9" rx="2" fill="#0E3B4F"/><circle cx="-7" cy="6" r="3" fill="#0E2A36"/><circle cx="8" cy="6" r="3" fill="#0E2A36"/></g></svg>
+          <span class="carte-nom carte-nom--sables">${c.t('extras.livr.sables')}</span><span class="carte-nom carte-nom--roche">${c.t('extras.livr.roche')}</span>
+        </div>
         <h3>${c.t('accueil.offrir.livrer')}</h3><p>${c.t('accueil.offrir.livrerTexte')}</p>
-        ${c.lien('extras', { ancre: 'livraison', classe: 'lien-fleche', texte: c.t('accueil.offrir.livrer') })}
+        ${c.lien('extras', { ancre: 'livraison', classe: 'lien-fleche', texte: c.t('accueil.offrir.livrerLien') })}
       </li>
       <li class="offrir-carte">
-        <svg class="offrir-picto offrir-picto--table" viewBox="0 0 120 90" aria-hidden="true"><path d="M8 62 H112" stroke="#0E3B4F" stroke-width="5" stroke-linecap="round"/><g class="verres-table" fill="none" stroke="#0E3B4F" stroke-width="3"><path d="M24 30 h16 c0 14 -4 18 -8 20 c-4 -2 -8 -6 -8 -20z M32 50 v10"/><path d="M52 30 h16 c0 14 -4 18 -8 20 c-4 -2 -8 -6 -8 -20z M60 50 v10"/><path d="M80 30 h16 c0 14 -4 18 -8 20 c-4 -2 -8 -6 -8 -20z M88 50 v10"/></g></svg>
+        <div class="offrir-visuel">${c.media({ nom: 'salle', alt: c.s('accueil.copains.alt'), classe: 'offrir-media', sizes: '(max-width: 900px) 100vw, 30vw', cadrage: '35% 55%' })}</div>
         <h3>${c.t('accueil.offrir.priv')}</h3><p>${c.t('accueil.offrir.privTexte')}</p>
-        ${c.lien('extras', { ancre: 'privatisation', classe: 'lien-fleche', texte: c.t('accueil.offrir.priv') })}
+        ${c.lien('extras', { ancre: 'privatisation', classe: 'lien-fleche', texte: c.t('accueil.offrir.privLien') })}
       </li>
     </ul>
   </div>
@@ -181,31 +219,32 @@ export default (c) => {
       <p class="venir-adresse" data-anime>${c.t('commun.adresseCourte')}<br>${c.t('commun.ville')}</p>
       <p class="statut" data-anime data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>${c.t('commun.statutDefaut')}</span></p>
       <p class="venir-jours" data-anime>${c.t('commun.jours')}</p>
-      <p class="venir-parking" data-anime>${c.t('accueil.venir.parking')}</p>
+      <ul class="venir-parkings" data-anime="cascade">
+        <li><span class="acces-picto" aria-hidden="true">P</span>${c.t('accueil.venir.p1')}</li>
+        <li><span class="acces-picto" aria-hidden="true">P</span>${c.t('accueil.venir.p2')}</li>
+        <li><span class="acces-picto" aria-hidden="true">2</span>${c.t('accueil.venir.deux')}</li>
+      </ul>
       <p data-anime><a class="bouton" href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a> ${c.lien('contact', { ancre: 'venir', classe: 'lien-fleche', texte: c.t('accueil.venir.lien') })}</p>
     </div>
-    <figure class="plan" data-effet="point-cave">
-      <svg viewBox="0 0 560 420" role="img" aria-labelledby="plan-titre">
-        <title id="plan-titre">${c.s('accueil.venir.schema')} : la cave sur le remblai, à côté du Casino des Atlantes, face à la Grande Plage</title>
-        <rect width="560" height="420" fill="#E6D6B8"/>
-        <path d="M0 0 H560 V150 C 470 170 380 160 280 175 S 90 200 0 190 Z" fill="#2E6E86"/>
-        <path class="plan-ecume" d="M0 190 C 90 200 180 182 280 175 S 470 170 560 150" stroke="#F4F7F5" stroke-width="6" fill="none"/>
-        <path class="plan-remblai" d="M0 236 C 120 226 260 214 380 206 S 520 196 560 192" stroke="#FFFFFF" stroke-width="16" fill="none" stroke-linecap="round"/>
-        <rect x="0" y="262" width="560" height="158" fill="#EFE8DA"/>
-        <rect x="300" y="262" width="96" height="58" rx="6" fill="#0E3B4F"/>
-        <rect x="402" y="300" width="80" height="50" rx="6" fill="#FFFFFF" stroke="#0E3B4F" stroke-width="2"/>
-        <rect x="70" y="330" width="80" height="50" rx="6" fill="#FFFFFF" stroke="#0E3B4F" stroke-width="2"/>
-        <path d="M104 344 v22 M104 344 h9 a7 7 0 0 1 0 14 h-9 M436 314 v22 M436 314 h9 a7 7 0 0 1 0 14 h-9" stroke="#0E3B4F" stroke-width="4" fill="none" stroke-linecap="round"/>
-        <g class="plan-point"><circle class="plan-onde" cx="270" cy="238" r="12" fill="none" stroke="#9E1B32" stroke-width="3"/><circle cx="270" cy="238" r="11" fill="#9E1B32"/><circle cx="270" cy="238" r="4" fill="#FFFFFF"/></g>
-      </svg>
-      <ul class="plan-legende">
-        <li><span class="plan-cle plan-cle--cave" aria-hidden="true"></span>${c.t('accueil.venir.cave')}</li>
-        <li><span class="plan-cle plan-cle--casino" aria-hidden="true"></span>${c.t('accueil.venir.casino')}</li>
-        <li><span class="plan-cle plan-cle--p" aria-hidden="true">P</span>Base de Mer, Indigo des Atlantes</li>
-        <li><span class="plan-cle plan-cle--mer" aria-hidden="true"></span>${c.t('accueil.venir.plage')}</li>
-      </ul>
-      <figcaption>${c.t('accueil.venir.schema')}</figcaption>
-    </figure>
+    <div class="venir-visuel">
+      ${c.media({ nom: 'facade', alt: c.s('accueil.venir.facadeAlt'), classe: 'venir-facade', sizes: '(max-width: 900px) 100vw, 46vw', ratio: '1 / 1', cadrage: '50% 20%', attrs: 'data-fx="parallaxe"' })}
+      <figure class="plan" data-effet="point-cave"><div class="plan-carte">
+        <svg viewBox="0 0 300 170" role="img" aria-labelledby="plan-titre">
+          <title id="plan-titre">${c.s('accueil.venir.schema')} : la cave sur le remblai, à côté du Casino des Atlantes, face à la Grande Plage</title>
+          <rect width="300" height="170" fill="#EFE8DA"/>
+          <path d="M0 0 H300 V48 C 220 58 140 52 70 60 S 20 66 0 64 Z" fill="#2E6E86"/>
+          <path class="plan-ecume" d="M0 64 C 20 66 40 62 70 60 S 220 58 300 48" stroke="#F4F7F5" stroke-width="4" fill="none"/>
+          <path d="M0 64 C 20 66 40 62 70 60 S 220 58 300 48 V82 C 220 90 140 86 70 94 S 20 98 0 96 Z" fill="#E6D6B8"/>
+          <path class="plan-remblai" d="M0 104 C 70 100 150 94 220 90 S 280 84 300 82" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <rect x="176" y="106" width="62" height="34" rx="5" fill="#0E3B4F"/>
+          <g class="plan-point"><circle class="plan-onde" cx="146" cy="112" r="9" fill="none" stroke="#9E1B32" stroke-width="3"/><circle cx="146" cy="112" r="9" fill="#9E1B32"/><circle cx="146" cy="112" r="3.5" fill="#FFFFFF"/></g>
+        </svg>
+        <span class="plan-nom plan-nom--plage">${c.t('accueil.venir.plage')}</span>
+        <span class="plan-nom plan-nom--casino">${c.t('accueil.venir.casino')}</span>
+        <span class="plan-nom plan-nom--cave">${c.t('accueil.venir.cave')}</span></div>
+        <figcaption>${c.t('accueil.venir.schema')}</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 

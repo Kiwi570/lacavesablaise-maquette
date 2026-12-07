@@ -1,4 +1,4 @@
-# La Cave Sablaise · maquette v1
+# La Cave Sablaise · maquette v2
 
 Maquette du site de La Cave Sablaise (cave à vin et bar à manger, 32 promenade de l'Amiral Lafargue, Les Sables-d'Olonne), direction « Grande Plage ».
 Adresse prévue : https://lacavesablaise-maquette.vercel.app
@@ -34,7 +34,7 @@ Incohérences relevées sur le site actuel : accueil sans texte ni légendes, pa
 ## Crédits des images
 
 - Photos : La Cave Sablaise (site actuel).
-- Illustrations générées (Grok) : plage vue du remblai (accueil), coucher de soleil (appel final), plaid sur le sable (extras), table de privatisation, coffrets d'entreprise, casiers (cave), promenade (contact), verre dans le sable (404). Chacune porte la mention « Illustration générée » : **à garder sur le site final**.
+- Illustrations générées (Grok) : plage vue du remblai (accueil), coucher de soleil (appel final), plaid sur le sable (extras), table de privatisation, coffrets d'entreprise, promenade (contact), verre dans le sable (404). Chacune porte la mention « Illustration générée » : **à garder sur le site final**.
 - Dessins du kit de plage, du plan schématique et des pictogrammes : réalisés en code pour la maquette.
 
 ## À la mise en ligne définitive

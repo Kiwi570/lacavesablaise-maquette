@@ -1,0 +1,19 @@
+… mesures
+  15/234
+  41/234
+  69/234
+  92/234
+  121/234
+  131/234
+  150/234
+  170/234
+  200/234
+  224/234
+  fait en 313 s
+… mesures:balayage
+  fait en 46 s
+… ecran
+  fait en 43 s
+
+Échecs : 0 · À regarder : 1 · Non lancé : 0
+Rapport : /home/claude/lacavesablaise-maquette/_audit/rapport/rapport.md (passe 20261204-145235-complet-partiel)

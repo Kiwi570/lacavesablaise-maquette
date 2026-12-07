@@ -1,7 +1,7 @@
 /* Effets et outils des pages intérieures : bar à manger (jauge-soupe, lever-du-jour), cave (catalogue, panier, envol,
    sac-cadeau), extras (kit-coche, route, carte-cadeau), contact (calendrier-jours, enveloppe). */
-import { suivre, lacher } from './socle/index.js?v=1';
-import { statutDuJour } from './statut.js?v=1';
+import { suivre, lacher } from './socle/index.js?v=2';
+import { statutDuJour } from './statut.js?v=2';
 
 const CLE = 'lcs-panier';
 const euros = (n) => n.toFixed(2).replace('.', ',') + ' €';
@@ -124,6 +124,24 @@ function catalogue(g) {
   let t; recherche.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { etat.q = recherche.value.trim(); appliquer(false); }, 180); });
   $('[data-reinit]', cat).addEventListener('click', () => { Object.assign(etat, { type: '', prix: '', region: '', q: '', stock: false }); appliquer(true); });
   if (location.search) appliquer(false);
+  /* Une bouteille au hasard : le dé roule, la page descend jusqu'à la bouteille tirée, qui s'illumine. */
+  const hasard = $('[data-hasard]', cat);
+  if (hasard) hasard.addEventListener('click', () => {
+    let choix = produits.filter((p) => !p.classList.contains('masque') && p.dataset.statut === 'disponible');
+    if (!choix.length) { Object.assign(etat, { type: '', prix: '', region: '', q: '', stock: false }); appliquer(false); choix = produits.filter((p) => p.dataset.statut === 'disponible'); }
+    const p = choix[Math.floor(Math.random() * choix.length)];
+    hasard.classList.remove('roule'); void hasard.offsetWidth; hasard.classList.add('roule');
+    produits.forEach((x) => x.classList.remove('tire'));
+    const annonce = $('[data-annonce]');
+    if (annonce) annonce.textContent = `Bouteille tirée au hasard : ${$('.produit-app', p).textContent} ${$('.produit-nom', p).textContent}, ${$('.produit-prix', p).textContent}.`;
+    const finir = () => { p.classList.add('tire'); if (gsap) gsap.fromTo(p, { scale: 0.94 }, { scale: 1, duration: 0.7, ease: 'elastic.out(1.1, .4)', clearProps: 'transform' }); };
+    if (!gsap) { p.scrollIntoView({ block: 'center' }); finir(); return; }
+    const o = { y: window.scrollY };
+    gsap.to(o, { y: '+=1', duration: 0.9, ease: 'power2.inOut', onUpdate() {
+      const cible = window.scrollY + p.getBoundingClientRect().top - window.innerHeight * 0.3;
+      window.scrollTo(0, o.y + (cible - o.y) * this.progress());
+    }, onComplete: finir });
+  });
   /* Ajout au panier : la bouteille s'envole jusqu'au bouton du panier. */
   const annonce = $('[data-annonce]');
   $$('[data-ajout]', cat).forEach((b) => b.addEventListener('click', () => {
@@ -218,6 +236,19 @@ function petites(g) {
   if (matin) { gsap.set(matin, { '--lever': 0 }); surEntree(matin, 'top 60%', () => gsap.to(matin, { '--lever': 1, duration: 1.6, ease: 'power1.out' })); }
   const parasol = $('[data-effet="parasol"]');
   if (parasol) { gsap.set(parasol, { '--ouvre': 0.08 }); surEntree(parasol, 'top 85%', () => gsap.to(parasol, { '--ouvre': 1, duration: 1, ease: 'elastic.out(1, .5)' })); }
+  /* Cave : la frise des bouteilles face à la mer glisse au défilement (ordinateur), arrive en vague (téléphone). */
+  const frise = $('[data-effet="frise"]');
+  if (frise) {
+    const mm = gsap.matchMedia(), boite = frise.parentElement;
+    mm.add('(min-width: 761px)', () => {
+      boite.removeAttribute('tabindex'); boite.removeAttribute('role');
+      let course = 0; const setX = gsap.quickSetter(frise, 'x', 'px');
+      const st = ST().create({ trigger: boite, start: 'top bottom', end: 'bottom top', scrub: 0.6, invalidateOnRefresh: true,
+        onRefreshInit: () => { course = Math.max(0, frise.scrollWidth - boite.clientWidth); }, onUpdate: (x) => setX(-course * x.progress * 0.8) });
+      return () => { st.kill(); gsap.set(frise, { clearProps: 'transform' }); boite.setAttribute('tabindex', '0'); boite.setAttribute('role', 'region'); };
+    });
+    mm.add('(max-width: 760px)', () => { const t = gsap.fromTo(frise.children, { y: 30, rotation: -2 }, { y: 0, rotation: 0, duration: 0.8, stagger: 0.07, ease: 'back.out(1.6)', scrollTrigger: { trigger: boite, start: 'top 92%' } }); return () => t.kill(); });
+  }
   /* Cave : la bouteille descend dans son sac cadeau. */
   const sac = $('[data-effet="sac-cadeau"]');
   if (sac) { gsap.set(sac, { '--glisse': 0 }); surEntree(sac, 'top 60%', () => gsap.to(sac, { '--glisse': 1, duration: 0.9, ease: 'bounce.out', delay: 0.3 })); }
@@ -227,10 +258,10 @@ function petites(g) {
   const route = $('[data-effet="route"]');
   if (route) {
     const trait = $('.route-trait', route), camion = $('.route-camion', route), arrivee = $('.route-arrivee', route);
-    const pts = []; const L = trait.getTotalLength();
-    for (let i = 0; i <= 40; i++) { const p = trait.getPointAtLength((L * i) / 40); pts.push([p.x, p.y]); }
-    const placer = (t) => { const k = Math.min(40, Math.round(t * 40)); camion.setAttribute('transform', `translate(${pts[k][0]} ${pts[k][1] - 10})`); };
-    placer(0);
+    const pts = [];
+    const calculer = () => { const L = trait.getTotalLength(); for (let i = 0; i <= 40; i++) { const p = trait.getPointAtLength((L * i) / 40); pts.push([p.x, p.y]); } };
+    const placer = (t) => { if (!pts.length) calculer(); const k = Math.min(40, Math.round(t * 40)); camion.setAttribute('transform', `translate(${pts[k][0]} ${pts[k][1] - 10})`); };
+    camion.setAttribute('transform', 'translate(118 282)');
     gsap.set(arrivee, { scale: 0.4, transformOrigin: '50% 50%' });
     const o = { t: 0 };
     ST().create({ trigger: route, start: 'top 75%', end: 'bottom 35%', scrub: 0.6, onUpdate: (s) => { o.t = s.progress; placer(o.t); gsap.set(arrivee, { scale: 0.4 + 0.6 * o.t }); } });

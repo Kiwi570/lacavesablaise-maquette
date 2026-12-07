@@ -111,7 +111,7 @@ export default (c) => {
         <p class="cc-msg" data-cc-msg role="status" hidden>${c.t('extras.cc.ajoute')}</p>
       </form>
     </div>
-    <div class="cc-carte" data-effet="carte-cadeau" aria-hidden="true">
+    <div class="cc-carte" data-effet="carte-cadeau" data-visuel aria-hidden="true">
       <div class="cc-carte-face">
         <img src="/assets/images/logo-blanc-480.webp" alt="" width="240" height="81" loading="lazy">
         <p class="cc-carte-titre">${c.t('extras.cc.carte')}</p>

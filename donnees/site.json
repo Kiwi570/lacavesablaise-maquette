@@ -2,14 +2,40 @@
   "nom": "La Cave Sablaise",
   "adresse": "https://lacavesablaise-maquette.vercel.app",
   "siteActuel": "www.lacavesablaise.fr",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "bar-a-manger", "cave", "extras", "contact"],
-  "actionEntete": { "page": "contact", "ancre": "reserver" },
-  "couleurs": { "fond": "#F3F5F2", "texte": "#0E2A36", "voile": "#0E3B4F", "theme": "#F3F5F2", "ouverture": "#F3F5F2", "menu": "#0E3B4F" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "bar-a-manger",
+    "cave",
+    "extras",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "contact",
+    "ancre": "reserver"
+  },
+  "couleurs": {
+    "fond": "#F3F5F2",
+    "texte": "#0E2A36",
+    "voile": "#0E3B4F",
+    "theme": "#F3F5F2",
+    "ouverture": "#F3F5F2",
+    "menu": "#0E3B4F"
+  },
   "formeVoile": "rideau",
-  "contact": { "telephone": "02 51 32 61 60", "telephoneLien": "+33251326160", "email": "juliette_steeve@lacavesablaise.fr", "adresse": "32 promenade de l'Amiral Lafargue, 85100 Les Sables-d'Olonne" },
-  "polices": ["/assets/fonts/gloock.woff2", "/assets/fonts/instrument-sans.woff2"],
+  "contact": {
+    "telephone": "02 51 32 61 60",
+    "telephoneLien": "+33251326160",
+    "email": "juliette_steeve@lacavesablaise.fr",
+    "adresse": "32 promenade de l'Amiral Lafargue, 85100 Les Sables-d'Olonne"
+  },
+  "polices": [
+    "/assets/fonts/gloock.woff2",
+    "/assets/fonts/instrument-sans.woff2"
+  ],
   "imagePartage": "accueil-ouverture-1280.webp",
   "curseur": false
 }

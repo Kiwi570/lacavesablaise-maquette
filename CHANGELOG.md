@@ -1,5 +1,16 @@
 # Journal des versions · La Cave Sablaise
 
+## v2 · 4 décembre 2026
+
+Après l'audit complet de l'expérience : plus beau, plus juste, plus ludique.
+- Le kit de plage : nouveau décor qui se suit sans coupure (l'intérieur de la cave avec ses étagères de bouteilles, son comptoir, son ardoise et ses suspensions ; la façade à l'auvent rouge sur le remblai ; l'escalier qui descend à la plage et le parasol rouge), étiquette au col de la bouteille avec le nom et le prix choisis, plaid rayé, éclats quand le kit est complet.
+- Accueil, « Offrir, livrer, privatiser » : trois cartes visuelles (mini chèque cadeau qui se redresse, carte des Sables à La Roche-sur-Yon où roule la camionnette, vraie photo de la salle).
+- Accueil, « Venir » : la vraie façade et un petit plan juste (mer, plage, remblai, casino, cave) ; les parkings en liste, sans position inventée.
+- La cave : titre sur deux lignes nettes, frise des vraies bouteilles face à la mer à la place du bandeau généré, bouton « Une bouteille au hasard », bouteilles dessinées à la forme de leur région avec leur appellation, boutons « Ajouter » allégés.
+- Bar à manger : les quatre producteurs dès l'ouverture.
+- Petits plus : cartes qui s'inclinent au survol, pastille du logo qui accélère au survol.
+- Finitions : mention « Illustration générée » à 13 px, scène du kit vérifiée par le test « tient dans l'écran », surtitre de l'accueil masqué sur les très petits téléphones.
+
 ## v1 · 4 décembre 2026
 
 La base de la maquette, direction « Grande Plage » (écume, océan, rouge vin ; Gloock et Instrument Sans).

@@ -25,7 +25,7 @@ export default (c) => html`
       <h2 data-anime="lignes">${c.t('contact.res.titre')}</h2>
       <p class="statut" data-anime data-statut><span class="statut-point" aria-hidden="true"></span><span data-statut-texte>${c.t('commun.statutDefaut')}</span></p>
       <h3 class="jours-titre">${c.t('contact.res.jours')}</h3>
-      <ul class="jours" data-jours data-effet="calendrier-jours"></ul>
+      <ul class="jours" data-jours data-effet="calendrier-jours" data-visuel></ul>
       <p class="jours-legende">${c.t('contact.res.legende')}</p>
       <p class="jours-aide">${c.t('contact.res.choisir')}</p>
     </div>

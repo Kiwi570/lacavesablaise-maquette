@@ -1,0 +1,44 @@
+{
+  "echecs": [],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#reserver « Réserver Votre table sur le remblai Ouvert dès 11  »",
+      "lieux": [
+        "320×568 sansJs",
+        "375×667 sansJs",
+        "390×844 sansJs",
+        "844×390 sansJs",
+        "768×1024 sansJs",
+        "1024×768 sansJs",
+        "1000×560 sansJs",
+        "1280×720 sansJs",
+        "1366×768 sansJs",
+        "1440×900 sansJs",
+        "1728×1000 sansJs",
+        "1920×1080 sansJs",
+        "2560×1440 sansJs"
+      ]
+    }
+  ],
+  "nonLances": [],
+  "oks": {
+    "mesures": 234,
+    "balayage": 5,
+    "tient dans l’écran": 8
+  },
+  "infos": [
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Tient dans l'écran /bar-a-manger : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /cave : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /extras : aucune section épinglée ou plein écran."
+  ],
+  "grille": []
+}
