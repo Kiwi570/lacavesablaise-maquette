@@ -202,7 +202,7 @@ html:not(.js) :is(.kit-carte, .kit-scene, .kit-photo), html.secours :is(.kit-car
 .mer-tete h2 { color: #FFFFFF; }
 .mer-tete p:not(.surtitre) { color: #D6E4E8; font-size: 1.1rem; }
 .mer-rangee { overflow: hidden; }
-.mer-piste { list-style: none; margin: 0; padding: 0 var(--gouttiere) 40px; display: flex; gap: clamp(14px, 2vw, 28px); width: max-content; }
+.mer-piste { list-style: none; margin: 0; padding: 0 var(--gouttiere) 40px max(var(--gouttiere), calc((100% - 860px) / 2)); display: flex; gap: clamp(14px, 2vw, 28px); width: max-content; }
 .mer-carte { position: relative; flex: 0 0 clamp(220px, 22vw, 320px); }
 .mer-carte > * { will-change: auto; }
 .mer-media { border-radius: 10px; }
@@ -210,7 +210,7 @@ html:not(.js) :is(.kit-carte, .kit-scene, .kit-photo), html.secours :is(.kit-car
 .mer-nom small { display: block; font-family: var(--police-texte); font-size: .92rem; color: #C9DCE2; margin-top: 2px; }
 .mer-prix { margin: 0; font-weight: 700; font-size: 1.1rem; color: var(--soleil); font-variant-numeric: tabular-nums; }
 .mer-vendee { position: absolute; top: 10px; left: 10px; margin: 0; padding: 4px 10px; border-radius: 999px; background: var(--soleil); color: var(--encre); font-size: .85rem; font-weight: 700; }
-.mer-lien { margin-top: 12px; }
+.mer-lien { max-width: 860px; margin-top: 12px; }
 @media (max-width: 760px) {
   .mer-rangee { overflow-x: auto; scroll-snap-type: x mandatory; }
   .mer-carte { flex-basis: 62vw; scroll-snap-align: start; }

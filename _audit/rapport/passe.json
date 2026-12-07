@@ -1,15 +1,14 @@
 {
- "id": "20261204-145235-complet-partiel",
- "date": "2026-12-04T14:59:18.398Z",
- "niveau": "complet",
- "pages": "toutes",
+ "id": "20261207-150734-standard-cible-partiel",
+ "date": "2026-12-07T15:07:34.304Z",
+ "niveau": "standard",
+ "pages": "/",
  "etapes": [
-  "mesures",
-  "ecran"
+  "fichiers"
  ],
- "version": "2",
+ "version": "3",
  "echecs": 0,
- "aRegarder": 1,
+ "aRegarder": 3,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

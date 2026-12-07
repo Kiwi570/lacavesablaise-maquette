@@ -1,0 +1,38 @@
+… fichiers
+  fait en 0 s
+… ouverture
+  fait en 13 s
+… mesures
+  15/22
+  fait en 51 s
+… mesures:balayage
+  fait en 13 s
+… films
+  fait en 61 s
+… bords
+  fait en 35 s
+… parcours:intro
+  fait en 29 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 90 s
+… parcours:hauteur
+  fait en 25 s
+… parcours:projet
+  fait en 0 s
+… ecran
+  fait en 24 s
+… fluidite
+  fait en 92 s
+… mouvement
+  fait en 80 s
+… vitesse
+  fait en 10 s
+… captures
+  fait en 73 s
+… safari
+  fait en 0 s
+
+Échecs : 0 · À regarder : 3 · Non lancé : 1
+Rapport : /home/claude/lacavesablaise-maquette/_audit/rapport/rapport.md (passe 20261207-145704-standard-cible)

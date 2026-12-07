@@ -1,7 +1,7 @@
 /* Effets et outils des pages intérieures : bar à manger (jauge-soupe, lever-du-jour), cave (catalogue, panier, envol,
    sac-cadeau), extras (kit-coche, route, carte-cadeau), contact (calendrier-jours, enveloppe). */
-import { suivre, lacher } from './socle/index.js?v=2';
-import { statutDuJour } from './statut.js?v=2';
+import { suivre, lacher } from './socle/index.js?v=3';
+import { statutDuJour } from './statut.js?v=3';
 
 const CLE = 'lcs-panier';
 const euros = (n) => n.toFixed(2).replace('.', ',') + ' €';
@@ -243,7 +243,8 @@ function petites(g) {
     mm.add('(min-width: 761px)', () => {
       boite.removeAttribute('tabindex'); boite.removeAttribute('role');
       let course = 0; const setX = gsap.quickSetter(frise, 'x', 'px');
-      const st = ST().create({ trigger: boite, start: 'top bottom', end: 'bottom top', scrub: 0.6, invalidateOnRefresh: true,
+      /* clamp : la frise est visible dès l'arrivée, elle part donc de sa position de départ. */
+      const st = ST().create({ trigger: boite, start: 'clamp(top bottom)', end: 'bottom top', scrub: 0.6, invalidateOnRefresh: true,
         onRefreshInit: () => { course = Math.max(0, frise.scrollWidth - boite.clientWidth); }, onUpdate: (x) => setX(-course * x.progress * 0.8) });
       return () => { st.kill(); gsap.set(frise, { clearProps: 'transform' }); boite.setAttribute('tabindex', '0'); boite.setAttribute('role', 'region'); };
     });

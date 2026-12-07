@@ -1,5 +1,12 @@
 # Journal des versions · La Cave Sablaise
 
+## v3 · 7 décembre 2026
+
+Petite correction des rangées de photos qui glissent au défilement.
+- Accueil, « Chaque bouteille pose face à la mer » : la rangée ne glisse plus avant d'être à l'écran. La première bouteille arrive posée sous le titre, alignée avec lui, et reste entière jusqu'au milieu de l'écran ; la rangée glisse ensuite à peu près à la vitesse du défilement et montre la dernière bouteille en entier avant de sortir. Le bouton « Toute la cave » est aligné sur le titre et la première bouteille.
+- La cave : la frise des bouteilles face à la mer, visible dès l'arrivée sur la page, part de sa position de départ au lieu d'être déjà décalée.
+- Fichiers appelés en version 3 (?v=3) pour que les navigateurs prennent les nouveaux réglages.
+
 ## v2 · 4 décembre 2026
 
 Après l'audit complet de l'expérience : plus beau, plus juste, plus ludique.

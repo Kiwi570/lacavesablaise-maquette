@@ -2,9 +2,9 @@
    les boucles, les mesures et la bibliothèque d'effets. Chaque effet propre porte data-effet="nom-du-plan".
    Plan : kit-de-plage (le moment), houle, etiquettes, maree, tchin, livraison, point-cave, soleil,
    et sur les pages intérieures : jauge-soupe, envol-panier, kit-coche, carte-cadeau, calendrier-jours. */
-import { demarrer, versObjet, etat } from './socle/index.js?v=2';
-import { initPages } from './pages.js?v=2';
-import { statutDuJour } from './statut.js?v=2';
+import { demarrer, versObjet, etat } from './socle/index.js?v=3';
+import { initPages } from './pages.js?v=3';
+import { statutDuJour } from './statut.js?v=3';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -79,8 +79,10 @@ function maree() {
     const mesurer = () => { course = Math.max(0, piste.scrollWidth - rangee.clientWidth); };
     const setX = gsap.quickSetter(piste, 'x', 'px');
     const setY = cartes.map((c) => gsap.quickSetter(c, 'y', 'px'));
+    /* La rangée reste posée (première bouteille alignée sous le titre) tant qu'elle n'est pas bien entrée,
+       glisse ensuite à peu près à la vitesse du défilement, et montre la dernière bouteille en entier avant de sortir. */
     const st = ST().create({
-      trigger: sec, start: 'top bottom', end: 'bottom top', scrub: 0.6, invalidateOnRefresh: true,
+      trigger: rangee, start: 'top 75%', end: 'bottom 35%', scrub: 0.6, invalidateOnRefresh: true,
       onRefreshInit: mesurer,
       onUpdate: (s) => { setX(-course * s.progress); setY.forEach((f, i) => f(Math.sin(s.progress * Math.PI * 3 + i * 0.9) * 14)); },
     });
